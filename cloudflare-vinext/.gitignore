@@ -1,6 +1,9 @@
 node_modules
-.env*
+.env
+.env.local
+.env.*.local
 .dev.vars
+!.env.example
 .next
 next-env.d.ts
 /dist/
@@ -9,3 +12,4 @@ next-env.d.ts
 .wrangler/
 *.local
 local.db
+
