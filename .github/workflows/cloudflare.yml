@@ -22,8 +22,13 @@ jobs:
       with:
         node-version: '22.x'
         cache: 'npm'
-        cache-dependency-path: cloudflare/package-lock.json
+        cache-dependency-path: |
+          package-lock.json
+          cloudflare/package-lock.json
 
+    # Root install so tsc can resolve sim/ imports (e.g. ts-chacha20) from ../sim
+    - run: npm ci
+      working-directory: ${{ github.workspace }}
     - run: npm ci
     - run: npm run tsc
     - run: npm test
