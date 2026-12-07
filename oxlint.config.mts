@@ -12,6 +12,7 @@ export default configure({
 		'logs/',
 		'node_modules/',
 		'dist/',
+		'cloudflare-vinext/', // vinext/Next.js app uses standard space indent, not PS tabs
 		'tools/set-import/importer.js',
 		'tools/set-import/sets',
 		'tools/modlog/converter.js',
