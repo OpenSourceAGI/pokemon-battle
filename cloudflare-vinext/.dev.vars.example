@@ -6,3 +6,9 @@ GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=
 EMAIL_PASSWORD_LOGIN=true
 TRUSTED_ORIGINS=
+# Demo UX + seeded admin@demo.showdown bootstrap
+DEMO_MODE=true
+# Comma-separated allowlist (recommended in production even with DEMO_MODE)
+ADMIN_EMAILS=admin@demo.showdown
+# Optional bootstrap for POST /api/admin/seed before any admin session exists
+ADMIN_SECRET=

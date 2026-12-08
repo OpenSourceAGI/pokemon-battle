@@ -12,6 +12,12 @@ type WorkerEnv = {
   GOOGLE_CLIENT_ID?: string;
   GOOGLE_CLIENT_SECRET?: string;
   EMAIL_PASSWORD_LOGIN?: string;
+  /** When "true", enable /demo UX + seeded admin bootstrap */
+  DEMO_MODE?: string;
+  /** Comma-separated emails allowed into /admin */
+  ADMIN_EMAILS?: string;
+  /** Optional bootstrap secret for admin seed API (header x-admin-secret) */
+  ADMIN_SECRET?: string;
   /** Optional service binding to ../cloudflare battle Worker */
   BATTLE_WORKER?: Fetcher;
 };
@@ -35,6 +41,11 @@ export function enabledProviders() {
   return {
     google: !!(e.GOOGLE_CLIENT_ID && e.GOOGLE_CLIENT_SECRET),
     guest: true,
-    emailPassword: e.EMAIL_PASSWORD_LOGIN === "true",
+    // Demo personas use email/password; treat DEMO_MODE as enabling it for UX.
+    emailPassword: e.EMAIL_PASSWORD_LOGIN === "true" || e.DEMO_MODE === "true",
   };
+}
+
+export function demoModeEnabled() {
+  return workerEnv().DEMO_MODE === "true";
 }

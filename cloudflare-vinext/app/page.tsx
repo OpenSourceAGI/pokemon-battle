@@ -14,8 +14,13 @@ export default function HomePage() {
           optional service binding to the battle simulator Worker.
         </p>
         <div className="row" style={{ marginTop: 20 }}>
+          <Link href="/demo">
+            <button type="button">Try demo</button>
+          </Link>
           <Link href="/lobby">
-            <button type="button">Open lobby</button>
+            <button type="button" className="secondary">
+              Open lobby
+            </button>
           </Link>
           <Link href="/login">
             <button type="button" className="secondary">
@@ -32,10 +37,11 @@ export default function HomePage() {
 
       <div className="grid-2">
         <div className="panel">
-          <h2>Auth</h2>
+          <h2>Demo & admin</h2>
           <p className="muted">
-            Google OAuth and guest (anonymous) sign-in through Better Auth. Claim a Showdown
-            name once per account before creating battles.
+            <Link href="/demo">/demo</Link> seeds trainers, ladder ranks, and open challenges so
+            the lobby feels alive. <Link href="/admin">/admin</Link> (protected) inspects users,
+            sessions, battles, and can reset seed data.
           </p>
         </div>
         <div className="panel">

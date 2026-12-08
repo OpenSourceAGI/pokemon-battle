@@ -11,10 +11,11 @@
     {
       "binding": "DB",
       "database_name": "pokemon-showdown-vinext",
+      "database_id": "185d3f3b-e30f-4e14-8fa5-e51c64e9eb7e",
       "migrations_dir": "migrations"
-      // No database_id: first remote migrate/deploy can provision one.
-      // To share the existing `pokemon-showdown` D1 from ../cloudflare, set
-      // database_id (and database_name) to that database.
+      // database_id provisioned for account a5b587533d090f419224d2bc3f04ecc7.
+      // To share the existing `pokemon-showdown` D1 from ../cloudflare, replace
+      // database_id (and database_name) with that database.
     }
   ]
 }

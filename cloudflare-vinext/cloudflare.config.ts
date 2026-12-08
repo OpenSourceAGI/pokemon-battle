@@ -27,6 +27,9 @@ export default defineConfig({
       GOOGLE_CLIENT_SECRET: bindings.secret(),
       EMAIL_PASSWORD_LOGIN: bindings.secret(),
       TRUSTED_ORIGINS: bindings.secret(),
+      DEMO_MODE: bindings.secret(),
+      ADMIN_EMAILS: bindings.secret(),
+      ADMIN_SECRET: bindings.secret(),
 
       // Optional: service-bind the battle simulator Worker from ../cloudflare
       // BATTLE_WORKER: bindings.service({ service: "pokemon-showdown" }),

@@ -40,7 +40,9 @@ async function authBuilder(baseURL?: string) {
       },
     }),
     socialProviders: google,
-    emailAndPassword: { enabled: e.EMAIL_PASSWORD_LOGIN === "true" },
+    emailAndPassword: {
+      enabled: e.EMAIL_PASSWORD_LOGIN === "true" || e.DEMO_MODE === "true",
+    },
     trustedOrigins: e.TRUSTED_ORIGINS?.split(",").map((o) => o.trim()).filter(Boolean),
     plugins: [anonymous(), bearer()],
     telemetry: { enabled: false },

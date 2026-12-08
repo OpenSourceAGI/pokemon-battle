@@ -46,6 +46,8 @@ export function SiteHeader() {
       </h1>
       <Link href="/lobby">Lobby</Link>
       <Link href="/ladder">Ladder</Link>
+      <Link href="/demo">Demo</Link>
+      <Link href="/admin">Admin</Link>
       <span className="row" style={{ marginLeft: 8 }}>
         {me === undefined ? (
           <span className="muted">…</span>
