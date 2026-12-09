@@ -1,0 +1,44 @@
+[
+	{
+		"id": "wDBJV9VU",
+		"url": "https://crob.at/wDBJV9VU",
+		"name": "Another GyaraZard team",
+		"author": "Synonimous",
+		"format": "gen71v1",
+		"formatName": "Gen 7 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 342,
+		"createdAt": "2026-07-12T04:28:27.008Z",
+		"species": [
+			"Gyarados",
+			"Charizard",
+			"Magnezone"
+		],
+		"setCount": 3,
+		"packed": "Gyarados||Gyaradosite|Intimidate|DragonDance,Earthquake,Outrage,Waterfall|Adamant|248,44,40,,32,144|||||]Charizard||CharizarditeX|Blaze|BellyDrum,FlameCharge,FlareBlitz,Outrage|Jolly|212,12,,,176,108|||||]Magnezone||ElectriumZ|Sturdy|Electroweb,FlashCannon,MetalSound,ZapCannon|Timid|4,,,252,,252|||||",
+		"export": "Gyarados @ Gyaradosite\nAbility: Intimidate\nGender: M\nAdamant Nature\nEVs: 248 HP / 44 Atk / 40 Def / 32 SpD / 144 Spe\n- Dragon Dance\n- Earthquake\n- Outrage\n- Waterfall\n\nCharizard @ Charizardite X\nAbility: Blaze\nGender: M\nJolly Nature\nEVs: 212 HP / 12 Atk / 176 SpD / 108 Spe\n- Belly Drum\n- Flame Charge\n- Flare Blitz\n- Outrage\n\nMagnezone @ Electrium Z\nAbility: Sturdy\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\n- Electroweb\n- Flash Cannon\n- Metal Sound\n- Zap Cannon",
+		"source": "crob.at"
+	},
+	{
+		"id": "jMjHTXvX",
+		"url": "https://crob.at/jMjHTXvX",
+		"name": "MaGyara Balanced Offense",
+		"author": "Dragonmirror",
+		"format": "gen71v1",
+		"formatName": "Gen 7 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 297,
+		"createdAt": "2026-07-12T04:28:27.008Z",
+		"species": [
+			"Gyarados",
+			"Charizard",
+			"Magearna"
+		],
+		"setCount": 3,
+		"packed": "Gyarados||Gyaradosite|Intimidate|DragonDance,Outrage,Taunt,Waterfall|Adamant|248,,12,,32,216|||||]Charizard||CharizarditeX|Blaze|FlameCharge,FlareBlitz,Outrage,WillOWisp|Jolly|232,,,,220,56|||||]Magearna||FairiumZ|SoulHeart|CalmMind,FleurCannon,IronDefense,PainSplit|Bold|248,,,20,24,216|||||",
+		"export": "Gyarados @ Gyaradosite\nAbility: Intimidate\nGender: M\nAdamant Nature\nEVs: 248 HP / 12 Def / 32 SpD / 216 Spe\n- Dragon Dance\n- Outrage\n- Taunt\n- Waterfall\n\nCharizard @ Charizardite X\nAbility: Blaze\nGender: M\nJolly Nature\nEVs: 232 HP / 220 SpD / 56 Spe\n- Flame Charge\n- Flare Blitz\n- Outrage\n- Will-O-Wisp\n\nMagearna @ Fairium Z\nAbility: Soul-Heart\nBold Nature\nEVs: 248 HP / 20 SpA / 24 SpD / 216 Spe\n- Calm Mind\n- Fleur Cannon\n- Iron Defense\n- Pain Split",
+		"source": "crob.at"
+	}
+]

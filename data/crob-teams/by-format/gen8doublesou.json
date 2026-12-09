@@ -1,0 +1,26 @@
+[
+	{
+		"id": "KUHBat",
+		"url": "https://crob.at/KUHBat",
+		"name": "Shedinja built arround team",
+		"author": "Anonymous",
+		"format": "gen8doublesou",
+		"formatName": "Gen 8 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid",
+		"views": 415,
+		"createdAt": "2026-08-04 22:42:24",
+		"species": [
+			"Shedinja",
+			"Tapu Fini",
+			"Pelipper",
+			"Tsareena",
+			"Incineroar",
+			"Sableye"
+		],
+		"setCount": 6,
+		"packed": "Shedinja||HeavyDutyBoots|WonderGuard|Poltergeist,ShadowSneak,Protect,AllySwitch|Adamant|,252,,,4,252|||||]Tapu Fini||Leftovers|MistySurge|MuddyWater,Moonblast,Soak,Protect|Bold|252,,156,,100,|||||]Pelipper||FocusSash|Drizzle|Hurricane,Tailwind,WideGuard,Protect|Modest|252,,,156,,100|||||]Tsareena||AssaultVest|QueenlyMajesty|PowerWhip,TripleAxel,LowKick,RapidSpin|Adamant|252,196,,,60,|||||]Incineroar||SafetyGoggles|Intimidate|FakeOut,PartingShot,FlareBlitz,WillOWisp|Careful|252,20,116,,116,4|||||]Sableye||Leftovers|Prankster|FakeOut,Quash,Taunt,FoulPlay|Calm|252,,132,,124,|||||",
+		"export": "Shedinja @ Heavy-Duty Boots\nAbility: Wonder Guard\nEVs: 252 Atk / 4 SpD / 252 Spe\nAdamant Nature\n- Poltergeist\n- Shadow Sneak\n- Protect\n- Ally Switch\n\nTapu Fini @ Leftovers\nAbility: Misty Surge\nEVs: 252 HP / 156 Def / 100 SpD\nBold Nature\n- Muddy Water\n- Moonblast\n- Soak\n- Protect\n\nPelipper @ Focus Sash\nAbility: Drizzle\nEVs: 252 HP / 156 SpA / 100 Spe\nModest Nature\n- Hurricane\n- Tailwind\n- Wide Guard\n- Protect\n\nTsareena @ Assault Vest\nAbility: Queenly Majesty\nEVs: 252 HP / 196 Atk / 60 SpD\nAdamant Nature\n- Power Whip\n- Triple Axel\n- Low Kick\n- Rapid Spin\n\nIncineroar @ Safety Goggles\nAbility: Intimidate\nEVs: 252 HP / 20 Atk / 116 Def / 116 SpD / 4 Spe\nCareful Nature\n- Fake Out\n- Parting Shot\n- Flare Blitz\n- Will-O-Wisp\n\nSableye @ Leftovers\nAbility: Prankster\nEVs: 252 HP / 132 Def / 124 SpD\nCalm Nature\n- Fake Out\n- Quash\n- Taunt\n- Foul Play\n```",
+		"source": "crob.at"
+	}
+]

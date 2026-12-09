@@ -1,0 +1,26 @@
+[
+	{
+		"id": "YCSGUiO4",
+		"url": "https://crob.at/YCSGUiO4",
+		"name": "Psychium Z Gallade",
+		"author": "Smogon",
+		"format": "gen7nu",
+		"formatName": "Gen 7 NU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 292,
+		"createdAt": "2026-10-30T18:06:04.788Z",
+		"species": [
+			"Steelix",
+			"Aerodactyl",
+			"Dhelmise",
+			"Gallade",
+			"Incineroar",
+			"Slowking"
+		],
+		"setCount": 6,
+		"packed": "Steelix||Leftovers|Sturdy|Curse,Earthquake,HeavySlam,StealthRock|Impish|248,100,,,160,|||||]Aerodactyl||ChoiceBand|Unnerve|Earthquake,Pursuit,Roost,StoneEdge|Jolly|,244,80,,,184|||||]Dhelmise||ColburBerry|Steelworker|HeavySlam,PowerWhip,RapidSpin,Synthesis|Adamant|40,252,,,,216|||||]Gallade||PsychiumZ|Justified|CloseCombat,KnockOff,SwordsDance,ZenHeadbutt|Jolly|,252,4,,,252|||||]Incineroar||FigyBerry|Intimidate|Earthquake,FlareBlitz,KnockOff,SwordsDance|Jolly|,252,,,4,252|||||]Slowking||AssaultVest|Regenerator|FireBlast,FutureSight,GrassKnot,Scald|Modest|248,,40,176,,44||,0,,,,|||",
+		"export": "Steelix @ Leftovers\nAbility: Sturdy\nGender: M\nImpish Nature\nEVs: 248 HP / 100 Atk / 160 SpD\n- Curse\n- Earthquake\n- Heavy Slam\n- Stealth Rock\n\nAerodactyl @ Choice Band\nAbility: Unnerve\nGender: M\nJolly Nature\nEVs: 244 Atk / 80 Def / 184 Spe\n- Earthquake\n- Pursuit\n- Roost\n- Stone Edge\n\nDhelmise @ Colbur Berry\nAbility: Steelworker\nAdamant Nature\nEVs: 40 HP / 252 Atk / 216 Spe\n- Heavy Slam\n- Power Whip\n- Rapid Spin\n- Synthesis\n\nGallade @ Psychium Z\nAbility: Justified\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Close Combat\n- Knock Off\n- Swords Dance\n- Zen Headbutt\n\nIncineroar @ Figy Berry\nAbility: Intimidate\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Flare Blitz\n- Knock Off\n- Swords Dance\n\nSlowking @ Assault Vest\nAbility: Regenerator\nGender: M\nModest Nature\nEVs: 248 HP / 40 Def / 176 SpA / 44 Spe\nIVs: 0 Atk\n- Fire Blast\n- Future Sight\n- Grass Knot\n- Scald",
+		"source": "crob.at"
+	}
+]

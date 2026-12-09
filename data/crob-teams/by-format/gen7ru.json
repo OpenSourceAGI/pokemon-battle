@@ -1,0 +1,50 @@
+[
+	{
+		"id": "m_5LcVOg",
+		"url": "https://crob.at/m_5LcVOg",
+		"name": "Metagross Poison Z Toxicroak Offense",
+		"author": "Loom",
+		"format": "gen7ru",
+		"formatName": "Gen 7 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 419,
+		"createdAt": "2026-07-12T04:28:27.246Z",
+		"species": [
+			"Toxicroak",
+			"Diancie",
+			"Donphan",
+			"Golisopod",
+			"Metagross",
+			"Noivern"
+		],
+		"setCount": 6,
+		"packed": "Toxicroak||PoisoniumZ|DrySkin|DrainPunch,GunkShot,SuckerPunch,SwordsDance|Jolly|,252,,,4,252|||||]Diancie||Leftovers|ClearBody|Moonblast,PowerGem,StealthRock,Toxic|Modest|168,,,180,,156||,0,,,,|||]Donphan||Leftovers|Sturdy|Earthquake,IceShard,KnockOff,RapidSpin|Adamant|248,96,76,,,88|||||]Golisopod||SitrusBerry|EmergencyExit|AquaJet,FirstImpression,LeechLife,Liquidation|Adamant|100,244,,,,164|||S||]Metagross||ChoiceBand|ClearBody|BulletPunch,Earthquake,MeteorMash,Pursuit|Adamant|,252,4,,,252|||||]Noivern||ChoiceScarf|Infiltrator|DracoMeteor,Hurricane,Switcheroo,Uturn|Timid|,,,252,4,252|||||",
+		"export": "Toxicroak @ Poisonium Z\nAbility: Dry Skin\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Drain Punch\n- Gunk Shot\n- Sucker Punch\n- Swords Dance\n\nDiancie @ Leftovers\nAbility: Clear Body\nModest Nature\nEVs: 168 HP / 180 SpA / 156 Spe\nIVs: 0 Atk\n- Moonblast\n- Power Gem\n- Stealth Rock\n- Toxic\n\nDonphan @ Leftovers\nAbility: Sturdy\nGender: M\nAdamant Nature\nEVs: 248 HP / 96 Atk / 76 Def / 88 Spe\n- Earthquake\n- Ice Shard\n- Knock Off\n- Rapid Spin\n\nGolisopod @ Sitrus Berry\nAbility: Emergency Exit\nShiny: Yes\nGender: M\nAdamant Nature\nEVs: 100 HP / 244 Atk / 164 Spe\n- Aqua Jet\n- First Impression\n- Leech Life\n- Liquidation\n\nMetagross @ Choice Band\nAbility: Clear Body\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Bullet Punch\n- Earthquake\n- Meteor Mash\n- Pursuit\n\nNoivern @ Choice Scarf\nAbility: Infiltrator\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Draco Meteor\n- Hurricane\n- Switcheroo\n- U-turn",
+		"source": "crob.at"
+	},
+	{
+		"id": "xA-25PRA",
+		"url": "https://crob.at/xA-25PRA",
+		"name": "Xatu and Toxicroak Offense",
+		"author": "Lighthouses",
+		"format": "gen7ru",
+		"formatName": "Gen 7 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 312,
+		"createdAt": "2026-07-12T04:28:27.246Z",
+		"species": [
+			"Xatu",
+			"Flygon",
+			"Golisopod",
+			"Metagross",
+			"Sceptile",
+			"Toxicroak"
+		],
+		"setCount": 6,
+		"packed": "Xatu||RockyHelmet|MagicBounce|HeatWave,Psyshock,Roost,Toxic|Timid|252,,,,40,216||,0,,,,|||]Flygon||ChoiceScarf|Levitate|Defog,Earthquake,Outrage,Uturn|Adamant|,252,,,4,252|||||]Golisopod||SitrusBerry|EmergencyExit|AquaJet,DrillRun,FirstImpression,LeechLife|Adamant|24,252,,,,232|||||]Metagross||WeaknessPolicy|ClearBody|BulletPunch,Earthquake,MeteorMash,StealthRock|Adamant|252,116,,,48,92|||||]Sceptile||Sceptilite|Overgrow|DragonPulse,LeafStorm,LeechSeed,Protect|Timid|,,4,252,,252||,0,,,,|||]Toxicroak||PoisoniumZ|DrySkin|DrainPunch,GunkShot,SuckerPunch,SwordsDance|Jolly|,252,,,4,252|||||",
+		"export": "Xatu @ Rocky Helmet\nAbility: Magic Bounce\nGender: M\nTimid Nature\nEVs: 252 HP / 40 SpD / 216 Spe\nIVs: 0 Atk\n- Heat Wave\n- Psyshock\n- Roost\n- Toxic\n\nFlygon @ Choice Scarf\nAbility: Levitate\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Defog\n- Earthquake\n- Outrage\n- U-turn\n\nGolisopod @ Sitrus Berry\nAbility: Emergency Exit\nGender: M\nAdamant Nature\nEVs: 24 HP / 252 Atk / 232 Spe\n- Aqua Jet\n- Drill Run\n- First Impression\n- Leech Life\n\nMetagross @ Weakness Policy\nAbility: Clear Body\nAdamant Nature\nEVs: 252 HP / 116 Atk / 48 SpD / 92 Spe\n- Bullet Punch\n- Earthquake\n- Meteor Mash\n- Stealth Rock\n\nSceptile @ Sceptilite\nAbility: Overgrow\nGender: M\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Dragon Pulse\n- Leaf Storm\n- Leech Seed\n- Protect\n\nToxicroak @ Poisonium Z\nAbility: Dry Skin\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Drain Punch\n- Gunk Shot\n- Sucker Punch\n- Swords Dance",
+		"source": "crob.at"
+	}
+]

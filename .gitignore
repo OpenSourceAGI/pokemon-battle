@@ -13,6 +13,7 @@ npm-debug.log
 .eslintcache
 .eslintcache-no-types
 /tools/set-import/sets
+/data/crob-teams/.scrape-checkpoint.json
 databases/*.db*
 *.o
 *.o.dSYM

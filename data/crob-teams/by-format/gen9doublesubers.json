@@ -1,0 +1,50 @@
+[
+	{
+		"id": "PBhwJd",
+		"url": "https://crob.at/PBhwJd",
+		"name": "Multi-Team Example",
+		"author": "Anonymous",
+		"format": "gen9doublesubers",
+		"formatName": "Gen 9 Doubles Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid",
+		"views": 655,
+		"createdAt": "2026-03-24 19:08:53",
+		"species": [
+			"Moltres",
+			"Zamazenta",
+			"Darkrai",
+			"Hydrapple",
+			"Ting-Lu",
+			"Tinkaton"
+		],
+		"setCount": 6,
+		"packed": "Moltres||HeavyDutyBoots|FlameBody|Flamethrower,Roar,Uturn,Roost|Bold|248,,248,,,12|||||,,,,,Grass]Zamazenta||HeavyDutyBoots|DauntlessShield|CloseCombat,Crunch,StoneEdge,IceFang|Jolly|,252,,,4,252|||||,,,,,Fire]Darkrai||HeavyDutyBoots|BadDreams|DarkPulse,KnockOff,SludgeBomb,IceBeam|Timid|,,4,252,,252|||S||,,,,,Poison]Hydrapple||HeavyDutyBoots|Regenerator|NastyPlot,FickleBeam,GigaDrain,EarthPower|Bold|244,,172,88,,4|M|,0,,,,|||,,,,,Poison]Ting-Lu||Leftovers|VesselofRuin|Spikes,Ruination,Earthquake,Whirlwind|Careful|248,,8,,252,|||||,,,,,Water]Tinkaton||AirBalloon|MoldBreaker|StealthRock,GigatonHammer,Encore,ThunderWave|Jolly|240,36,,,,232|||||,,,,,Ghost",
+		"export": "Moltres @ Heavy-Duty Boots\nAbility: Flame Body\nTera Type: Grass\nEVs: 248 HP / 248 Def / 12 Spe\nBold Nature\n- Flamethrower\n- Roar\n- U-turn\n- Roost\n\nZamazenta @ Heavy-Duty Boots\nAbility: Dauntless Shield\nTera Type: Fire\nEVs: 252 Atk / 4 SpD / 252 Spe\nJolly Nature\n- Close Combat\n- Crunch\n- Stone Edge\n- Ice Fang\n\nDarkrai @ Heavy-Duty Boots\nAbility: Bad Dreams\nShiny: Yes\nTera Type: Poison\nEVs: 4 Def / 252 SpA / 252 Spe\nTimid Nature\n- Dark Pulse\n- Knock Off\n- Sludge Bomb\n- Ice Beam\n\nHydrapple (M) @ Heavy-Duty Boots\nAbility: Regenerator\nTera Type: Poison\nEVs: 244 HP / 172 Def / 88 SpA / 4 Spe\nBold Nature\nIVs: 0 Atk\n- Nasty Plot\n- Fickle Beam\n- Giga Drain\n- Earth Power\n\nTing-Lu @ Leftovers\nAbility: Vessel of Ruin\nTera Type: Water\nEVs: 248 HP / 8 Def / 252 SpD\nCareful Nature\n- Spikes\n- Ruination\n- Earthquake\n- Whirlwind\n\nTinkaton @ Air Balloon\nAbility: Mold Breaker\nTera Type: Ghost\nEVs: 240 HP / 36 Atk / 232 Spe\nJolly Nature\n- Stealth Rock\n- Gigaton Hammer\n- Encore\n- Thunder Wave",
+		"source": "crob.at"
+	},
+	{
+		"id": "AMUTAD",
+		"url": "https://crob.at/AMUTAD",
+		"name": "Actual Rain Team?",
+		"author": "JessyDaBesty",
+		"format": "gen9doublesubers",
+		"formatName": "Gen 9 Doubles Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid",
+		"views": 315,
+		"createdAt": "2026-11-01 17:22:07",
+		"species": [
+			"Kyogre",
+			"Jolteon",
+			"Kilowattrel",
+			"Archaludon",
+			"Amoonguss",
+			"Basculegion"
+		],
+		"setCount": 6,
+		"packed": "Rainer|Kyogre|Leftovers|Drizzle|WaterSpout,Thunder,AncientPower,CalmMind|Mild|4,,,252,,252||,0,,,,|S||,,,,,Electric]Zeus|Jolteon|AssaultVest|VoltAbsorb|Agility,Discharge,Electroweb,WeatherBall|Modest|,,,252,4,252||,0,,,,|||]Icarus|Kilowattrel|Magnet|VoltAbsorb|Discharge,AirSlash,Protect,Electroweb|Hasty|,4,,252,,252||,0,,,,|||]Dragoon|Archaludon|ChoiceSpecs|Stamina|ElectroShot,DracoMeteor,DarkPulse,AuraSphere|Timid|4,,,252,,252||,0,,,,|||]Sussy|Amoonguss|Leftovers|Regenerator|PollenPuff,RagePowder,Toxic,SludgeBomb|Modest|248,,,252,8,||,0,,,,|||]Basculegion||WeaknessPolicy|SwiftSwim|FlipTurn,Agility,LastRespects,WaveCrash|Adamant|4,252,,,,252|M||||",
+		"export": "Rainer (Kyogre) @ Leftovers\nAbility: Drizzle\nShiny: Yes\nTera Type: Electric\nEVs: 4 HP / 252 SpA / 252 Spe\nMild Nature\nIVs: 0 Atk\n- Water Spout\n- Thunder\n- Ancient Power\n- Calm Mind\n\nZeus (Jolteon) @ Assault Vest\nAbility: Volt Absorb\nEVs: 252 SpA / 4 SpD / 252 Spe\nModest Nature\nIVs: 0 Atk\n- Agility\n- Discharge\n- Electroweb\n- Weather Ball\n\nIcarus (Kilowattrel) @ Magnet\nAbility: Volt Absorb\nEVs: 4 Atk / 252 SpA / 252 Spe\nHasty Nature\nIVs: 0 Atk\n- Discharge\n- Air Slash\n- Protect\n- Electroweb\n\nDragoon (Archaludon) @ Choice Specs\nAbility: Stamina\nEVs: 4 HP / 252 SpA / 252 Spe\nTimid Nature\nIVs: 0 Atk\n- Electro Shot\n- Draco Meteor\n- Dark Pulse\n- Aura Sphere\n\nSussy (Amoonguss) @ Leftovers\nAbility: Regenerator\nEVs: 248 HP / 252 SpA / 8 SpD\nModest Nature\nIVs: 0 Atk\n- Pollen Puff\n- Rage Powder\n- Toxic\n- Sludge Bomb\n\nBasculegion (M) @ Weakness Policy\nAbility: Swift Swim\nEVs: 4 HP / 252 Atk / 252 Spe\nAdamant Nature\n- Flip Turn\n- Agility\n- Last Respects\n- Wave Crash",
+		"source": "crob.at"
+	}
+]

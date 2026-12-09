@@ -1,0 +1,50 @@
+[
+	{
+		"id": "suAd3G3l",
+		"url": "https://crob.at/suAd3G3l",
+		"name": "Boom Spam Special Offense",
+		"author": "Exiline",
+		"format": "gen3ubers",
+		"formatName": "Gen 3 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 330,
+		"createdAt": "2026-10-30T18:06:03.886Z",
+		"species": [
+			"Mewtwo",
+			"Deoxys-Attack",
+			"Kyogre",
+			"Latios",
+			"Metagross",
+			"Snorlax"
+		],
+		"setCount": 6,
+		"packed": "Mewtwo||LumBerry|Pressure|FireBlast,IceBeam,SelfDestruct,Thunder|Rash|,36,,252,,220|||||]Deoxys-Attack||PetayaBerry|Pressure|IceBeam,Substitute,Superpower,Thunder|Naive|,4,,252,,252||30,,,,,|||]Kyogre||Leftovers|Drizzle|CalmMind,IceBeam,Substitute,Surf|Modest|252,,,152,,104||,0,,,,|||]Latios||SoulDew|Levitate|DragonClaw,HiddenPowerFire,IceBeam,Thunder|Timid|,,,252,4,252||,2,,30,,30|||]Metagross||Leftovers|ClearBody|Earthquake,Explosion,MeteorMash,Pursuit|Adamant|252,180,20,,56,|||||]Snorlax||ChoiceBand|ThickFat|BodySlam,Earthquake,SelfDestruct,ShadowBall|Adamant|52,252,28,,176,|||||",
+		"export": "Mewtwo @ Lum Berry\nAbility: Pressure\nRash Nature\nEVs: 36 Atk / 252 SpA / 220 Spe\n- Fire Blast\n- Ice Beam\n- Self-Destruct\n- Thunder\n\nDeoxys-Attack @ Petaya Berry\nAbility: Pressure\nNaive Nature\nEVs: 4 Atk / 252 SpA / 252 Spe\nIVs: 30 HP\n- Ice Beam\n- Substitute\n- Superpower\n- Thunder\n\nKyogre @ Leftovers\nAbility: Drizzle\nModest Nature\nEVs: 252 HP / 152 SpA / 104 Spe\nIVs: 0 Atk\n- Calm Mind\n- Ice Beam\n- Substitute\n- Surf\n\nLatios @ Soul Dew\nAbility: Levitate\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 2 Atk / 30 SpA / 30 Spe\n- Dragon Claw\n- Hidden Power Fire\n- Ice Beam\n- Thunder\n\nMetagross @ Leftovers\nAbility: Clear Body\nAdamant Nature\nEVs: 252 HP / 180 Atk / 20 Def / 56 SpD\n- Earthquake\n- Explosion\n- Meteor Mash\n- Pursuit\n\nSnorlax @ Choice Band\nAbility: Thick Fat\nGender: M\nAdamant Nature\nEVs: 52 HP / 252 Atk / 28 Def / 176 SpD\n- Body Slam\n- Earthquake\n- Self-Destruct\n- Shadow Ball",
+		"source": "crob.at"
+	},
+	{
+		"id": "FZhksz_h",
+		"url": "https://crob.at/FZhksz_h",
+		"name": "Rayquaza Rain Bulky Offense",
+		"author": "Holy Ghost",
+		"format": "gen3ubers",
+		"formatName": "Gen 3 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 297,
+		"createdAt": "2026-10-30T18:06:03.886Z",
+		"species": [
+			"Kyogre",
+			"Blissey",
+			"Deoxys-Attack",
+			"Forretress",
+			"Latios",
+			"Rayquaza"
+		],
+		"setCount": 6,
+		"packed": "Kyogre||LumBerry|Drizzle|HydroPump,IceBeam,Thunder,ThunderWave|Modest|160,,48,252,,48|||||]Blissey||Leftovers|NaturalCure|SeismicToss,SoftBoiled,Toxic,Wish|Bold|4,,252,,252,|||||]Deoxys-Attack||SpellTag|Pressure|ShadowBall,SolarBeam,Superpower,Thunder|Lonely|,252,,4,,252|||||]Forretress||Leftovers|Sturdy|Earthquake,Explosion,RapidSpin,Spikes|Adamant|252,92,,,164,|||||]Latios||SoulDew|Levitate|DragonClaw,Recover,Refresh,Thunder|Modest|4,,,252,,252||,0,,,,|||]Rayquaza||ChoiceBand|AirLock|DoubleEdge,ExtremeSpeed,HiddenPowerFlying,Overheat|Adamant|,252,,,4,252||30,30,30,30,30,|||",
+		"export": "Kyogre @ Lum Berry\nAbility: Drizzle\nModest Nature\nEVs: 160 HP / 48 Def / 252 SpA / 48 Spe\n- Hydro Pump\n- Ice Beam\n- Thunder\n- Thunder Wave\n\nBlissey @ Leftovers\nAbility: Natural Cure\nBold Nature\nEVs: 4 HP / 252 Def / 252 SpD\n- Seismic Toss\n- Soft-Boiled\n- Toxic\n- Wish\n\nDeoxys-Attack @ Spell Tag\nAbility: Pressure\nLonely Nature\nEVs: 252 Atk / 4 SpA / 252 Spe\n- Shadow Ball\n- Solar Beam\n- Superpower\n- Thunder\n\nForretress @ Leftovers\nAbility: Sturdy\nGender: M\nAdamant Nature\nEVs: 252 HP / 92 Atk / 164 SpD\n- Earthquake\n- Explosion\n- Rapid Spin\n- Spikes\n\nLatios @ Soul Dew\nAbility: Levitate\nModest Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Dragon Claw\n- Recover\n- Refresh\n- Thunder\n\nRayquaza @ Choice Band\nAbility: Air Lock\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\nIVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD\n- Double-Edge\n- Extreme Speed\n- Hidden Power Flying\n- Overheat",
+		"source": "crob.at"
+	}
+]

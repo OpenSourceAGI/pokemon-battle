@@ -1,0 +1,26 @@
+[
+	{
+		"id": "8BJj72bv",
+		"url": "https://crob.at/8BJj72bv",
+		"name": "M-Latios Offensive Psychic (Eien)",
+		"author": "Smogon",
+		"format": "gen7monotype",
+		"formatName": "Gen 7 Monotype",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 285,
+		"createdAt": "2026-10-30T18:06:04.739Z",
+		"species": [
+			"Victini",
+			"Celebi",
+			"Latias",
+			"Latios",
+			"Metagross",
+			"Mew"
+		],
+		"setCount": 6,
+		"packed": "Victini||NormaliumZ|VictoryStar|Celebrate,FocusBlast,StoredPower,Vcreate|Naive|,4,,252,,252|||||]Celebi||ColburBerry|NaturalCure|GigaDrain,HealingWish,Recover,StealthRock|Bold|252,,88,,72,96||,0,,,,|||]Latias||ChoiceScarf|Levitate|Defog,DracoMeteor,HealingWish,Psyshock|Timid|,,,252,4,252||,0,,,,|||]Latios||Latiosite|Levitate|CalmMind,Psychic,Roost,Thunderbolt|Timid|,,4,252,,252||,0,,,,|||]Metagross||ChoiceBand|ClearBody|BulletPunch,MeteorMash,Pursuit,ZenHeadbutt|Adamant|76,252,,,,180|||||]Mew||Leftovers|Synchronize|KnockOff,Roost,Taunt,WillOWisp|Jolly|252,,,,120,136|||||",
+		"export": "Victini @ Normalium Z\nAbility: Victory Star\nNaive Nature\nEVs: 4 Atk / 252 SpA / 252 Spe\n- Celebrate\n- Focus Blast\n- Stored Power\n- V-create\n\nCelebi @ Colbur Berry\nAbility: Natural Cure\nBold Nature\nEVs: 252 HP / 88 Def / 72 SpD / 96 Spe\nIVs: 0 Atk\n- Giga Drain\n- Healing Wish\n- Recover\n- Stealth Rock\n\nLatias @ Choice Scarf\nAbility: Levitate\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Defog\n- Draco Meteor\n- Healing Wish\n- Psyshock\n\nLatios @ Latiosite\nAbility: Levitate\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Psychic\n- Roost\n- Thunderbolt\n\nMetagross @ Choice Band\nAbility: Clear Body\nAdamant Nature\nEVs: 76 HP / 252 Atk / 180 Spe\n- Bullet Punch\n- Meteor Mash\n- Pursuit\n- Zen Headbutt\n\nMew @ Leftovers\nAbility: Synchronize\nJolly Nature\nEVs: 252 HP / 120 SpD / 136 Spe\n- Knock Off\n- Roost\n- Taunt\n- Will-O-Wisp",
+		"source": "crob.at"
+	}
+]

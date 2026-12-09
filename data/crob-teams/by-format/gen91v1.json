@@ -1,0 +1,107 @@
+[
+	{
+		"id": "5LaquDum",
+		"url": "https://crob.at/5LaquDum",
+		"name": "umpl (mist) (sample)",
+		"author": "frogfacts",
+		"format": "gen91v1",
+		"formatName": "Gen 9 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 462,
+		"createdAt": "2026-07-12T04:28:28.345Z",
+		"species": [
+			"Metagross",
+			"Manaphy",
+			"Roaring Moon"
+		],
+		"setCount": 3,
+		"packed": "Metagross||AssaultVest|ClearBody|BulletPunch,Earthquake,HeavySlam,PsychicFangs|Impish|248,132,96,,32,|||||]Manaphy||ChoiceSpecs|Hydration|AlluringVoice,EnergyBall,HydroPump,IceBeam|Bold|192,,244,72,,||,0,,,,|||]Roaring Moon||BoosterEnergy|Protosynthesis|Acrobatics,KnockOff,Outrage,Taunt|Jolly|24,252,48,,,184|||||",
+		"export": "Metagross @ Assault Vest\nAbility: Clear Body\nImpish Nature\nEVs: 248 HP / 132 Atk / 96 Def / 32 SpD\n- Bullet Punch\n- Earthquake\n- Heavy Slam\n- Psychic Fangs\n\nManaphy @ Choice Specs\nAbility: Hydration\nBold Nature\nEVs: 192 HP / 244 Def / 72 SpA\nIVs: 0 Atk\n- Alluring Voice\n- Energy Ball\n- Hydro Pump\n- Ice Beam\n\nRoaring Moon @ Booster Energy\nAbility: Protosynthesis\nJolly Nature\nEVs: 24 HP / 252 Atk / 48 Def / 184 Spe\n- Acrobatics\n- Knock Off\n- Outrage\n- Taunt",
+		"source": "crob.at"
+	},
+	{
+		"id": "W3LnzLQA",
+		"url": "https://crob.at/W3LnzLQA",
+		"name": "Smoky Castle",
+		"author": "fraun",
+		"format": "gen91v1",
+		"formatName": "Gen 9 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 425,
+		"createdAt": "2026-07-12T04:28:28.345Z",
+		"species": [
+			"Pecharunt",
+			"Primarina",
+			"Urshifu"
+		],
+		"setCount": 3,
+		"packed": "Pecharunt||MarangaBerry|PoisonPuppeteer|Curse,MalignantChain,PartingShot,Recover|Calm|120,,,,236,152||,0,,,,|||]Primarina||LifeOrb|Torrent|CalmMind,Encore,HydroCannon,Moonblast|Modest|144,,216,148,,||,0,,,,|||]Urshifu||LifeOrb|UnseenFist|Reversal,Substitute,SuckerPunch,WickedBlow|Adamant|,252,,,124,132|||||",
+		"export": "Pecharunt @ Maranga Berry\nAbility: Poison Puppeteer\nCalm Nature\nEVs: 120 HP / 236 SpD / 152 Spe\nIVs: 0 Atk\n- Curse\n- Malignant Chain\n- Parting Shot\n- Recover\n\nPrimarina @ Life Orb\nAbility: Torrent\nGender: M\nModest Nature\nEVs: 144 HP / 216 Def / 148 SpA\nIVs: 0 Atk\n- Calm Mind\n- Encore\n- Hydro Cannon\n- Moonblast\n\nUrshifu @ Life Orb\nAbility: Unseen Fist\nGender: M\nAdamant Nature\nEVs: 252 Atk / 124 SpD / 132 Spe\n- Reversal\n- Substitute\n- Sucker Punch\n- Wicked Blow",
+		"source": "crob.at"
+	},
+	{
+		"id": "UiOoMfj0",
+		"url": "https://crob.at/UiOoMfj0",
+		"name": "Cornbread",
+		"author": "delemon & glitched",
+		"format": "gen91v1",
+		"formatName": "Gen 9 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 398,
+		"createdAt": "2026-07-12T04:28:28.345Z",
+		"species": [
+			"Iron Valiant",
+			"Garchomp",
+			"Volcanion"
+		],
+		"setCount": 3,
+		"packed": "Iron Valiant||BoosterEnergy|QuarkDrive|Disable,Encore,Moonblast,Protect|Timid|248,,212,,,48|||||]Garchomp||LifeOrb|RoughSkin|Earthquake,Outrage,ScaleShot,SwordsDance|Adamant|,220,,,64,224|||||]Volcanion||AirBalloon|WaterAbsorb|Overheat,SludgeWave,SteamEruption,Substitute|Modest|240,,4,168,,96|||||",
+		"export": "Iron Valiant @ Booster Energy\nAbility: Quark Drive\nTimid Nature\nEVs: 248 HP / 212 Def / 48 Spe\n- Disable\n- Encore\n- Moonblast\n- Protect\n\nGarchomp @ Life Orb\nAbility: Rough Skin\nGender: M\nAdamant Nature\nEVs: 220 Atk / 64 SpD / 224 Spe\n- Earthquake\n- Outrage\n- Scale Shot\n- Swords Dance\n\nVolcanion @ Air Balloon\nAbility: Water Absorb\nModest Nature\nEVs: 240 HP / 4 Def / 168 SpA / 96 Spe\n- Overheat\n- Sludge Wave\n- Steam Eruption\n- Substitute",
+		"source": "crob.at"
+	},
+	{
+		"id": "lAkv4IOF",
+		"url": "https://crob.at/lAkv4IOF",
+		"name": "Clear Skies V6",
+		"author": "dfs master",
+		"format": "gen91v1",
+		"formatName": "Gen 9 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 387,
+		"createdAt": "2026-07-12T04:28:28.345Z",
+		"species": [
+			"Florges-Orange",
+			"Scizor",
+			"Walking Wake"
+		],
+		"setCount": 3,
+		"packed": "Florges-Orange||Leftovers|FlowerVeil|CalmMind,Charm,Moonblast,Synthesis|Bold|252,,252,,,4||,0,,,,|||]Scizor||LifeOrb|Technician|BulletPunch,CloseCombat,DualWingbeat,SwordsDance|Adamant|216,252,40,,,|||||]Walking Wake||BoosterEnergy|Protosynthesis|DracoMeteor,Flamethrower,HydroPump,KnockOff|Timid|,,,224,84,200|||||",
+		"export": "Florges-Orange @ Leftovers\nAbility: Flower Veil\nBold Nature\nEVs: 252 HP / 252 Def / 4 Spe\nIVs: 0 Atk\n- Calm Mind\n- Charm\n- Moonblast\n- Synthesis\n\nScizor @ Life Orb\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 216 HP / 252 Atk / 40 Def\n- Bullet Punch\n- Close Combat\n- Dual Wingbeat\n- Swords Dance\n\nWalking Wake @ Booster Energy\nAbility: Protosynthesis\nTimid Nature\nEVs: 224 SpA / 84 SpD / 200 Spe\n- Draco Meteor\n- Flamethrower\n- Hydro Pump\n- Knock Off",
+		"source": "crob.at"
+	},
+	{
+		"id": "uzdgCcVq",
+		"url": "https://crob.at/uzdgCcVq",
+		"name": "Graveyard Blossoms",
+		"author": "fraun",
+		"format": "gen91v1",
+		"formatName": "Gen 9 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 299,
+		"createdAt": "2026-07-12T04:28:28.345Z",
+		"species": [
+			"Manaphy",
+			"Goodra-Hisui",
+			"Skeledirge"
+		],
+		"setCount": 3,
+		"packed": "Manaphy||ChoiceSpecs|Hydration|AlluringVoice,EnergyBall,HydroPump,IceBeam|Modest|136,,112,240,,20||,0,,,,|||]Goodra-Hisui||ChoiceBand|SapSipper|Earthquake,HeavySlam,Outrage,SkitterSmack|Adamant|252,252,,,4,|||||]Skeledirge||MarangaBerry|Unaware|Encore,SlackOff,TorchSong,WillOWisp|Calm|252,,,,252,4||,0,,,,|||",
+		"export": "Manaphy @ Choice Specs\nAbility: Hydration\nModest Nature\nEVs: 136 HP / 112 Def / 240 SpA / 20 Spe\nIVs: 0 Atk\n- Alluring Voice\n- Energy Ball\n- Hydro Pump\n- Ice Beam\n\nGoodra-Hisui @ Choice Band\nAbility: Sap Sipper\nGender: M\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 SpD\n- Earthquake\n- Heavy Slam\n- Outrage\n- Skitter Smack\n\nSkeledirge @ Maranga Berry\nAbility: Unaware\nGender: M\nCalm Nature\nEVs: 252 HP / 252 SpD / 4 Spe\nIVs: 0 Atk\n- Encore\n- Slack Off\n- Torch Song\n- Will-O-Wisp",
+		"source": "crob.at"
+	}
+]

@@ -1,0 +1,50 @@
+[
+	{
+		"id": "PaKejdft",
+		"url": "https://crob.at/PaKejdft",
+		"name": "Skunk Offense",
+		"author": "MrAldo",
+		"format": "gen5ru",
+		"formatName": "Gen 5 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 302,
+		"createdAt": "2026-07-12T04:28:26.424Z",
+		"species": [
+			"Steelix",
+			"Aerodactyl",
+			"Magneton",
+			"Sceptile",
+			"Skuntank",
+			"Uxie"
+		],
+		"setCount": 6,
+		"packed": "Steelix||Leftovers|Sturdy|Earthquake,Roar,StealthRock,Toxic|Impish|252,4,184,,44,24|||||]Aerodactyl||LifeOrb|Pressure|Earthquake,FireBlast,Roost,StoneEdge|Hasty|,220,,36,,252|||||]Magneton||ChoiceScarf|MagnetPull|FlashCannon,HiddenPowerFire,Thunderbolt,VoltSwitch|Timid|4,,,252,,252||,2,,30,,30|||]Sceptile||FlyingGem|Unburden|Acrobatics,HiddenPowerFire,LeafStorm,RockSlide|Mild|,4,,252,,252||,30,,30,,30|||]Skuntank||LifeOrb|Aftermath|Crunch,FireBlast,Pursuit,SuckerPunch|Lonely|,252,,4,,252|||||]Uxie||Leftovers|Levitate|CalmMind,Psychic,SignalBeam,Substitute|Timid|96,,,188,,224||,0,,,,|||",
+		"export": "Steelix @ Leftovers\nAbility: Sturdy\nGender: M\nImpish Nature\nEVs: 252 HP / 4 Atk / 184 Def / 44 SpD / 24 Spe\n- Earthquake\n- Roar\n- Stealth Rock\n- Toxic\n\nAerodactyl @ Life Orb\nAbility: Pressure\nGender: M\nHasty Nature\nEVs: 220 Atk / 36 SpA / 252 Spe\n- Earthquake\n- Fire Blast\n- Roost\n- Stone Edge\n\nMagneton @ Choice Scarf\nAbility: Magnet Pull\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 2 Atk / 30 SpA / 30 Spe\n- Flash Cannon\n- Hidden Power Fire\n- Thunderbolt\n- Volt Switch\n\nSceptile @ Flying Gem\nAbility: Unburden\nGender: M\nMild Nature\nEVs: 4 Atk / 252 SpA / 252 Spe\nIVs: 30 Atk / 30 SpA / 30 Spe\n- Acrobatics\n- Hidden Power Fire\n- Leaf Storm\n- Rock Slide\n\nSkuntank @ Life Orb\nAbility: Aftermath\nGender: M\nLonely Nature\nEVs: 252 Atk / 4 SpA / 252 Spe\n- Crunch\n- Fire Blast\n- Pursuit\n- Sucker Punch\n\nUxie @ Leftovers\nAbility: Levitate\nTimid Nature\nEVs: 96 HP / 188 SpA / 224 Spe\nIVs: 0 Atk\n- Calm Mind\n- Psychic\n- Signal Beam\n- Substitute",
+		"source": "crob.at"
+	},
+	{
+		"id": "oHWLtmHx",
+		"url": "https://crob.at/oHWLtmHx",
+		"name": "Gen 5 RU Sample Team",
+		"author": "Smogon",
+		"format": "gen5ru",
+		"formatName": "Gen 5 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 296,
+		"createdAt": "2026-07-12T04:28:26.424Z",
+		"species": [
+			"Sigilyph",
+			"Absol",
+			"Amoonguss",
+			"Emboar",
+			"Regirock",
+			"Seismitoad"
+		],
+		"setCount": 6,
+		"packed": "Sigilyph||LifeOrb|MagicGuard|EnergyBall,HeatWave,Psychic,Roost|Timid|,,,252,4,252||,0,,,,|||]Absol||DreadPlate|Justified|NightSlash,Pursuit,SuckerPunch,Superpower|Adamant|,252,,,4,252|||||]Amoonguss||BlackSludge|Regenerator|ClearSmog,GigaDrain,HiddenPowerFire,StunSpore|Calm|252,,88,52,116,||,2,,30,,30|||]Emboar||ChoiceScarf|Blaze|FlareBlitz,StoneEdge,Superpower,WildCharge|Jolly|,252,,,4,252|||||]Regirock||Leftovers|ClearBody|Protect,RockSlide,StealthRock,Toxic|Careful|252,4,,,252,|||||]Seismitoad||Leftovers|WaterAbsorb|EarthPower,SludgeBomb,Substitute,Toxic|Timid|252,,,44,,212||,0,,,,|||",
+		"export": "Sigilyph @ Life Orb\nAbility: Magic Guard\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Energy Ball\n- Heat Wave\n- Psychic\n- Roost\n\nAbsol @ Dread Plate\nAbility: Justified\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Night Slash\n- Pursuit\n- Sucker Punch\n- Superpower\n\nAmoonguss @ Black Sludge\nAbility: Regenerator\nGender: F\nCalm Nature\nEVs: 252 HP / 88 Def / 52 SpA / 116 SpD\nIVs: 2 Atk / 30 SpA / 30 Spe\n- Clear Smog\n- Giga Drain\n- Hidden Power Fire\n- Stun Spore\n\nEmboar @ Choice Scarf\nAbility: Blaze\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Flare Blitz\n- Stone Edge\n- Superpower\n- Wild Charge\n\nRegirock @ Leftovers\nAbility: Clear Body\nCareful Nature\nEVs: 252 HP / 4 Atk / 252 SpD\n- Protect\n- Rock Slide\n- Stealth Rock\n- Toxic\n\nSeismitoad @ Leftovers\nAbility: Water Absorb\nGender: M\nTimid Nature\nEVs: 252 HP / 44 SpA / 212 Spe\nIVs: 0 Atk\n- Earth Power\n- Sludge Bomb\n- Substitute\n- Toxic",
+		"source": "crob.at"
+	}
+]

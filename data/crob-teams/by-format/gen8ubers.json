@@ -1,0 +1,26 @@
+[
+	{
+		"id": "aW77pjR9",
+		"url": "https://crob.at/aW77pjR9",
+		"name": "LO Marshadow + CM Offensive Kyogre Balance",
+		"author": "TrueNora",
+		"format": "gen8ubers",
+		"formatName": "Gen 8 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 351,
+		"createdAt": "2026-10-30T18:06:05.116Z",
+		"species": [
+			"Marshadow",
+			"Eternatus",
+			"Kyogre",
+			"Landorus-Therian",
+			"Necrozma-Dusk-Mane",
+			"Yveltal"
+		],
+		"setCount": 6,
+		"packed": "Marshadow||LifeOrb|Technician|BulkUp,LowKick,ShadowSneak,SpectralThief|Adamant|,252,,,4,252|||||]Eternatus||HeavyDutyBoots|Pressure|DynamaxCannon,MysticalFire,Recover,Toxic|Timid|164,,,,252,92|||||]Kyogre||LumBerry|Drizzle|CalmMind,IceBeam,OriginPulse,ThunderWave|Modest|252,,124,116,,16||,0,,,,|||]Landorus-Therian||Leftovers|Intimidate|Earthquake,StealthRock,Toxic,Uturn|Impish|248,,252,,,8|||||]Necrozma-Dusk-Mane||Leftovers|PrismArmor|DragonDance,KnockOff,MorningSun,SunsteelStrike|Careful|252,,,,136,120|||||]Yveltal||HeavyDutyBoots|DarkAura|Defog,KnockOff,Roost,Uturn|Jolly|72,,,,252,184|||||",
+		"export": "Marshadow @ Life Orb\nAbility: Technician\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Bulk Up\n- Low Kick\n- Shadow Sneak\n- Spectral Thief\n\nEternatus @ Heavy-Duty Boots\nAbility: Pressure\nTimid Nature\nEVs: 164 HP / 252 SpD / 92 Spe\n- Dynamax Cannon\n- Mystical Fire\n- Recover\n- Toxic\n\nKyogre @ Lum Berry\nAbility: Drizzle\nModest Nature\nEVs: 252 HP / 124 Def / 116 SpA / 16 Spe\nIVs: 0 Atk\n- Calm Mind\n- Ice Beam\n- Origin Pulse\n- Thunder Wave\n\nLandorus-Therian @ Leftovers\nAbility: Intimidate\nImpish Nature\nEVs: 248 HP / 252 Def / 8 Spe\n- Earthquake\n- Stealth Rock\n- Toxic\n- U-turn\n\nNecrozma-Dusk-Mane @ Leftovers\nAbility: Prism Armor\nCareful Nature\nEVs: 252 HP / 136 SpD / 120 Spe\n- Dragon Dance\n- Knock Off\n- Morning Sun\n- Sunsteel Strike\n\nYveltal @ Heavy-Duty Boots\nAbility: Dark Aura\nJolly Nature\nEVs: 72 HP / 252 SpD / 184 Spe\n- Defog\n- Knock Off\n- Roost\n- U-turn",
+		"source": "crob.at"
+	}
+]

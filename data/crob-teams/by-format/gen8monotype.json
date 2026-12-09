@@ -1,0 +1,26 @@
+[
+	{
+		"id": "eDl_tgij",
+		"url": "https://crob.at/eDl_tgij",
+		"name": "[Poison] Balanced",
+		"author": "diegoblu",
+		"format": "gen8monotype",
+		"formatName": "Gen 8 Monotype",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 319,
+		"createdAt": "2026-10-30T18:06:04.971Z",
+		"species": [
+			"Toxapex",
+			"Amoonguss",
+			"Crobat",
+			"Drapion",
+			"Nidoking",
+			"Nihilego"
+		],
+		"setCount": 6,
+		"packed": "Toxapex||BlackSludge|Regenerator|Haze,Recover,Scald,Toxic|Calm|252,,128,,120,8||,0,,,,|||]Amoonguss||RockyHelmet|Regenerator|FoulPlay,GigaDrain,Spore,Synthesis|Bold|252,,252,,4,||,0,,,,|||]Crobat||HeavyDutyBoots|Infiltrator|BraveBird,Defog,Roost,Toxic|Jolly|248,,88,,,172|||||]Drapion||BlackSludge|BattleArmor|KnockOff,PoisonJab,Protect,Taunt|Careful|224,,,,216,68|||||]Nidoking||LifeOrb|SheerForce|EarthPower,Flamethrower,IceBeam,SludgeWave|Timid|,,4,252,,252||,0,,,,|||]Nihilego||BlackSludge|BeastBoost|GrassKnot,PowerGem,StealthRock,Thunderbolt|Timid|,,4,252,,252||,0,,,,|||",
+		"export": "Toxapex @ Black Sludge\nAbility: Regenerator\nGender: M\nCalm Nature\nEVs: 252 HP / 128 Def / 120 SpD / 8 Spe\nIVs: 0 Atk\n- Haze\n- Recover\n- Scald\n- Toxic\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\nIVs: 0 Atk\n- Foul Play\n- Giga Drain\n- Spore\n- Synthesis\n\nCrobat @ Heavy-Duty Boots\nAbility: Infiltrator\nGender: M\nJolly Nature\nEVs: 248 HP / 88 Def / 172 Spe\n- Brave Bird\n- Defog\n- Roost\n- Toxic\n\nDrapion @ Black Sludge\nAbility: Battle Armor\nGender: M\nCareful Nature\nEVs: 224 HP / 216 SpD / 68 Spe\n- Knock Off\n- Poison Jab\n- Protect\n- Taunt\n\nNidoking @ Life Orb\nAbility: Sheer Force\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Earth Power\n- Flamethrower\n- Ice Beam\n- Sludge Wave\n\nNihilego @ Black Sludge\nAbility: Beast Boost\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Grass Knot\n- Power Gem\n- Stealth Rock\n- Thunderbolt",
+		"source": "crob.at"
+	}
+]

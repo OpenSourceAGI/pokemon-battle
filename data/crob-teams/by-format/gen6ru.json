@@ -1,0 +1,74 @@
+[
+	{
+		"id": "echsoz2r",
+		"url": "https://crob.at/echsoz2r",
+		"name": "Standard BO Houndoom",
+		"author": "RU community",
+		"format": "gen6ru",
+		"formatName": "Gen 6 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 354,
+		"createdAt": "2026-07-12T04:28:26.846Z",
+		"species": [
+			"Slowking",
+			"Diancie",
+			"Flygon",
+			"Houndoom",
+			"Magneton",
+			"Venusaur"
+		],
+		"setCount": 6,
+		"packed": "Slowking||ColburBerry|Regenerator|NastyPlot,Psychic,Scald,SlackOff|Modest|252,,208,16,,32||,0,,,,|||]Diancie||Leftovers|ClearBody|DiamondStorm,HealBell,Moonblast,StealthRock|Sassy|252,,168,,88,|||||]Flygon||EarthPlate|Levitate|Defog,Earthquake,Roost,Uturn|Jolly|32,252,,,,224|||||]Houndoom||ChoiceScarf|Unnerve|DarkPulse,FireBlast,HiddenPowerIce,Pursuit|Hasty|,96,,160,,252||,30,30,,,|||]Magneton||Eviolite|MagnetPull|FlashCannon,HiddenPowerGround,Thunderbolt,VoltSwitch|Modest|,,,252,4,252||,1,,30,30,|||]Venusaur||BlackSludge|Overgrow|GigaDrain,KnockOff,SludgeBomb,Synthesis|Modest|252,,216,16,,24|||||",
+		"export": "Slowking @ Colbur Berry\nAbility: Regenerator\nGender: M\nModest Nature\nEVs: 252 HP / 208 Def / 16 SpA / 32 Spe\nIVs: 0 Atk\n- Nasty Plot\n- Psychic\n- Scald\n- Slack Off\n\nDiancie @ Leftovers\nAbility: Clear Body\nSassy Nature\nEVs: 252 HP / 168 Def / 88 SpD\n- Diamond Storm\n- Heal Bell\n- Moonblast\n- Stealth Rock\n\nFlygon @ Earth Plate\nAbility: Levitate\nGender: M\nJolly Nature\nEVs: 32 HP / 252 Atk / 224 Spe\n- Defog\n- Earthquake\n- Roost\n- U-turn\n\nHoundoom @ Choice Scarf\nAbility: Unnerve\nGender: M\nHasty Nature\nEVs: 96 Atk / 160 SpA / 252 Spe\nIVs: 30 Atk / 30 Def\n- Dark Pulse\n- Fire Blast\n- Hidden Power Ice\n- Pursuit\n\nMagneton @ Eviolite\nAbility: Magnet Pull\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 1 Atk / 30 SpA / 30 SpD\n- Flash Cannon\n- Hidden Power Ground\n- Thunderbolt\n- Volt Switch\n\nVenusaur @ Black Sludge\nAbility: Overgrow\nGender: M\nModest Nature\nEVs: 252 HP / 216 Def / 16 SpA / 24 Spe\n- Giga Drain\n- Knock Off\n- Sludge Bomb\n- Synthesis",
+		"source": "crob.at"
+	},
+	{
+		"id": "cfhujJ3l",
+		"url": "https://crob.at/cfhujJ3l",
+		"name": "Archeops Omastar Hyper Offense",
+		"author": "EviGaro",
+		"format": "gen6ru",
+		"formatName": "Gen 6 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 314,
+		"createdAt": "2026-07-12T04:28:26.846Z",
+		"species": [
+			"Archeops",
+			"Drapion",
+			"Glalie",
+			"Hitmonlee",
+			"Omastar",
+			"Sigilyph"
+		],
+		"setCount": 6,
+		"packed": "Archeops||FocusSash|Defeatist|Endeavor,HeadSmash,StealthRock,Taunt|Jolly|,252,4,,,252|||||]Drapion||ChoiceScarf|Sniper|BrickBreak,KnockOff,PoisonJab,Pursuit|Adamant|16,252,,,,240|||||]Glalie||Glalitite|InnerFocus|DoubleEdge,FreezeDry,IceShard,Spikes|Naive|,160,,96,,252|||||]Hitmonlee||LifeOrb|Reckless|CloseCombat,HighJumpKick,KnockOff,MachPunch|Adamant|,252,,,4,252|||||]Omastar||ShucaBerry|WeakArmor|HiddenPowerGrass,IceBeam,ShellSmash,Surf|Modest|,,,252,4,252||,0,,30,,|||]Sigilyph||LifeOrb|MagicGuard|AirSlash,CalmMind,HeatWave,Psychic|Timid|,,,252,4,252||,0,,,,|||",
+		"export": "Archeops @ Focus Sash\nAbility: Defeatist\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Endeavor\n- Head Smash\n- Stealth Rock\n- Taunt\n\nDrapion @ Choice Scarf\nAbility: Sniper\nGender: M\nAdamant Nature\nEVs: 16 HP / 252 Atk / 240 Spe\n- Brick Break\n- Knock Off\n- Poison Jab\n- Pursuit\n\nGlalie @ Glalitite\nAbility: Inner Focus\nGender: M\nNaive Nature\nEVs: 160 Atk / 96 SpA / 252 Spe\n- Double-Edge\n- Freeze-Dry\n- Ice Shard\n- Spikes\n\nHitmonlee @ Life Orb\nAbility: Reckless\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- High Jump Kick\n- Knock Off\n- Mach Punch\n\nOmastar @ Shuca Berry\nAbility: Weak Armor\nGender: M\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk / 30 SpA\n- Hidden Power Grass\n- Ice Beam\n- Shell Smash\n- Surf\n\nSigilyph @ Life Orb\nAbility: Magic Guard\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Air Slash\n- Calm Mind\n- Heat Wave\n- Psychic",
+		"source": "crob.at"
+	},
+	{
+		"id": "r2NBDRK1",
+		"url": "https://crob.at/r2NBDRK1",
+		"name": "SF Drud Balance",
+		"author": "atomicllamas",
+		"format": "gen6ru",
+		"formatName": "Gen 6 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 306,
+		"createdAt": "2026-07-12T04:28:26.846Z",
+		"species": [
+			"Druddigon",
+			"Emboar",
+			"Flygon",
+			"Slowking",
+			"Steelix",
+			"Venusaur"
+		],
+		"setCount": 6,
+		"packed": "Druddigon||LifeOrb|SheerForce|DragonClaw,FirePunch,IronHead,ThunderPunch|Adamant|56,252,,,4,196|||||]Emboar||ChoiceScarf|Blaze|FlareBlitz,Superpower,Toxic,WildCharge|Jolly|,252,,,4,252|||||]Flygon||Leftovers|Levitate|Defog,Earthquake,Roost,Uturn|Jolly|112,144,,,,252|||||]Slowking||ColburBerry|Regenerator|CalmMind,Scald,SlackOff,ThunderWave|Bold|248,,252,,,8||,0,,,,|||]Steelix||Leftovers|Sturdy|Earthquake,HeavySlam,StealthRock,Toxic|Adamant|244,136,,,128,|||||]Venusaur||BlackSludge|Overgrow|GigaDrain,KnockOff,SludgeBomb,Synthesis|Bold|248,,204,24,16,16|||||",
+		"export": "Druddigon @ Life Orb\nAbility: Sheer Force\nGender: M\nAdamant Nature\nEVs: 56 HP / 252 Atk / 4 SpD / 196 Spe\n- Dragon Claw\n- Fire Punch\n- Iron Head\n- Thunder Punch\n\nEmboar @ Choice Scarf\nAbility: Blaze\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Flare Blitz\n- Superpower\n- Toxic\n- Wild Charge\n\nFlygon @ Leftovers\nAbility: Levitate\nGender: M\nJolly Nature\nEVs: 112 HP / 144 Atk / 252 Spe\n- Defog\n- Earthquake\n- Roost\n- U-turn\n\nSlowking @ Colbur Berry\nAbility: Regenerator\nGender: M\nBold Nature\nEVs: 248 HP / 252 Def / 8 Spe\nIVs: 0 Atk\n- Calm Mind\n- Scald\n- Slack Off\n- Thunder Wave\n\nSteelix @ Leftovers\nAbility: Sturdy\nGender: M\nAdamant Nature\nEVs: 244 HP / 136 Atk / 128 SpD\n- Earthquake\n- Heavy Slam\n- Stealth Rock\n- Toxic\n\nVenusaur @ Black Sludge\nAbility: Overgrow\nGender: M\nBold Nature\nEVs: 248 HP / 204 Def / 24 SpA / 16 SpD / 16 Spe\n- Giga Drain\n- Knock Off\n- Sludge Bomb\n- Synthesis",
+		"source": "crob.at"
+	}
+]

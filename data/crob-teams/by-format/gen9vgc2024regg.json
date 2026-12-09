@@ -1,0 +1,122 @@
+[
+	{
+		"id": "egVUCYW-",
+		"url": "https://crob.at/egVUCYW-",
+		"name": "Gavin Michaels's 2025 Europe International Championships Open Team List",
+		"author": "Roaring Scarlet",
+		"format": "gen9vgc2024regg",
+		"formatName": "Gen 9 VGC 2024 Reg G",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 365,
+		"createdAt": "2026-10-30T18:06:06.072Z",
+		"species": [
+			"Urshifu-Rapid-Strike",
+			"Amoonguss",
+			"Chien-Pao",
+			"Iron Hands",
+			"Kyogre",
+			"Tornadus"
+		],
+		"setCount": 6,
+		"packed": "Urshifu-Rapid-Strike||ChoiceScarf|UnseenFist|AquaJet,CloseCombat,SurgingStrikes,Uturn|Adamant|,252,,,4,252|||||,,,,,Water]Amoonguss||RockyHelmet|Regenerator|ClearSmog,PollenPuff,RagePowder,Spore|Bold|236,,236,,36,||,,,,,27|||,,,,,Dark]Chien-Pao||FocusSash|SwordofRuin|IcicleCrash,Protect,SacredSword,SuckerPunch|Jolly|,252,4,,,252|||||,,,,,Stellar]Iron Hands||AssaultVest|QuarkDrive|DrainPunch,FakeOut,LowKick,WildCharge|Brave|76,180,12,,236,||,,,,,0|||,,,,,Grass]Kyogre||MysticWater|Drizzle|IceBeam,OriginPulse,Protect,WaterSpout|Modest|252,,52,156,4,44||,0,,,,|||,,,,,Grass]Tornadus||CovertCloak|Prankster|BleakwindStorm,RainDance,Tailwind,Taunt|Modest|252,,204,4,44,4||,0,,,,|||,,,,,Steel",
+		"export": "Urshifu-Rapid-Strike @ Choice Scarf\nAbility: Unseen Fist\nGender: M\nTera Type: Water\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Aqua Jet\n- Close Combat\n- Surging Strikes\n- U-turn\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nTera Type: Dark\nBold Nature\nEVs: 236 HP / 236 Def / 36 SpD\nIVs: 27 Spe\n- Clear Smog\n- Pollen Puff\n- Rage Powder\n- Spore\n\nChien-Pao @ Focus Sash\nAbility: Sword of Ruin\nTera Type: Stellar\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Icicle Crash\n- Protect\n- Sacred Sword\n- Sucker Punch\n\nIron Hands @ Assault Vest\nAbility: Quark Drive\nTera Type: Grass\nBrave Nature\nEVs: 76 HP / 180 Atk / 12 Def / 236 SpD\nIVs: 0 Spe\n- Drain Punch\n- Fake Out\n- Low Kick\n- Wild Charge\n\nKyogre @ Mystic Water\nAbility: Drizzle\nTera Type: Grass\nModest Nature\nEVs: 252 HP / 52 Def / 156 SpA / 4 SpD / 44 Spe\nIVs: 0 Atk\n- Ice Beam\n- Origin Pulse\n- Protect\n- Water Spout\n\nTornadus @ Covert Cloak\nAbility: Prankster\nTera Type: Steel\nModest Nature\nEVs: 252 HP / 204 Def / 4 SpA / 44 SpD / 4 Spe\nIVs: 0 Atk\n- Bleakwind Storm\n- Rain Dance\n- Tailwind\n- Taunt",
+		"source": "crob.at"
+	},
+	{
+		"id": "7voPD57D",
+		"url": "https://crob.at/7voPD57D",
+		"name": "Birmingham",
+		"author": "Roaring Scarlet",
+		"format": "gen9vgc2024regg",
+		"formatName": "Gen 9 VGC 2024 Reg G",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 307,
+		"createdAt": "2026-10-30T18:06:06.072Z",
+		"species": [
+			"Raging Bolt",
+			"Amoonguss",
+			"Chien-Pao",
+			"Chi-Yu",
+			"Flutter Mane",
+			"Zamazenta"
+		],
+		"setCount": 6,
+		"packed": "Raging Bolt||AssaultVest|Protosynthesis|DracoMeteor,Snarl,Thunderbolt,Thunderclap|Modest|184,,128,96,48,32||20,20,20,20,20,20|||,,,,,Electric]Amoonguss||RockyHelmet|Regenerator|Protect,RagePowder,SludgeBomb,Spore|Sassy|244,,188,,76,||,0,,,,27|||,,,,,Water]Chien-Pao||FocusSash|SwordofRuin|IceSpinner,Protect,SuckerPunch,ThroatChop|Jolly|,252,4,,,252|||||,,,,,Ghost]Chi-Yu||ChoiceScarf|BeadsofRuin|DarkPulse,HeatWave,Overheat,Snarl|Modest|68,,84,116,4,236||,0,,,,|||,,,,,Ghost]Flutter Mane||BoosterEnergy|Protosynthesis|IcyWind,Moonblast,ShadowBall,Taunt|Timid|244,,132,4,4,124||,0,,,,|||,,,,,Grass]Zamazenta||RustedShield|DauntlessShield|BodyPress,IronHead,Protect,WideGuard|Impish|92,4,156,,12,244|||||,,,,,Dragon",
+		"export": "Raging Bolt @ Assault Vest\nAbility: Protosynthesis\nTera Type: Electric\nModest Nature\nEVs: 184 HP / 128 Def / 96 SpA / 48 SpD / 32 Spe\nIVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe\n- Draco Meteor\n- Snarl\n- Thunderbolt\n- Thunderclap\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nTera Type: Water\nSassy Nature\nEVs: 244 HP / 188 Def / 76 SpD\nIVs: 0 Atk / 27 Spe\n- Protect\n- Rage Powder\n- Sludge Bomb\n- Spore\n\nChien-Pao @ Focus Sash\nAbility: Sword of Ruin\nTera Type: Ghost\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Ice Spinner\n- Protect\n- Sucker Punch\n- Throat Chop\n\nChi-Yu @ Choice Scarf\nAbility: Beads of Ruin\nTera Type: Ghost\nModest Nature\nEVs: 68 HP / 84 Def / 116 SpA / 4 SpD / 236 Spe\nIVs: 0 Atk\n- Dark Pulse\n- Heat Wave\n- Overheat\n- Snarl\n\nFlutter Mane @ Booster Energy\nAbility: Protosynthesis\nTera Type: Grass\nTimid Nature\nEVs: 244 HP / 132 Def / 4 SpA / 4 SpD / 124 Spe\nIVs: 0 Atk\n- Icy Wind\n- Moonblast\n- Shadow Ball\n- Taunt\n\nZamazenta @ Rusted Shield\nAbility: Dauntless Shield\nTera Type: Dragon\nImpish Nature\nEVs: 92 HP / 4 Atk / 156 Def / 12 SpD / 244 Spe\n- Body Press\n- Iron Head\n- Protect\n- Wide Guard",
+		"source": "crob.at"
+	},
+	{
+		"id": "XgUkch_U",
+		"url": "https://crob.at/XgUkch_U",
+		"name": "Oliver Eskolin's 2024 World Championships",
+		"author": "LovelyLuna",
+		"format": "gen9vgc2024regg",
+		"formatName": "Gen 9 VGC 2024 Reg G",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 307,
+		"createdAt": "2026-10-30T18:06:06.072Z",
+		"species": [
+			"Urshifu-Rapid-Strike",
+			"Amoonguss",
+			"Incineroar",
+			"Kyogre",
+			"Rillaboom",
+			"Roaring Moon"
+		],
+		"setCount": 6,
+		"packed": "Urshifu-Rapid-Strike||ChoiceScarf|UnseenFist|AquaJet,CloseCombat,SurgingStrikes,Uturn|Adamant|4,252,,,,252|||||,,,,,Ghost]Amoonguss||RockyHelmet|Regenerator|Protect,RagePowder,SludgeBomb,Spore|Bold|236,,236,,36,||,,,,,27|||,,,,,Steel]Incineroar||SafetyGoggles|Intimidate|FakeOut,KnockOff,PartingShot,WillOWisp|Impish|244,4,188,,36,36|||||,,,,,Ghost]Kyogre||Leftovers|Drizzle|CalmMind,IceBeam,OriginPulse,Protect|Modest|132,,108,156,4,108|||||,,,,,Grass]Rillaboom||AssaultVest|GrassySurge|DrumBeating,FakeOut,GrassyGlide,Uturn|Jolly|132,108,4,,12,252|||||,,,,,Fire]Roaring Moon||BoosterEnergy|Protosynthesis|Acrobatics,KnockOff,Protect,Tailwind|Jolly|252,4,84,,4,164|||||,,,,,Flying",
+		"export": "Urshifu-Rapid-Strike @ Choice Scarf\nAbility: Unseen Fist\nGender: M\nTera Type: Ghost\nAdamant Nature\nEVs: 4 HP / 252 Atk / 252 Spe\n- Aqua Jet\n- Close Combat\n- Surging Strikes\n- U-turn\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nTera Type: Steel\nBold Nature\nEVs: 236 HP / 236 Def / 36 SpD\nIVs: 27 Spe\n- Protect\n- Rage Powder\n- Sludge Bomb\n- Spore\n\nIncineroar @ Safety Goggles\nAbility: Intimidate\nGender: M\nTera Type: Ghost\nImpish Nature\nEVs: 244 HP / 4 Atk / 188 Def / 36 SpD / 36 Spe\n- Fake Out\n- Knock Off\n- Parting Shot\n- Will-O-Wisp\n\nKyogre @ Leftovers\nAbility: Drizzle\nTera Type: Grass\nModest Nature\nEVs: 132 HP / 108 Def / 156 SpA / 4 SpD / 108 Spe\n- Calm Mind\n- Ice Beam\n- Origin Pulse\n- Protect\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nGender: M\nTera Type: Fire\nJolly Nature\nEVs: 132 HP / 108 Atk / 4 Def / 12 SpD / 252 Spe\n- Drum Beating\n- Fake Out\n- Grassy Glide\n- U-turn\n\nRoaring Moon @ Booster Energy\nAbility: Protosynthesis\nTera Type: Flying\nJolly Nature\nEVs: 252 HP / 4 Atk / 84 Def / 4 SpD / 164 Spe\n- Acrobatics\n- Knock Off\n- Protect\n- Tailwind",
+		"source": "crob.at"
+	},
+	{
+		"id": "b0IUY-Un",
+		"url": "https://crob.at/b0IUY-Un",
+		"name": "Grant Weldon's 2024 Worlds Team",
+		"author": "Smogon",
+		"format": "gen9vgc2024regg",
+		"formatName": "Gen 9 VGC 2024 Reg G",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 300,
+		"createdAt": "2026-10-30T18:06:06.072Z",
+		"species": [
+			"Whimsicott",
+			"Amoonguss",
+			"Chi-Yu",
+			"Ditto",
+			"Regidrago",
+			"Zacian"
+		],
+		"setCount": 6,
+		"packed": "Whimsicott||CovertCloak|Prankster|Encore,Moonblast,SunnyDay,Tailwind|Timid|236,,,,164,108||,0,,,,|||,,,,,Steel]Amoonguss||SitrusBerry|Regenerator|Protect,RagePowder,SludgeBomb,Spore|Bold|244,,220,,44,||,0,,,,27|||,,,,,Water]Chi-Yu||FocusSash|BeadsofRuin|DarkPulse,HeatWave,Overheat,Protect|Timid|,,,252,4,252||,0,,,,|||,,,,,Fire]Ditto||ChoiceScarf|Imposter|Transform|Impish|252,4,252,,,|||||,,,,,Normal]Regidrago||LifeOrb|DragonsMaw|DracoMeteor,DragonEnergy,Protect,TeraBlast|Modest|4,,20,252,4,228||,0,,,,|||,,,,,Ghost]Zacian||RustedSword|IntrepidSword|IronHead,Protect,SacredSword,TeraBlast|Jolly|4,252,4,,68,180|||||,,,,,Ground",
+		"export": "Whimsicott @ Covert Cloak\nAbility: Prankster\nGender: M\nTera Type: Steel\nTimid Nature\nEVs: 236 HP / 164 SpD / 108 Spe\nIVs: 0 Atk\n- Encore\n- Moonblast\n- Sunny Day\n- Tailwind\n\nAmoonguss @ Sitrus Berry\nAbility: Regenerator\nGender: M\nTera Type: Water\nBold Nature\nEVs: 244 HP / 220 Def / 44 SpD\nIVs: 0 Atk / 27 Spe\n- Protect\n- Rage Powder\n- Sludge Bomb\n- Spore\n\nChi-Yu @ Focus Sash\nAbility: Beads of Ruin\nTera Type: Fire\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Dark Pulse\n- Heat Wave\n- Overheat\n- Protect\n\nDitto @ Choice Scarf\nAbility: Imposter\nTera Type: Normal\nImpish Nature\nEVs: 252 HP / 4 Atk / 252 Def\n- Transform\n\nRegidrago @ Life Orb\nAbility: Dragon's Maw\nTera Type: Ghost\nModest Nature\nEVs: 4 HP / 20 Def / 252 SpA / 4 SpD / 228 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Dragon Energy\n- Protect\n- Tera Blast\n\nZacian @ Rusted Sword\nAbility: Intrepid Sword\nTera Type: Ground\nJolly Nature\nEVs: 4 HP / 252 Atk / 4 Def / 68 SpD / 180 Spe\n- Iron Head\n- Protect\n- Sacred Sword\n- Tera Blast",
+		"source": "crob.at"
+	},
+	{
+		"id": "cnMbvYrY",
+		"url": "https://crob.at/cnMbvYrY",
+		"name": "Giulio Bassetti's 2025 Europe International Championships Open Team List",
+		"author": "Roaring Scarlet",
+		"format": "gen9vgc2024regg",
+		"formatName": "Gen 9 VGC 2024 Reg G",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 292,
+		"createdAt": "2026-10-30T18:06:06.072Z",
+		"species": [
+			"Urshifu-Rapid-Strike",
+			"Amoonguss",
+			"Indeedee-F",
+			"Lunala",
+			"Tornadus",
+			"Ursaluna"
+		],
+		"setCount": 6,
+		"packed": "Urshifu-Rapid-Strike||FocusSash|UnseenFist|CloseCombat,Protect,SurgingStrikes,Uturn|Adamant|,252,,,4,252|||||,,,,,Stellar]Amoonguss||RockyHelmet|Regenerator|PollenPuff,Protect,RagePowder,Spore|Bold|236,,236,,36,||,,,,,27|||,,,,,Water]Indeedee-F||PsychicSeed|PsychicSurge|AlluringVoice,FollowMe,HelpingHand,TrickRoom|Bold|252,,252,,4,||,0,,,,|||,,,,,Fairy]Lunala||PowerHerb|ShadowShield|ExpandingForce,MeteorBeam,MoongeistBeam,TrickRoom|Modest|220,,44,180,4,60||,0,,,,|||,,,,,Grass]Tornadus||CovertCloak|Prankster|BleakwindStorm,RainDance,Tailwind,Taunt|Modest|252,,204,4,44,4||,0,,,,|||,,,,,Dark]Ursaluna||FlameOrb|Guts|Earthquake,Facade,HeadlongRush,Protect|Brave|252,252,,,4,||,,,,,0|||,,,,,Ghost",
+		"export": "Urshifu-Rapid-Strike @ Focus Sash\nAbility: Unseen Fist\nGender: M\nTera Type: Stellar\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Protect\n- Surging Strikes\n- U-turn\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nTera Type: Water\nBold Nature\nEVs: 236 HP / 236 Def / 36 SpD\nIVs: 27 Spe\n- Pollen Puff\n- Protect\n- Rage Powder\n- Spore\n\nIndeedee-F @ Psychic Seed\nAbility: Psychic Surge\nTera Type: Fairy\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\nIVs: 0 Atk\n- Alluring Voice\n- Follow Me\n- Helping Hand\n- Trick Room\n\nLunala @ Power Herb\nAbility: Shadow Shield\nTera Type: Grass\nModest Nature\nEVs: 220 HP / 44 Def / 180 SpA / 4 SpD / 60 Spe\nIVs: 0 Atk\n- Expanding Force\n- Meteor Beam\n- Moongeist Beam\n- Trick Room\n\nTornadus @ Covert Cloak\nAbility: Prankster\nTera Type: Dark\nModest Nature\nEVs: 252 HP / 204 Def / 4 SpA / 44 SpD / 4 Spe\nIVs: 0 Atk\n- Bleakwind Storm\n- Rain Dance\n- Tailwind\n- Taunt\n\nUrsaluna @ Flame Orb\nAbility: Guts\nGender: M\nTera Type: Ghost\nBrave Nature\nEVs: 252 HP / 252 Atk / 4 SpD\nIVs: 0 Spe\n- Earthquake\n- Facade\n- Headlong Rush\n- Protect",
+		"source": "crob.at"
+	}
+]

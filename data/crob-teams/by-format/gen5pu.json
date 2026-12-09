@@ -1,0 +1,122 @@
+[
+	{
+		"id": "ZoLZtaLq",
+		"url": "https://crob.at/ZoLZtaLq",
+		"name": "Gen 5 PU Sample Team",
+		"author": "Smogon",
+		"format": "gen5pu",
+		"formatName": "Gen 5 PU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 326,
+		"createdAt": "2026-11-22T04:01:02.613Z",
+		"species": [
+			"Stunfisk",
+			"Arbok",
+			"Maractus",
+			"Monferno",
+			"Pelipper",
+			"Zweilous"
+		],
+		"setCount": 6,
+		"packed": "Stunfisk||Leftovers|Static|Discharge,EarthPower,SludgeBomb,StealthRock|Bold|252,,184,,,72||,0,,,,|S||]Arbok||BlackSludge|Intimidate|DragonTail,Earthquake,PoisonJab,Switcheroo|Impish|200,,228,,,80|||||]Maractus||OccaBerry|WaterAbsorb|GigaDrain,HiddenPowerFlying,Spikes,Synthesis|Bold|252,,48,,,208||30,2,30,30,30,|S||]Monferno||FightingGem|IronFist|CloseCombat,FirePunch,MachPunch,SwordsDance|Jolly|,252,4,,,252|||||]Pelipper||ChoiceScarf|RainDish|Hurricane,HydroPump,Surf,Uturn|Timid|,,,252,4,252|||||]Zweilous||Eviolite|Hustle|Crunch,Rest,Roar,SleepTalk|Careful|248,,,,212,48|||||",
+		"export": "Stunfisk @ Leftovers\nAbility: Static\nShiny: Yes\nGender: M\nBold Nature\nEVs: 252 HP / 184 Def / 72 Spe\nIVs: 0 Atk\n- Discharge\n- Earth Power\n- Sludge Bomb\n- Stealth Rock\n\nArbok @ Black Sludge\nAbility: Intimidate\nGender: M\nImpish Nature\nEVs: 200 HP / 228 Def / 80 Spe\n- Dragon Tail\n- Earthquake\n- Poison Jab\n- Switcheroo\n\nMaractus @ Occa Berry\nAbility: Water Absorb\nShiny: Yes\nGender: F\nBold Nature\nEVs: 252 HP / 48 Def / 208 Spe\nIVs: 30 HP / 2 Atk / 30 Def / 30 SpA / 30 SpD\n- Giga Drain\n- Hidden Power Flying\n- Spikes\n- Synthesis\n\nMonferno @ Fighting Gem\nAbility: Iron Fist\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Close Combat\n- Fire Punch\n- Mach Punch\n- Swords Dance\n\nPelipper @ Choice Scarf\nAbility: Rain Dish\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Hurricane\n- Hydro Pump\n- Surf\n- U-turn\n\nZweilous @ Eviolite\nAbility: Hustle\nGender: M\nCareful Nature\nEVs: 248 HP / 212 SpD / 48 Spe\n- Crunch\n- Rest\n- Roar\n- Sleep Talk",
+		"source": "crob.at"
+	},
+	{
+		"id": "XKYth21M",
+		"url": "https://crob.at/XKYth21M",
+		"name": "Gen 5 PU Sample Team",
+		"author": "Smogon",
+		"format": "gen5pu",
+		"formatName": "Gen 5 PU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 321,
+		"createdAt": "2026-11-22T04:01:02.613Z",
+		"species": [
+			"Shiftry",
+			"Bronzor",
+			"Grumpig",
+			"Marowak",
+			"Monferno",
+			"Zebstrika"
+		],
+		"setCount": 6,
+		"packed": "Shiftry||DreadPlate|Chlorophyll|DarkPulse,LeafStorm,SuckerPunch,Synthesis|Rash|,4,,252,,252|||||]Bronzor||Eviolite|Levitate|Psywave,Rest,StealthRock,Toxic|Bold|252,,140,,100,16|||||]Grumpig||ChoiceScarf|ThickFat|HealBell,Psychic,SignalBeam,Trick|Timid|4,,,252,,252||,0,,,,|||]Marowak||ThickClub|RockHead|DoubleEdge,Earthquake,FirePunch,IronHead|Jolly|224,88,,,,196|||||]Monferno||Eviolite|IronFist|CloseCombat,FlareBlitz,MachPunch,Uturn|Jolly|,252,4,,,252|||||]Zebstrika||AirBalloon|LightningRod|HiddenPowerIce,Overheat,Thunderbolt,VoltSwitch|Timid|,,,252,4,252||,30,30,,,|||",
+		"export": "Shiftry @ Dread Plate\nAbility: Chlorophyll\nGender: M\nRash Nature\nEVs: 4 Atk / 252 SpA / 252 Spe\n- Dark Pulse\n- Leaf Storm\n- Sucker Punch\n- Synthesis\n\nBronzor @ Eviolite\nAbility: Levitate\nBold Nature\nEVs: 252 HP / 140 Def / 100 SpD / 16 Spe\n- Psywave\n- Rest\n- Stealth Rock\n- Toxic\n\nGrumpig @ Choice Scarf\nAbility: Thick Fat\nGender: M\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Heal Bell\n- Psychic\n- Signal Beam\n- Trick\n\nMarowak @ Thick Club\nAbility: Rock Head\nGender: M\nJolly Nature\nEVs: 224 HP / 88 Atk / 196 Spe\n- Double-Edge\n- Earthquake\n- Fire Punch\n- Iron Head\n\nMonferno @ Eviolite\nAbility: Iron Fist\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Close Combat\n- Flare Blitz\n- Mach Punch\n- U-turn\n\nZebstrika @ Air Balloon\nAbility: Lightning Rod\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 30 Atk / 30 Def\n- Hidden Power Ice\n- Overheat\n- Thunderbolt\n- Volt Switch",
+		"source": "crob.at"
+	},
+	{
+		"id": "HX0L8vae",
+		"url": "https://crob.at/HX0L8vae",
+		"name": "Gen 5 PU Sample Team",
+		"author": "Smogon",
+		"format": "gen5pu",
+		"formatName": "Gen 5 PU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 302,
+		"createdAt": "2026-11-22T04:01:02.613Z",
+		"species": [
+			"Golduck",
+			"Leafeon",
+			"Muk",
+			"Solrock",
+			"Zebstrika",
+			"Zweilous"
+		],
+		"setCount": 6,
+		"packed": "Golduck||ChoiceScarf|CloudNine|FocusBlast,HiddenPowerElectric,IceBeam,Surf|Timid|,,4,252,,252||,3,,30,,|||]Leafeon||NormalGem|Chlorophyll|DoubleEdge,LeafBlade,SwordsDance,Synthesis|Jolly|40,252,,,,216|||||]Muk||Leftovers|PoisonTouch|Curse,FirePunch,PoisonJab,ShadowSneak|Careful|252,32,,,224,|||||]Solrock||RockyHelmet|Levitate|MorningSun,StealthRock,StoneEdge,WillOWisp|Impish|248,,204,,,56|||||]Zebstrika||AirBalloon|LightningRod|HiddenPowerIce,Overheat,Thunderbolt,VoltSwitch|Timid|,,4,252,,252||,2,30,,,|||]Zweilous||Eviolite|Hustle|Crunch,Rest,Roar,SleepTalk|Careful|240,,16,,252,|||||",
+		"export": "Golduck @ Choice Scarf\nAbility: Cloud Nine\nGender: F\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 3 Atk / 30 SpA\n- Focus Blast\n- Hidden Power Electric\n- Ice Beam\n- Surf\n\nLeafeon @ Normal Gem\nAbility: Chlorophyll\nGender: M\nJolly Nature\nEVs: 40 HP / 252 Atk / 216 Spe\n- Double-Edge\n- Leaf Blade\n- Swords Dance\n- Synthesis\n\nMuk @ Leftovers\nAbility: Poison Touch\nGender: M\nCareful Nature\nEVs: 252 HP / 32 Atk / 224 SpD\n- Curse\n- Fire Punch\n- Poison Jab\n- Shadow Sneak\n\nSolrock @ Rocky Helmet\nAbility: Levitate\nImpish Nature\nEVs: 248 HP / 204 Def / 56 Spe\n- Morning Sun\n- Stealth Rock\n- Stone Edge\n- Will-O-Wisp\n\nZebstrika @ Air Balloon\nAbility: Lightning Rod\nGender: F\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 2 Atk / 30 Def\n- Hidden Power Ice\n- Overheat\n- Thunderbolt\n- Volt Switch\n\nZweilous @ Eviolite\nAbility: Hustle\nGender: M\nCareful Nature\nEVs: 240 HP / 16 Def / 252 SpD\n- Crunch\n- Rest\n- Roar\n- Sleep Talk",
+		"source": "crob.at"
+	},
+	{
+		"id": "yhoeLk3E",
+		"url": "https://crob.at/yhoeLk3E",
+		"name": "Gen 5 PU Sample Team",
+		"author": "Smogon",
+		"format": "gen5pu",
+		"formatName": "Gen 5 PU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 296,
+		"createdAt": "2026-11-22T04:01:02.613Z",
+		"species": [
+			"Pikachu",
+			"Clefairy",
+			"Golduck",
+			"Natu",
+			"Rapidash",
+			"Torterra"
+		],
+		"setCount": 6,
+		"packed": "Pikachu||LightBall|Static|ExtremeSpeed,HiddenPowerIce,Thunderbolt,VoltSwitch|Hasty|,4,,252,,252||,30,30,,,|||]Clefairy||Eviolite|MagicGuard|Encore,HealBell,SeismicToss,SoftBoiled|Careful|248,,8,,208,44||,0,,,,|||]Golduck||ChoiceScarf|CloudNine|FocusBlast,HiddenPowerElectric,HydroPump,IceBeam|Timid|,,,252,4,252||,,,30,,|||]Natu||Eviolite|MagicBounce|NightShade,Roost,Toxic,Uturn|Relaxed|248,,248,,8,4|||||]Rapidash||Leftovers|FlashFire|FlareBlitz,Megahorn,MorningSun,WillOWisp|Jolly|4,252,,,,252|||||]Torterra||RockyHelmet|ShellArmor|Earthquake,StealthRock,StoneEdge,Synthesis|Impish|252,,252,,,4|||||",
+		"export": "Pikachu @ Light Ball\nAbility: Static\nGender: F\nHasty Nature\nEVs: 4 Atk / 252 SpA / 252 Spe\nIVs: 30 Atk / 30 Def\n- Extreme Speed\n- Hidden Power Ice\n- Thunderbolt\n- Volt Switch\n\nClefairy @ Eviolite\nAbility: Magic Guard\nGender: M\nCareful Nature\nEVs: 248 HP / 8 Def / 208 SpD / 44 Spe\nIVs: 0 Atk\n- Encore\n- Heal Bell\n- Seismic Toss\n- Soft-Boiled\n\nGolduck @ Choice Scarf\nAbility: Cloud Nine\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 30 SpA\n- Focus Blast\n- Hidden Power Electric\n- Hydro Pump\n- Ice Beam\n\nNatu @ Eviolite\nAbility: Magic Bounce\nGender: M\nRelaxed Nature\nEVs: 248 HP / 248 Def / 8 SpD / 4 Spe\n- Night Shade\n- Roost\n- Toxic\n- U-turn\n\nRapidash @ Leftovers\nAbility: Flash Fire\nGender: M\nJolly Nature\nEVs: 4 HP / 252 Atk / 252 Spe\n- Flare Blitz\n- Megahorn\n- Morning Sun\n- Will-O-Wisp\n\nTorterra @ Rocky Helmet\nAbility: Shell Armor\nGender: M\nImpish Nature\nEVs: 252 HP / 252 Def / 4 Spe\n- Earthquake\n- Stealth Rock\n- Stone Edge\n- Synthesis",
+		"source": "crob.at"
+	},
+	{
+		"id": "hwqvDf8S",
+		"url": "https://crob.at/hwqvDf8S",
+		"name": "Gen 5 PU Sample Team",
+		"author": "Smogon",
+		"format": "gen5pu",
+		"formatName": "Gen 5 PU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 293,
+		"createdAt": "2026-11-22T04:01:02.613Z",
+		"species": [
+			"Stoutland",
+			"Frillish",
+			"Glalie",
+			"Monferno",
+			"Swoobat",
+			"Torterra"
+		],
+		"setCount": 6,
+		"packed": "Stoutland||SilkScarf|Scrappy|Pursuit,Return,Roar,Superpower|Adamant|,252,,,4,252|||||]Frillish||Eviolite|WaterAbsorb|NightShade,Recover,Taunt,WillOWisp|Bold|252,,140,,84,32||,0,,,,|||]Glalie||Leftovers|InnerFocus|Earthquake,IceBeam,Spikes,Taunt|Naive|248,,,8,,252|||||]Monferno||Eviolite|IronFist|CloseCombat,FlareBlitz,StealthRock,Uturn|Jolly|,252,4,,,252|||||]Swoobat||TwistedSpoon|Unaware|HeatWave,Psychic,SignalBeam,Uturn|Timid|,,4,252,,252|||||]Torterra||ChoiceScarf|Overgrow|BulletSeed,Earthquake,StoneEdge,WoodHammer|Jolly|,252,,,4,252|||||",
+		"export": "Stoutland @ Silk Scarf\nAbility: Scrappy\nGender: M\nHappiness: 255\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Pursuit\n- Return\n- Roar\n- Superpower\n\nFrillish @ Eviolite\nAbility: Water Absorb\nGender: M\nBold Nature\nEVs: 252 HP / 140 Def / 84 SpD / 32 Spe\nIVs: 0 Atk\n- Night Shade\n- Recover\n- Taunt\n- Will-O-Wisp\n\nGlalie @ Leftovers\nAbility: Inner Focus\nGender: M\nNaive Nature\nEVs: 248 HP / 8 SpA / 252 Spe\n- Earthquake\n- Ice Beam\n- Spikes\n- Taunt\n\nMonferno @ Eviolite\nAbility: Iron Fist\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Close Combat\n- Flare Blitz\n- Stealth Rock\n- U-turn\n\nSwoobat @ Twisted Spoon\nAbility: Unaware\nGender: M\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\n- Heat Wave\n- Psychic\n- Signal Beam\n- U-turn\n\nTorterra @ Choice Scarf\nAbility: Overgrow\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Bullet Seed\n- Earthquake\n- Stone Edge\n- Wood Hammer",
+		"source": "crob.at"
+	}
+]

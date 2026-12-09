@@ -1,0 +1,98 @@
+[
+	{
+		"id": "Vw9gd2Nl",
+		"url": "https://crob.at/Vw9gd2Nl",
+		"name": "Gen 8 National Dex UU Sample Team",
+		"author": "astralydia",
+		"format": "gen8nationaldexuu",
+		"formatName": "Gen 8 National Dex UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 388,
+		"createdAt": "2026-07-12T04:28:27.704Z",
+		"species": [
+			"Dragonite",
+			"Celesteela",
+			"Necrozma",
+			"Polteageist",
+			"Sharpedo",
+			"Swampert"
+		],
+		"setCount": 6,
+		"packed": "Dragonite||HeavyDutyBoots|Multiscale|DragonClaw,DragonDance,Earthquake,FireBlast|Jolly|,252,,,4,252|||||]Celesteela||PowerHerb|BeastBoost|AirSlash,Autotomize,Flamethrower,MeteorBeam|Modest|,,,252,4,252||,0,,,,|||]Necrozma||PowerHerb|PrismArmor|Autotomize,HeatWave,MeteorBeam,PhotonGeyser|Modest|,,,200,56,252|||||]Polteageist||NormaliumZ|WeakArmor|HyperBeam,ShadowBall,ShellSmash,StoredPower|Timid|,,,252,4,252||,0,,,,|||]Sharpedo||Sharpedonite|SpeedBoost|Crunch,IceFang,Protect,PsychicFangs|Adamant|,252,,,4,252|||||]Swampert||RockyHelmet|Torrent|Earthquake,FlipTurn,StealthRock,Yawn|Relaxed|252,,252,,4,||,,,,,0|||",
+		"export": "Dragonite @ Heavy-Duty Boots\nAbility: Multiscale\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Dragon Claw\n- Dragon Dance\n- Earthquake\n- Fire Blast\n\nCelesteela @ Power Herb\nAbility: Beast Boost\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Air Slash\n- Autotomize\n- Flamethrower\n- Meteor Beam\n\nNecrozma @ Power Herb\nAbility: Prism Armor\nModest Nature\nEVs: 200 SpA / 56 SpD / 252 Spe\n- Autotomize\n- Heat Wave\n- Meteor Beam\n- Photon Geyser\n\nPolteageist @ Normalium Z\nAbility: Weak Armor\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Hyper Beam\n- Shadow Ball\n- Shell Smash\n- Stored Power\n\nSharpedo @ Sharpedonite\nAbility: Speed Boost\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Crunch\n- Ice Fang\n- Protect\n- Psychic Fangs\n\nSwampert @ Rocky Helmet\nAbility: Torrent\nGender: M\nRelaxed Nature\nEVs: 252 HP / 252 Def / 4 SpD\nIVs: 0 Spe\n- Earthquake\n- Flip Turn\n- Stealth Rock\n- Yawn",
+		"source": "crob.at"
+	},
+	{
+		"id": "oLLT0BS1",
+		"url": "https://crob.at/oLLT0BS1",
+		"name": "Dracozolt Sand Balance",
+		"author": "Arishemm~",
+		"format": "gen8nationaldexuu",
+		"formatName": "Gen 8 National Dex UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 315,
+		"createdAt": "2026-07-12T04:28:27.704Z",
+		"species": [
+			"Buzzwole",
+			"Dracozolt",
+			"Hippowdon",
+			"Mandibuzz",
+			"Scizor",
+			"Slowking"
+		],
+		"setCount": 6,
+		"packed": "Buzzwole||RockyHelmet|BeastBoost|CloseCombat,IcePunch,Roost,Toxic|Adamant|252,16,136,,,104|||||]Dracozolt||DragoniumZ|SandRush|BoltBeak,FireSpin,Outrage,Taunt|Adamant|,252,4,,,252|||||]Hippowdon||Leftovers|SandStream|Earthquake,SlackOff,StealthRock,Toxic|Careful|252,,16,,240,|||||]Mandibuzz||HeavyDutyBoots|Overcoat|Defog,FoulPlay,Roost,Uturn|Impish|248,,80,,164,16|||||]Scizor||HeavyDutyBoots|Technician|BulletPunch,KnockOff,Roost,SwordsDance|Adamant|248,16,,,200,44|||||]Slowking||HeavyDutyBoots|Regenerator|FutureSight,Scald,SlackOff,Teleport|Sassy|252,,116,,140,||,0,,,,0|||",
+		"export": "Buzzwole @ Rocky Helmet\nAbility: Beast Boost\nAdamant Nature\nEVs: 252 HP / 16 Atk / 136 Def / 104 Spe\n- Close Combat\n- Ice Punch\n- Roost\n- Toxic\n\nDracozolt @ Dragonium Z\nAbility: Sand Rush\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Bolt Beak\n- Fire Spin\n- Outrage\n- Taunt\n\nHippowdon @ Leftovers\nAbility: Sand Stream\nGender: M\nCareful Nature\nEVs: 252 HP / 16 Def / 240 SpD\n- Earthquake\n- Slack Off\n- Stealth Rock\n- Toxic\n\nMandibuzz @ Heavy-Duty Boots\nAbility: Overcoat\nImpish Nature\nEVs: 248 HP / 80 Def / 164 SpD / 16 Spe\n- Defog\n- Foul Play\n- Roost\n- U-turn\n\nScizor @ Heavy-Duty Boots\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 248 HP / 16 Atk / 200 SpD / 44 Spe\n- Bullet Punch\n- Knock Off\n- Roost\n- Swords Dance\n\nSlowking @ Heavy-Duty Boots\nAbility: Regenerator\nGender: M\nSassy Nature\nEVs: 252 HP / 116 Def / 140 SpD\nIVs: 0 Atk / 0 Spe\n- Future Sight\n- Scald\n- Slack Off\n- Teleport",
+		"source": "crob.at"
+	},
+	{
+		"id": "z4dxqz7d",
+		"url": "https://crob.at/z4dxqz7d",
+		"name": "SD Rhyperior + Zarude Offense",
+		"author": "Arishemm~",
+		"format": "gen8nationaldexuu",
+		"formatName": "Gen 8 National Dex UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 311,
+		"createdAt": "2026-07-12T04:28:27.704Z",
+		"species": [
+			"Rhyperior",
+			"Aegislash",
+			"Salamence",
+			"Volcanion",
+			"Zarude",
+			"Zeraora"
+		],
+		"setCount": 6,
+		"packed": "Rhyperior||RockiumZ|SolidRock|Earthquake,StealthRock,StoneEdge,SwordsDance|Adamant|32,164,,,200,112|||||]Aegislash||Leftovers|StanceChange|FlashCannon,KingsShield,ShadowBall,Toxic|Modest|252,,,56,128,72||,0,,,,|||]Salamence||HeavyDutyBoots|Intimidate|DracoMeteor,Flamethrower,Hurricane,Roost|Timid|100,,,156,,252||,0,,,,|||]Volcanion||HeavyDutyBoots|WaterAbsorb|Defog,Flamethrower,SludgeBomb,SteamEruption|Timid|,,4,252,,252||,0,,,,|||]Zarude||ProtectivePads|LeafGuard|DarkestLariat,JungleHealing,PowerWhip,Uturn|Jolly|,252,,,4,252|||||]Zeraora||HeavyDutyBoots|VoltAbsorb|CloseCombat,KnockOff,PlasmaFists,VoltSwitch|Jolly|,252,,,4,252|||||",
+		"export": "Rhyperior @ Rockium Z\nAbility: Solid Rock\nGender: M\nAdamant Nature\nEVs: 32 HP / 164 Atk / 200 SpD / 112 Spe\n- Earthquake\n- Stealth Rock\n- Stone Edge\n- Swords Dance\n\nAegislash @ Leftovers\nAbility: Stance Change\nGender: M\nModest Nature\nEVs: 252 HP / 56 SpA / 128 SpD / 72 Spe\nIVs: 0 Atk\n- Flash Cannon\n- King's Shield\n- Shadow Ball\n- Toxic\n\nSalamence @ Heavy-Duty Boots\nAbility: Intimidate\nGender: M\nTimid Nature\nEVs: 100 HP / 156 SpA / 252 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Flamethrower\n- Hurricane\n- Roost\n\nVolcanion @ Heavy-Duty Boots\nAbility: Water Absorb\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Defog\n- Flamethrower\n- Sludge Bomb\n- Steam Eruption\n\nZarude @ Protective Pads\nAbility: Leaf Guard\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Darkest Lariat\n- Jungle Healing\n- Power Whip\n- U-turn\n\nZeraora @ Heavy-Duty Boots\nAbility: Volt Absorb\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Knock Off\n- Plasma Fists\n- Volt Switch",
+		"source": "crob.at"
+	},
+	{
+		"id": "iHzEmER8",
+		"url": "https://crob.at/iHzEmER8",
+		"name": "Ghost Spam HO",
+		"author": "Arishemm~",
+		"format": "gen8nationaldexuu",
+		"formatName": "Gen 8 National Dex UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 304,
+		"createdAt": "2026-07-12T04:28:27.704Z",
+		"species": [
+			"Froslass",
+			"Aegislash",
+			"Cobalion",
+			"Mamoswine",
+			"Polteageist",
+			"Salamence"
+		],
+		"setCount": 6,
+		"packed": "Froslass||FocusSash|CursedBody|DestinyBond,IcyWind,Spikes,Taunt|Timid|248,,,8,,252||,0,,,,|||]Aegislash||AirBalloon|StanceChange|CloseCombat,ShadowClaw,ShadowSneak,SwordsDance|Adamant|76,252,,,,180|||||]Cobalion||RockyHelmet|Justified|CloseCombat,IronHead,StealthRock,Taunt|Jolly|,252,,,4,252|||||]Mamoswine||LifeOrb|ThickFat|Earthquake,IceShard,IcicleCrash,KnockOff|Adamant|,252,,,4,252|||||]Polteageist||NormaliumZ|WeakArmor|HyperBeam,ShadowBall,ShellSmash,Substitute|Timid|,,,252,4,252||,0,,,,|||]Salamence||LifeOrb|Moxie|DragonDance,DualWingbeat,FireBlast,Outrage|Naive|,252,,4,,252|||||",
+		"export": "Froslass @ Focus Sash\nAbility: Cursed Body\nTimid Nature\nEVs: 248 HP / 8 SpA / 252 Spe\nIVs: 0 Atk\n- Destiny Bond\n- Icy Wind\n- Spikes\n- Taunt\n\nAegislash @ Air Balloon\nAbility: Stance Change\nGender: M\nAdamant Nature\nEVs: 76 HP / 252 Atk / 180 Spe\n- Close Combat\n- Shadow Claw\n- Shadow Sneak\n- Swords Dance\n\nCobalion @ Rocky Helmet\nAbility: Justified\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Iron Head\n- Stealth Rock\n- Taunt\n\nMamoswine @ Life Orb\nAbility: Thick Fat\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Ice Shard\n- Icicle Crash\n- Knock Off\n\nPolteageist @ Normalium Z\nAbility: Weak Armor\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Hyper Beam\n- Shadow Ball\n- Shell Smash\n- Substitute\n\nSalamence @ Life Orb\nAbility: Moxie\nGender: M\nNaive Nature\nEVs: 252 Atk / 4 SpA / 252 Spe\n- Dragon Dance\n- Dual Wingbeat\n- Fire Blast\n- Outrage",
+		"source": "crob.at"
+	}
+]

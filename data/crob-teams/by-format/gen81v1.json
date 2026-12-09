@@ -1,0 +1,86 @@
+[
+	{
+		"id": "RQ7e1cYm",
+		"url": "https://crob.at/RQ7e1cYm",
+		"name": "Gen 8 1v1 Sample Team",
+		"author": "Smogon",
+		"format": "gen81v1",
+		"formatName": "Gen 8 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 349,
+		"createdAt": "2026-07-12T04:28:27.384Z",
+		"species": [
+			"Regieleki",
+			"Corviknight",
+			"Regidrago"
+		],
+		"setCount": 3,
+		"packed": "Regieleki||ChoiceSpecs|Transistor|ElectroBall,HyperBeam,Thunder,ThunderCage|Modest|,,4,252,,252|||||]Corviknight||MarangaBerry|Pressure|IronDefense,IronHead,Roost,Taunt|Impish|240,,20,,40,208|||||]Regidrago||CustapBerry|DragonsMaw|DracoMeteor,DragonEnergy,Endure,ScaleShot|Modest|,,252,148,12,96|||||",
+		"export": "Regieleki @ Choice Specs\nAbility: Transistor\nModest Nature\nEVs: 4 Def / 252 SpA / 252 Spe\n- Electro Ball\n- Hyper Beam\n- Thunder\n- Thunder Cage\n\nCorviknight @ Maranga Berry\nAbility: Pressure\nGender: M\nImpish Nature\nEVs: 240 HP / 20 Def / 40 SpD / 208 Spe\n- Iron Defense\n- Iron Head\n- Roost\n- Taunt\n\nRegidrago @ Custap Berry\nAbility: Dragon's Maw\nModest Nature\nEVs: 252 Def / 148 SpA / 12 SpD / 96 Spe\n- Draco Meteor\n- Dragon Energy\n- Endure\n- Scale Shot",
+		"source": "crob.at"
+	},
+	{
+		"id": "uFVIjXWz",
+		"url": "https://crob.at/uFVIjXWz",
+		"name": "Gen 8 1v1 Sample Team",
+		"author": "Smogon",
+		"format": "gen81v1",
+		"formatName": "Gen 8 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 312,
+		"createdAt": "2026-07-12T04:28:27.384Z",
+		"species": [
+			"Landorus-Therian",
+			"Azumarill",
+			"Regieleki"
+		],
+		"setCount": 3,
+		"packed": "Landorus-Therian||ChoiceBand|Intimidate|Earthquake,IronTail,KnockOff,Outrage|Adamant|172,228,,,100,8|||||]Azumarill||Leftovers|SapSipper|Amnesia,Charm,IcyWind,Rest|Bold|252,,252,,4,|||||]Regieleki||ChoiceSpecs|Transistor|ElectroBall,HyperBeam,Thunder,ThunderCage|Modest|,,,252,4,252|||||",
+		"export": "Landorus-Therian @ Choice Band\nAbility: Intimidate\nAdamant Nature\nEVs: 172 HP / 228 Atk / 100 SpD / 8 Spe\n- Earthquake\n- Iron Tail\n- Knock Off\n- Outrage\n\nAzumarill @ Leftovers\nAbility: Sap Sipper\nGender: M\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\n- Amnesia\n- Charm\n- Icy Wind\n- Rest\n\nRegieleki @ Choice Specs\nAbility: Transistor\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Electro Ball\n- Hyper Beam\n- Thunder\n- Thunder Cage",
+		"source": "crob.at"
+	},
+	{
+		"id": "i8YWV7kL",
+		"url": "https://crob.at/i8YWV7kL",
+		"name": "Gen 8 1v1 Sample Team",
+		"author": "Smogon",
+		"format": "gen81v1",
+		"formatName": "Gen 8 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 302,
+		"createdAt": "2026-07-12T04:28:27.384Z",
+		"species": [
+			"Azumarill",
+			"Landorus",
+			"Spectrier"
+		],
+		"setCount": 3,
+		"packed": "Azumarill||AssaultVest|HugePower|AquaJet,IronTail,Liquidation,PlayRough|Adamant|184,252,72,,,|||||]Landorus||ChoiceScarf|SheerForce|EarthPower,FocusBlast,KnockOff,SludgeWave|Timid|,,48,252,,208|||||]Spectrier||SitrusBerry|GrimNeigh|CalmMind,Hex,Taunt,WillOWisp|Timid|184,,52,64,24,184||,0,,,,|||",
+		"export": "Azumarill @ Assault Vest\nAbility: Huge Power\nGender: M\nAdamant Nature\nEVs: 184 HP / 252 Atk / 72 Def\n- Aqua Jet\n- Iron Tail\n- Liquidation\n- Play Rough\n\nLandorus @ Choice Scarf\nAbility: Sheer Force\nTimid Nature\nEVs: 48 Def / 252 SpA / 208 Spe\n- Earth Power\n- Focus Blast\n- Knock Off\n- Sludge Wave\n\nSpectrier @ Sitrus Berry\nAbility: Grim Neigh\nTimid Nature\nEVs: 184 HP / 52 Def / 64 SpA / 24 SpD / 184 Spe\nIVs: 0 Atk\n- Calm Mind\n- Hex\n- Taunt\n- Will-O-Wisp",
+		"source": "crob.at"
+	},
+	{
+		"id": "zlBorP1s",
+		"url": "https://crob.at/zlBorP1s",
+		"name": "Gen 8 1v1 Sample Team",
+		"author": "Smogon",
+		"format": "gen81v1",
+		"formatName": "Gen 8 1v1",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 295,
+		"createdAt": "2026-07-12T04:28:27.384Z",
+		"species": [
+			"Ferrothorn",
+			"Crustle",
+			"Moltres-Galar"
+		],
+		"setCount": 3,
+		"packed": "Ferrothorn||CustapBerry|IronBarbs|Endure,GyroBall,PowerWhip,SwordsDance|Relaxed|248,208,52,,,||,,,,,0|||]Crustle||ChoiceBand|Sturdy|Earthquake,HeavySlam,RockBlast,RockWrecker|Brave|232,252,4,,20,||,,,,,29|||]Moltres-Galar||RockyHelmet|Berserk|FieryWrath,Hurricane,NastyPlot,Taunt|Modest|240,,208,32,,28|||||",
+		"export": "Ferrothorn @ Custap Berry\nAbility: Iron Barbs\nGender: M\nRelaxed Nature\nEVs: 248 HP / 208 Atk / 52 Def\nIVs: 0 Spe\n- Endure\n- Gyro Ball\n- Power Whip\n- Swords Dance\n\nCrustle @ Choice Band\nAbility: Sturdy\nGender: M\nBrave Nature\nEVs: 232 HP / 252 Atk / 4 Def / 20 SpD\nIVs: 29 Spe\n- Earthquake\n- Heavy Slam\n- Rock Blast\n- Rock Wrecker\n\nMoltres-Galar @ Rocky Helmet\nAbility: Berserk\nModest Nature\nEVs: 240 HP / 208 Def / 32 SpA / 28 Spe\n- Fiery Wrath\n- Hurricane\n- Nasty Plot\n- Taunt",
+		"source": "crob.at"
+	}
+]

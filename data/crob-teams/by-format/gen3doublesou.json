@@ -1,0 +1,26 @@
+[
+	{
+		"id": "COvLWWTe",
+		"url": "https://crob.at/COvLWWTe",
+		"name": "SAMPLE: SEA's Set Up Spam",
+		"author": "Amaranth",
+		"format": "gen3doublesou",
+		"formatName": "Gen 3 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 309,
+		"createdAt": "2026-10-30T18:06:03.749Z",
+		"species": [
+			"Arcanine",
+			"Celebi",
+			"Raikou",
+			"Snorlax",
+			"Suicune",
+			"Zapdos"
+		],
+		"setCount": 6,
+		"packed": "Arcanine||Leftovers|Intimidate|FireBlast,HelpingHand,HiddenPowerGrass,Roar|Modest|216,,,116,,176||,2,,30,,|||]Celebi||Leftovers|NaturalCure|HealBell,Psychic,Reflect,Toxic|Bold|248,,216,,4,40||,0,,,,|||]Raikou||Magnet|Pressure|CalmMind,Crunch,Protect,Thunderbolt|Timid|,,,252,4,252||,0,,,,|||]Snorlax||Leftovers|ThickFat|Curse,Earthquake,HiddenPowerBug,Return|Adamant|104,136,252,,,16||,30,30,,30,|||]Suicune||Leftovers|Pressure|CalmMind,HydroPump,IceBeam,Rest|Calm|248,,,220,24,16||,0,,,,|||]Zapdos||Leftovers|Pressure|HiddenPowerIce,LightScreen,Protect,Thunderbolt|Modest|248,,48,96,,116||,,,,,30|||",
+		"export": "Arcanine @ Leftovers\nAbility: Intimidate\nGender: F\nModest Nature\nEVs: 216 HP / 116 SpA / 176 Spe\nIVs: 2 Atk / 30 SpA\n- Fire Blast\n- Helping Hand\n- Hidden Power Grass\n- Roar\n\nCelebi @ Leftovers\nAbility: Natural Cure\nBold Nature\nEVs: 248 HP / 216 Def / 4 SpD / 40 Spe\nIVs: 0 Atk\n- Heal Bell\n- Psychic\n- Reflect\n- Toxic\n\nRaikou @ Magnet\nAbility: Pressure\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Crunch\n- Protect\n- Thunderbolt\n\nSnorlax @ Leftovers\nAbility: Thick Fat\nGender: M\nHappiness: 255\nAdamant Nature\nEVs: 104 HP / 136 Atk / 252 Def / 16 Spe\nIVs: 30 Atk / 30 Def / 30 SpD\n- Curse\n- Earthquake\n- Hidden Power Bug\n- Return\n\nSuicune @ Leftovers\nAbility: Pressure\nCalm Nature\nEVs: 248 HP / 220 SpA / 24 SpD / 16 Spe\nIVs: 0 Atk\n- Calm Mind\n- Hydro Pump\n- Ice Beam\n- Rest\n\nZapdos @ Leftovers\nAbility: Pressure\nModest Nature\nEVs: 248 HP / 48 Def / 96 SpA / 116 Spe\nIVs: 30 Spe\n- Hidden Power Ice\n- Light Screen\n- Protect\n- Thunderbolt",
+		"source": "crob.at"
+	}
+]

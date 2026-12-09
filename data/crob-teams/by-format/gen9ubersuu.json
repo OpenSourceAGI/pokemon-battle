@@ -1,0 +1,50 @@
+[
+	{
+		"id": "Xa94WvOU",
+		"url": "https://crob.at/Xa94WvOU",
+		"name": "Lead Deo HO - Council",
+		"author": "Celeste",
+		"format": "gen9ubersuu",
+		"formatName": "Gen 9 Ubers UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 403,
+		"createdAt": "2026-07-12T04:28:30.417Z",
+		"species": [
+			"Deoxys",
+			"Arceus-Poison",
+			"Iron Treads",
+			"Magearna",
+			"Roaring Moon",
+			"Zamazenta"
+		],
+		"setCount": 6,
+		"packed": "Deoxys||FocusSash|Pressure|FocusBlast,NastyPlot,PsychoBoost,ShadowBall|Timid|,,,252,4,252||,0,,,,|||,,,,,Ghost]Arceus-Poison||ToxicPlate|Multitype|DragonDance,Earthquake,FlareBlitz,GunkShot|Adamant|,252,,,4,252|||||,,,,,Fire]Iron Treads||BoosterEnergy|QuarkDrive|Earthquake,RapidSpin,StealthRock,SteelBeam|Naive|,252,,4,,252|||||,,,,,Ghost]Magearna||KeeBerry|SoulHeart|CalmMind,DrainingKiss,ShiftGear,StoredPower|Bold|120,,172,,,216||,0,,,,|||,,,,,Water]Roaring Moon||BoosterEnergy|Protosynthesis|Acrobatics,DragonDance,Earthquake,KnockOff|Adamant|,252,,,4,252|||||,,,,,Flying]Zamazenta||LumBerry|DauntlessShield|BodyPress,Crunch,IronDefense,StoneEdge|Jolly|,112,156,,,240|||||,,,,,Dark",
+		"export": "Deoxys @ Focus Sash\nAbility: Pressure\nTera Type: Ghost\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Focus Blast\n- Nasty Plot\n- Psycho Boost\n- Shadow Ball\n\nArceus-Poison @ Toxic Plate\nAbility: Multitype\nTera Type: Fire\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Dragon Dance\n- Earthquake\n- Flare Blitz\n- Gunk Shot\n\nIron Treads @ Booster Energy\nAbility: Quark Drive\nTera Type: Ghost\nNaive Nature\nEVs: 252 Atk / 4 SpA / 252 Spe\n- Earthquake\n- Rapid Spin\n- Stealth Rock\n- Steel Beam\n\nMagearna @ Kee Berry\nAbility: Soul-Heart\nTera Type: Water\nBold Nature\nEVs: 120 HP / 172 Def / 216 Spe\nIVs: 0 Atk\n- Calm Mind\n- Draining Kiss\n- Shift Gear\n- Stored Power\n\nRoaring Moon @ Booster Energy\nAbility: Protosynthesis\nTera Type: Flying\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Acrobatics\n- Dragon Dance\n- Earthquake\n- Knock Off\n\nZamazenta @ Lum Berry\nAbility: Dauntless Shield\nTera Type: Dark\nJolly Nature\nEVs: 112 Atk / 156 Def / 240 Spe\n- Body Press\n- Crunch\n- Iron Defense\n- Stone Edge",
+		"source": "crob.at"
+	},
+	{
+		"id": "GWcbBISo",
+		"url": "https://crob.at/GWcbBISo",
+		"name": "CB Zama Av Mag - Slikkles",
+		"author": "Celeste",
+		"format": "gen9ubersuu",
+		"formatName": "Gen 9 Ubers UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 335,
+		"createdAt": "2026-07-12T04:28:30.417Z",
+		"species": [
+			"Iron Bundle",
+			"Arceus-Dark",
+			"Iron Treads",
+			"Magearna",
+			"Zamazenta",
+			"Zapdos"
+		],
+		"setCount": 6,
+		"packed": "Iron Bundle||HeavyDutyBoots|QuarkDrive|Encore,FlipTurn,FreezeDry,HydroPump|Timid|,,4,252,,252|||||,,,,,Ghost]Arceus-Dark||DreadPlate|Multitype|CalmMind,DragonTail,Judgment,Recover|Timid|252,,,4,,252|||||,,,,,Fairy]Iron Treads||Leftovers|QuarkDrive|Earthquake,KnockOff,RapidSpin,StealthRock|Careful|252,,,,252,4|||||,,,,,Dragon]Magearna||AssaultVest|SoulHeart|FleurCannon,FocusBlast,IceBeam,VoltSwitch|Bold|252,,252,,4,||,0,,,,|||,,,,,Water]Zamazenta||ChoiceBand|DauntlessShield|CloseCombat,Crunch,IronHead,PsychicFangs|Jolly|,252,,,4,252|||||,,,,,Steel]Zapdos||HeavyDutyBoots|Static|Hurricane,Roost,ThunderWave,VoltSwitch|Bold|252,,252,,4,||,0,,,,|||,,,,,Steel",
+		"export": "Iron Bundle @ Heavy-Duty Boots\nAbility: Quark Drive\nTera Type: Ghost\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\n- Encore\n- Flip Turn\n- Freeze-Dry\n- Hydro Pump\n\nArceus-Dark @ Dread Plate\nAbility: Multitype\nTera Type: Fairy\nTimid Nature\nEVs: 252 HP / 4 SpA / 252 Spe\n- Calm Mind\n- Dragon Tail\n- Judgment\n- Recover\n\nIron Treads @ Leftovers\nAbility: Quark Drive\nTera Type: Dragon\nCareful Nature\nEVs: 252 HP / 252 SpD / 4 Spe\n- Earthquake\n- Knock Off\n- Rapid Spin\n- Stealth Rock\n\nMagearna @ Assault Vest\nAbility: Soul-Heart\nTera Type: Water\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\nIVs: 0 Atk\n- Fleur Cannon\n- Focus Blast\n- Ice Beam\n- Volt Switch\n\nZamazenta @ Choice Band\nAbility: Dauntless Shield\nTera Type: Steel\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Crunch\n- Iron Head\n- Psychic Fangs\n\nZapdos @ Heavy-Duty Boots\nAbility: Static\nTera Type: Steel\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\nIVs: 0 Atk\n- Hurricane\n- Roost\n- Thunder Wave\n- Volt Switch",
+		"source": "crob.at"
+	}
+]

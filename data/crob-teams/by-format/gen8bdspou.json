@@ -1,0 +1,50 @@
+[
+	{
+		"id": "vTtKor4L",
+		"url": "https://crob.at/vTtKor4L",
+		"name": "CB Nite + Spikes",
+		"author": "AstilCodex",
+		"format": "gen8bdspou",
+		"formatName": "[Gen 8 BDSP] OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 300,
+		"createdAt": "2026-10-30T18:06:04.922Z",
+		"species": [
+			"Dragonite",
+			"Heatran",
+			"Roserade",
+			"Rotom-Wash",
+			"Scizor",
+			"Starmie"
+		],
+		"setCount": 6,
+		"packed": "Dragonite||ChoiceBand|Multiscale|Earthquake,ExtremeSpeed,FirePunch,Outrage|Adamant|,252,,,4,252|||||]Heatran||Leftovers|FlameBody|EarthPower,MagmaStorm,StealthRock,Taunt|Bold|244,,144,,,120||,0,,,,|||]Roserade||BlackSludge|NaturalCure|GigaDrain,SludgeBomb,Spikes,Synthesis|Timid|236,,20,,,252||,0,,,,|||]Rotom-Wash||ChoiceScarf|Levitate|HydroPump,Trick,VoltSwitch,WillOWisp|Timid|,,,252,4,252||,0,,,,|||]Scizor||MetalCoat|Technician|BulletPunch,Roost,SwordsDance,Uturn|Adamant|248,84,,,,176|||||]Starmie||Leftovers|NaturalCure|IceBeam,RapidSpin,Recover,Scald|Timid|236,,56,,,216|||||",
+		"export": "Dragonite @ Choice Band\nAbility: Multiscale\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Extreme Speed\n- Fire Punch\n- Outrage\n\nHeatran @ Leftovers\nAbility: Flame Body\nGender: M\nBold Nature\nEVs: 244 HP / 144 Def / 120 Spe\nIVs: 0 Atk\n- Earth Power\n- Magma Storm\n- Stealth Rock\n- Taunt\n\nRoserade @ Black Sludge\nAbility: Natural Cure\nGender: M\nTimid Nature\nEVs: 236 HP / 20 Def / 252 Spe\nIVs: 0 Atk\n- Giga Drain\n- Sludge Bomb\n- Spikes\n- Synthesis\n\nRotom-Wash @ Choice Scarf\nAbility: Levitate\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Hydro Pump\n- Trick\n- Volt Switch\n- Will-O-Wisp\n\nScizor @ Metal Coat\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 248 HP / 84 Atk / 176 Spe\n- Bullet Punch\n- Roost\n- Swords Dance\n- U-turn\n\nStarmie @ Leftovers\nAbility: Natural Cure\nTimid Nature\nEVs: 236 HP / 56 Def / 216 Spe\n- Ice Beam\n- Rapid Spin\n- Recover\n- Scald",
+		"source": "crob.at"
+	},
+	{
+		"id": "w84Ux5a8",
+		"url": "https://crob.at/w84Ux5a8",
+		"name": "OffMie + Zapdos SpikeStack",
+		"author": "AstilCodex",
+		"format": "gen8bdspou",
+		"formatName": "[Gen 8 BDSP] OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 291,
+		"createdAt": "2026-10-30T18:06:04.922Z",
+		"species": [
+			"Starmie",
+			"Garchomp",
+			"Infernape",
+			"Roserade",
+			"Scizor",
+			"Zapdos"
+		],
+		"setCount": 6,
+		"packed": "Starmie||LifeOrb|Analytic|HydroPump,IceBeam,Psychic,Recover|Timid|,,,252,4,252||,0,,,,|||]Garchomp||ChoiceScarf|RoughSkin|Earthquake,Outrage,PoisonJab,StealthRock|Jolly|,252,,,4,252|||||]Infernape||ChoiceBand|Blaze|CloseCombat,FlareBlitz,MachPunch,Uturn|Jolly|,252,,,4,252|||||]Roserade||BlackSludge|NaturalCure|GigaDrain,SludgeBomb,Spikes,Synthesis|Timid|236,,20,,,252||,0,,,,|||]Scizor||Leftovers|Technician|BulletPunch,Roost,SwordsDance,Uturn|Impish|248,,132,,124,4|||||]Zapdos||Leftovers|Pressure|Defog,Discharge,Roost,Uturn|Bold|248,,212,,16,32|||||",
+		"export": "Starmie @ Life Orb\nAbility: Analytic\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Hydro Pump\n- Ice Beam\n- Psychic\n- Recover\n\nGarchomp @ Choice Scarf\nAbility: Rough Skin\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Outrage\n- Poison Jab\n- Stealth Rock\n\nInfernape @ Choice Band\nAbility: Blaze\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Flare Blitz\n- Mach Punch\n- U-turn\n\nRoserade @ Black Sludge\nAbility: Natural Cure\nGender: M\nTimid Nature\nEVs: 236 HP / 20 Def / 252 Spe\nIVs: 0 Atk\n- Giga Drain\n- Sludge Bomb\n- Spikes\n- Synthesis\n\nScizor @ Leftovers\nAbility: Technician\nGender: M\nImpish Nature\nEVs: 248 HP / 132 Def / 124 SpD / 4 Spe\n- Bullet Punch\n- Roost\n- Swords Dance\n- U-turn\n\nZapdos @ Leftovers\nAbility: Pressure\nBold Nature\nEVs: 248 HP / 212 Def / 16 SpD / 32 Spe\n- Defog\n- Discharge\n- Roost\n- U-turn",
+		"source": "crob.at"
+	}
+]

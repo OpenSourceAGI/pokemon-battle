@@ -1,0 +1,26 @@
+[
+	{
+		"id": "B6XL8NTl",
+		"url": "https://crob.at/B6XL8NTl",
+		"name": "Steel Arceus Offense",
+		"author": "Smogon",
+		"format": "gen5ubers",
+		"formatName": "Gen 5 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 311,
+		"createdAt": "2026-10-30T18:06:04.290Z",
+		"species": [
+			"Deoxys-Speed",
+			"Arceus-Steel",
+			"Giratina-Origin",
+			"Kabutops",
+			"Kyogre",
+			"Palkia"
+		],
+		"setCount": 6,
+		"packed": "Deoxys-Speed||RockyHelmet|Pressure|DarkPulse,Spikes,StealthRock,Taunt|Timid|252,,,4,,252|||||]Arceus-Steel||IronPlate|Multitype|CalmMind,Judgment,Recover,Thunder|Timid|248,,,8,,252||,0,,,,|||]Giratina-Origin||GriseousOrb|Levitate|DragonTail,Earthquake,MagicCoat,ShadowSneak|Adamant|,168,248,,,92|||||]Kabutops||LifeOrb|SwiftSwim|LowKick,RapidSpin,StoneEdge,Waterfall|Adamant|,252,4,,,252|||||]Kyogre||ChoiceSpecs|Drizzle|HydroPump,IceBeam,Thunder,WaterSpout|Modest|168,,,252,,88|||||]Palkia||HabanBerry|Pressure|DragonTail,FireBlast,HydroPump,SpacialRend|Timid|,,,252,4,252|||||",
+		"export": "Deoxys-Speed @ Rocky Helmet\nAbility: Pressure\nTimid Nature\nEVs: 252 HP / 4 SpA / 252 Spe\n- Dark Pulse\n- Spikes\n- Stealth Rock\n- Taunt\n\nArceus-Steel @ Iron Plate\nAbility: Multitype\nTimid Nature\nEVs: 248 HP / 8 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Judgment\n- Recover\n- Thunder\n\nGiratina-Origin @ Griseous Orb\nAbility: Levitate\nAdamant Nature\nEVs: 168 Atk / 248 Def / 92 Spe\n- Dragon Tail\n- Earthquake\n- Magic Coat\n- Shadow Sneak\n\nKabutops @ Life Orb\nAbility: Swift Swim\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Low Kick\n- Rapid Spin\n- Stone Edge\n- Waterfall\n\nKyogre @ Choice Specs\nAbility: Drizzle\nModest Nature\nEVs: 168 HP / 252 SpA / 88 Spe\n- Hydro Pump\n- Ice Beam\n- Thunder\n- Water Spout\n\nPalkia @ Haban Berry\nAbility: Pressure\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Dragon Tail\n- Fire Blast\n- Hydro Pump\n- Spacial Rend",
+		"source": "crob.at"
+	}
+]

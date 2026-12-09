@@ -1,0 +1,26 @@
+[
+	{
+		"id": "FyO__8",
+		"url": "https://crob.at/FyO__8",
+		"name": "time",
+		"author": "time",
+		"format": "gen9doublescustomgame",
+		"formatName": "Gen 9 Doubles Custom Game",
+		"validationStatus": "valid",
+		"trustBand": "valid",
+		"views": 307,
+		"createdAt": "2026-09-07 02:13:46",
+		"species": [
+			"Gardevoir",
+			"Garchomp",
+			"Indeedee-F",
+			"Zoroark-Hisui",
+			"Talonflame",
+			"Kingambit"
+		],
+		"setCount": 6,
+		"packed": "Gardevoir||Gardevoirite|Trace|HyperVoice,ExpandingForce,Thunderbolt,Protect|Modest|244,,,252,12,||||50|]Garchomp||LifeOrb|RoughSkin|StompingTantrum,RockSlide,PoisonJab,Protect|Jolly|4,252,,,,252||||50|]Indeedee-F||PsychicSeed|PsychicSurge|FollowMe,HelpingHand,Psychic,Protect|Bold|252,,252,,4,||||50|]Zoroark-Hisui||FocusSash|Illusion|NastyPlot,BitterMalice,BurningJealousy,Protect|Timid|4,,,252,,252||||50|]Talonflame||SharpBeak|GaleWings|Tailwind,DualWingbeat,Feint,Protect|Jolly|4,252,,,,252||||50|]Kingambit||ChopleBerry|Defiant|SuckerPunch,IronHead,KowtowCleave,Protect|Adamant|252,252,4,,,||||50|",
+		"export": "Gardevoir @ Gardevoirite\nAbility: Trace\nLevel: 50\nEVs: 244 HP / 252 SpA / 12 SpD\nModest Nature\n- Hyper Voice\n- Expanding Force\n- Thunderbolt\n- Protect\n\nGarchomp @ Life Orb\nAbility: Rough Skin\nLevel: 50\nEVs: 4 HP / 252 Atk / 252 Spe\nJolly Nature\n- Stomping Tantrum\n- Rock Slide\n- Poison Jab\n- Protect\n\nIndeedee-F @ Psychic Seed\nAbility: Psychic Surge\nLevel: 50\nEVs: 252 HP / 252 Def / 4 SpD\nBold Nature\n- Follow Me\n- Helping Hand\n- Psychic\n- Protect\n\nZoroark-Hisui @ Focus Sash\nAbility: Illusion\nLevel: 50\nEVs: 4 HP / 252 SpA / 252 Spe\nTimid Nature\n- Nasty Plot\n- Bitter Malice\n- Burning Jealousy\n- Protect\n\nTalonflame @ Sharp Beak\nAbility: Gale Wings\nLevel: 50\nEVs: 4 HP / 252 Atk / 252 Spe\nJolly Nature\n- Tailwind\n- Dual Wingbeat\n- Feint\n- Protect\n\nKingambit @ Chople Berry\nAbility: Defiant\nLevel: 50\nEVs: 252 HP / 252 Atk / 4 Def\nAdamant Nature\n- Sucker Punch\n- Iron Head\n- Kowtow Cleave\n- Protect",
+		"source": "crob.at"
+	}
+]
