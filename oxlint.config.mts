@@ -12,6 +12,9 @@ export default configure({
 		'logs/',
 		'node_modules/',
 		'dist/',
+		// Separate packages with their own CI / tooling (not PS tab style or Workers tsconfig)
+		'cloudflare/',
+		'cloudflare-vinext/',
 		'tools/set-import/importer.js',
 		'tools/set-import/sets',
 		'tools/modlog/converter.js',
