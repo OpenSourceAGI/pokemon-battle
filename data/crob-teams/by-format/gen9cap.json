@@ -1,0 +1,98 @@
+[
+	{
+		"id": "2FRmgK35",
+		"url": "https://crob.at/2FRmgK35",
+		"name": "baddy astro balance",
+		"author": "oops",
+		"format": "gen9cap",
+		"formatName": "Gen 9 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 310,
+		"createdAt": "2026-11-01T04:01:24.785Z",
+		"species": [
+			"Zamazenta",
+			"Astrolotl",
+			"Dondozo",
+			"Equilibra",
+			"Kyurem",
+			"Slowking-Galar"
+		],
+		"setCount": 6,
+		"packed": "Zamazenta||ChoiceBand|DauntlessShield|CloseCombat,Crunch,HeavySlam,StoneEdge|Jolly|,252,,,4,252|||||,,,,,Fighting]Astrolotl||HeavyDutyBoots|Regenerator|Defog,Encore,FireLash,WillOWisp|Jolly|96,,,,176,236|||||,,,,,Fairy]Dondozo||Leftovers|Unaware|Curse,Rest,SleepTalk,Waterfall|Impish|248,,252,,8,|||||,,,,,Dark]Equilibra||Leftovers|Levitate|DoomDesire,EarthPower,Protect,RapidSpin|Calm|252,,4,36,200,16||,0,,,,|||,,,,,Ghost]Kyurem||ChoiceSpecs|Pressure|Blizzard,EarthPower,FreezeDry,IceBeam|Timid|,,,252,4,252||,0,,,,|||,,,,,Ice]Slowking-Galar||BlackSludge|Regenerator|ChillyReception,FutureSight,SludgeBomb,Trick|Relaxed|252,,176,,80,||,0,,,,0|||,,,,,Grass",
+		"export": "Zamazenta @ Choice Band\nAbility: Dauntless Shield\nTera Type: Fighting\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Crunch\n- Heavy Slam\n- Stone Edge\n\nAstrolotl @ Heavy-Duty Boots\nAbility: Regenerator\nGender: M\nTera Type: Fairy\nJolly Nature\nEVs: 96 HP / 176 SpD / 236 Spe\n- Defog\n- Encore\n- Fire Lash\n- Will-O-Wisp\n\nDondozo @ Leftovers\nAbility: Unaware\nGender: M\nTera Type: Dark\nImpish Nature\nEVs: 248 HP / 252 Def / 8 SpD\n- Curse\n- Rest\n- Sleep Talk\n- Waterfall\n\nEquilibra @ Leftovers\nAbility: Levitate\nTera Type: Ghost\nCalm Nature\nEVs: 252 HP / 4 Def / 36 SpA / 200 SpD / 16 Spe\nIVs: 0 Atk\n- Doom Desire\n- Earth Power\n- Protect\n- Rapid Spin\n\nKyurem @ Choice Specs\nAbility: Pressure\nTera Type: Ice\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Blizzard\n- Earth Power\n- Freeze-Dry\n- Ice Beam\n\nSlowking-Galar @ Black Sludge\nAbility: Regenerator\nGender: M\nTera Type: Grass\nRelaxed Nature\nEVs: 252 HP / 176 Def / 80 SpD\nIVs: 0 Atk / 0 Spe\n- Chilly Reception\n- Future Sight\n- Sludge Bomb\n- Trick",
+		"source": "crob.at"
+	},
+	{
+		"id": "sykmP2eV",
+		"url": "https://crob.at/sykmP2eV",
+		"name": "joesh sun",
+		"author": "oops",
+		"format": "gen9cap",
+		"formatName": "Gen 9 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 306,
+		"createdAt": "2026-10-30T18:06:05.267Z",
+		"species": [
+			"Malaconda",
+			"Cresselia",
+			"Great Tusk",
+			"Heatran",
+			"Venusaur",
+			"Walking Wake"
+		],
+		"setCount": 6,
+		"packed": "Malaconda||HeatRock|Drought|Glare,KnockOff,PartingShot,Synthesis|Careful|252,4,252,,,|||||,,,,,Fairy]Cresselia||EjectButton|Levitate|IceBeam,LunarDance,Moonlight,ThunderWave|Bold|252,,252,,4,||,0,,,,|||,,,,,Fairy]Great Tusk||HeavyDutyBoots|Protosynthesis|CloseCombat,HeadlongRush,HeadSmash,RapidSpin|Jolly|,252,4,,,252|||||,Fighting,,,,Fighting]Heatran||AirBalloon|FlashFire|EarthPower,MagmaStorm,StealthRock,Taunt|Timid|,,,252,4,252|||||,,,,,Ghost]Venusaur||LifeOrb|Chlorophyll|GigaDrain,Growth,SludgeBomb,WeatherBall|Timid|,,4,252,,252||,0,,,,|||,,,,,Fire]Walking Wake||MysticWater|Protosynthesis|DracoMeteor,Flamethrower,FlipTurn,HydroSteam|Timid|12,,,244,,252|||||,,,,,Water",
+		"export": "Malaconda @ Heat Rock\nAbility: Drought\nGender: M\nTera Type: Fairy\nCareful Nature\nEVs: 252 HP / 4 Atk / 252 Def\n- Glare\n- Knock Off\n- Parting Shot\n- Synthesis\n\nCresselia @ Eject Button\nAbility: Levitate\nTera Type: Fairy\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\nIVs: 0 Atk\n- Ice Beam\n- Lunar Dance\n- Moonlight\n- Thunder Wave\n\nGreat Tusk @ Heavy-Duty Boots\nAbility: Protosynthesis\nHidden Power: Fighting\nTera Type: Fighting\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Close Combat\n- Headlong Rush\n- Head Smash\n- Rapid Spin\n\nHeatran @ Air Balloon\nAbility: Flash Fire\nGender: M\nTera Type: Ghost\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Earth Power\n- Magma Storm\n- Stealth Rock\n- Taunt\n\nVenusaur @ Life Orb\nAbility: Chlorophyll\nGender: M\nTera Type: Fire\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Giga Drain\n- Growth\n- Sludge Bomb\n- Weather Ball\n\nWalking Wake @ Mystic Water\nAbility: Protosynthesis\nTera Type: Water\nTimid Nature\nEVs: 12 HP / 244 SpA / 252 Spe\n- Draco Meteor\n- Flamethrower\n- Flip Turn\n- Hydro Steam",
+		"source": "crob.at"
+	},
+	{
+		"id": "-VU4EwrR",
+		"url": "https://crob.at/-VU4EwrR",
+		"name": "sd glisc spookies",
+		"author": "oops",
+		"format": "gen9cap",
+		"formatName": "Gen 9 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 293,
+		"createdAt": "2026-11-01T04:01:24.785Z",
+		"species": [
+			"Dragapult",
+			"Arghonaut",
+			"Garganacl",
+			"Gliscor",
+			"Kitsunoh",
+			"Snaelstrom"
+		],
+		"setCount": 6,
+		"packed": "Dragapult||HeavyDutyBoots|Infiltrator|DracoMeteor,Hex,Uturn,WillOWisp|Timid|,,,252,4,252|||||,,,,,Dragon]Arghonaut||Leftovers|Unaware|CircleThrow,KnockOff,Recover,Spikes|Impish|248,,224,,36,|||||,,,,,Dark]Garganacl||Leftovers|PurifyingSalt|Protect,Recover,SaltCure,StealthRock|Careful|252,,52,,204,|||||,,,,,Water]Gliscor||ToxicOrb|PoisonHeal|Facade,KnockOff,Protect,SwordsDance|Careful|244,,,,252,12|||||,,,,,Normal]Kitsunoh||HeavyDutyBoots|Trace|ShadowStrike,StrengthSap,Uturn,WillOWisp|Jolly|104,152,,,,252|||||,,,,,Ghost]Snaelstrom||ToxicOrb|PoisonHeal|RapidSpin,SpikyShield,Surf,Toxic|Calm|252,,4,,252,||,0,,,,|||,,,,,Fairy",
+		"export": "Dragapult @ Heavy-Duty Boots\nAbility: Infiltrator\nGender: M\nTera Type: Dragon\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Draco Meteor\n- Hex\n- U-turn\n- Will-O-Wisp\n\nArghonaut @ Leftovers\nAbility: Unaware\nGender: M\nTera Type: Dark\nImpish Nature\nEVs: 248 HP / 224 Def / 36 SpD\n- Circle Throw\n- Knock Off\n- Recover\n- Spikes\n\nGarganacl @ Leftovers\nAbility: Purifying Salt\nGender: M\nTera Type: Water\nCareful Nature\nEVs: 252 HP / 52 Def / 204 SpD\n- Protect\n- Recover\n- Salt Cure\n- Stealth Rock\n\nGliscor @ Toxic Orb\nAbility: Poison Heal\nGender: M\nTera Type: Normal\nCareful Nature\nEVs: 244 HP / 252 SpD / 12 Spe\n- Facade\n- Knock Off\n- Protect\n- Swords Dance\n\nKitsunoh @ Heavy-Duty Boots\nAbility: Trace\nGender: M\nTera Type: Ghost\nJolly Nature\nEVs: 104 HP / 152 Atk / 252 Spe\n- Shadow Strike\n- Strength Sap\n- U-turn\n- Will-O-Wisp\n\nSnaelstrom @ Toxic Orb\nAbility: Poison Heal\nGender: M\nTera Type: Fairy\nCalm Nature\nEVs: 252 HP / 4 Def / 252 SpD\nIVs: 0 Atk\n- Rapid Spin\n- Spiky Shield\n- Surf\n- Toxic",
+		"source": "crob.at"
+	},
+	{
+		"id": "ZpwBQ0jA",
+		"url": "https://crob.at/ZpwBQ0jA",
+		"name": "joesh np torn",
+		"author": "oops",
+		"format": "gen9cap",
+		"formatName": "Gen 9 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 290,
+		"createdAt": "2026-11-01T04:01:24.785Z",
+		"species": [
+			"Zamazenta",
+			"Alomomola",
+			"Mollux",
+			"Shox",
+			"Ting-Lu",
+			"Tornadus-Therian"
+		],
+		"setCount": 6,
+		"packed": "Zamazenta||LifeOrb|DauntlessShield|CloseCombat,Crunch,IceFang,PsychicFangs|Adamant|,252,,,4,252|||||,,,,,Dark]Alomomola||HeavyDutyBoots|Regenerator|FlipTurn,Protect,Scald,Wish|Relaxed|248,,252,,8,||,,,,,0|||,,,,,Fairy]Mollux||HeavyDutyBoots|DrySkin|LavaPlume,RapidSpin,Recover,SludgeBomb|Bold|248,,172,,,88||,0,,,,|||,,,,,Fairy]Shox||HeavyDutyBoots|StickyHold|Glare,IceBeam,MilkDrink,VoltSwitch|Sassy|252,,64,,192,||,0,,,,0|||,,,,,Bug]Ting-Lu||CovertCloak|VesselofRuin|Earthquake,Ruination,StealthRock,Whirlwind|Careful|248,,8,,252,|||||,,,,,Water]Tornadus-Therian||LifeOrb|Regenerator|BleakwindStorm,GrassKnot,HeatWave,NastyPlot|Timid|,,,252,4,252||,0,,,,|||,,,,,Steel",
+		"export": "Zamazenta @ Life Orb\nAbility: Dauntless Shield\nTera Type: Dark\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Crunch\n- Ice Fang\n- Psychic Fangs\n\nAlomomola @ Heavy-Duty Boots\nAbility: Regenerator\nGender: M\nTera Type: Fairy\nRelaxed Nature\nEVs: 248 HP / 252 Def / 8 SpD\nIVs: 0 Spe\n- Flip Turn\n- Protect\n- Scald\n- Wish\n\nMollux @ Heavy-Duty Boots\nAbility: Dry Skin\nGender: M\nTera Type: Fairy\nBold Nature\nEVs: 248 HP / 172 Def / 88 Spe\nIVs: 0 Atk\n- Lava Plume\n- Rapid Spin\n- Recover\n- Sludge Bomb\n\nShox @ Heavy-Duty Boots\nAbility: Sticky Hold\nGender: M\nTera Type: Bug\nSassy Nature\nEVs: 252 HP / 64 Def / 192 SpD\nIVs: 0 Atk / 0 Spe\n- Glare\n- Ice Beam\n- Milk Drink\n- Volt Switch\n\nTing-Lu @ Covert Cloak\nAbility: Vessel of Ruin\nTera Type: Water\nCareful Nature\nEVs: 248 HP / 8 Def / 252 SpD\n- Earthquake\n- Ruination\n- Stealth Rock\n- Whirlwind\n\nTornadus-Therian @ Life Orb\nAbility: Regenerator\nTera Type: Steel\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Bleakwind Storm\n- Grass Knot\n- Heat Wave\n- Nasty Plot",
+		"source": "crob.at"
+	}
+]

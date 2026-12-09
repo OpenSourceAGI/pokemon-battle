@@ -1,0 +1,26 @@
+[
+	{
+		"id": "LtTmn26W",
+		"url": "https://crob.at/LtTmn26W",
+		"name": "Celebi Heracross Offense",
+		"author": "Smogon",
+		"format": "gen8ru",
+		"formatName": "Gen 8 RU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 285,
+		"createdAt": "2026-10-30T18:06:05.101Z",
+		"species": [
+			"Celebi",
+			"Crobat",
+			"Flygon",
+			"Heracross",
+			"Milotic",
+			"Registeel"
+		],
+		"setCount": 6,
+		"packed": "Celebi||Leftovers|NaturalCure|LeafStorm,NastyPlot,Psychic,Recover|Timid|128,,,144,,236||,0,,,,|||]Crobat||HeavyDutyBoots|InnerFocus|BraveBird,Defog,Roost,Uturn|Jolly|128,156,,,,224|||||]Flygon||ChoiceScarf|Levitate|Earthquake,Outrage,StoneEdge,Uturn|Jolly|,236,,,20,252|||||]Heracross||FlameOrb|Guts|CloseCombat,Facade,Megahorn,StoneEdge|Jolly|,252,,,4,252|||||]Milotic||HeavyDutyBoots|MarvelScale|Haze,IceBeam,Recover,Scald|Timid|252,,168,,,88|||||]Registeel||Leftovers|ClearBody|HeavySlam,SeismicToss,StealthRock,Toxic|Careful|252,4,,,252,|||||",
+		"export": "Celebi @ Leftovers\nAbility: Natural Cure\nTimid Nature\nEVs: 128 HP / 144 SpA / 236 Spe\nIVs: 0 Atk\n- Leaf Storm\n- Nasty Plot\n- Psychic\n- Recover\n\nCrobat @ Heavy-Duty Boots\nAbility: Inner Focus\nGender: M\nJolly Nature\nEVs: 128 HP / 156 Atk / 224 Spe\n- Brave Bird\n- Defog\n- Roost\n- U-turn\n\nFlygon @ Choice Scarf\nAbility: Levitate\nGender: M\nJolly Nature\nEVs: 236 Atk / 20 SpD / 252 Spe\n- Earthquake\n- Outrage\n- Stone Edge\n- U-turn\n\nHeracross @ Flame Orb\nAbility: Guts\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Facade\n- Megahorn\n- Stone Edge\n\nMilotic @ Heavy-Duty Boots\nAbility: Marvel Scale\nGender: M\nTimid Nature\nEVs: 252 HP / 168 Def / 88 Spe\n- Haze\n- Ice Beam\n- Recover\n- Scald\n\nRegisteel @ Leftovers\nAbility: Clear Body\nCareful Nature\nEVs: 252 HP / 4 Atk / 252 SpD\n- Heavy Slam\n- Seismic Toss\n- Stealth Rock\n- Toxic",
+		"source": "crob.at"
+	}
+]

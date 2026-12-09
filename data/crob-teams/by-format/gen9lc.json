@@ -1,0 +1,26 @@
+[
+	{
+		"id": "a_dyrZ",
+		"url": "https://crob.at/a_dyrZ",
+		"name": "Mienfoo, Pawniard, Foongus +3 Pokémon Team",
+		"author": "Anonymous",
+		"format": "gen9lc",
+		"formatName": "Gen 9 LC",
+		"validationStatus": "invalid",
+		"trustBand": "invalid",
+		"views": 306,
+		"createdAt": "2026-04-19 01:02:59",
+		"species": [
+			"Mienfoo",
+			"Pawniard",
+			"Foongus",
+			"Staryu",
+			"Glimmet",
+			"Vullaby"
+		],
+		"setCount": 6,
+		"packed": "Mienfoo||Eviolite|Regenerator|DrainPunch,KnockOff,Uturn,FakeOut|Jolly|,196,36,,,236||||5|]Pawniard||Eviolite|Defiant|KnockOff,IronHead,SuckerPunch,SwordsDance|Jolly|,236,36,,,196||||5|]Foongus||Eviolite|Regenerator|Spore,GigaDrain,SludgeBomb,ClearSmog|Bold|124,,156,,156,||,0,,,,||5|]Staryu||Eviolite|NaturalCure|HydroPump,IceBeam,Thunderbolt,RapidSpin|Timid|36,,,200,,240||||5|]Glimmet||Eviolite|ToxicDebris|StealthRock,MortalSpin,PowerGem,SludgeBomb|Timid|,,,236,36,236||||5|]Vullaby||Eviolite|Overcoat|KnockOff,Roost,Defog,BraveBird|Careful|116,,156,,196,||||5|",
+		"export": "Mienfoo @ Eviolite\nAbility: Regenerator\nLevel: 5\nEVs: 196 Atk / 36 Def / 236 Spe\nJolly Nature\n- Drain Punch\n- Knock Off\n- U-turn\n- Fake Out\n\nPawniard @ Eviolite\nAbility: Defiant\nLevel: 5\nEVs: 236 Atk / 36 Def / 196 Spe\nJolly Nature\n- Knock Off\n- Iron Head\n- Sucker Punch\n- Swords Dance\n\nFoongus @ Eviolite\nAbility: Regenerator\nLevel: 5\nEVs: 124 HP / 156 Def / 156 SpD\nBold Nature\nIVs: 0 Atk\n- Spore\n- Giga Drain\n- Sludge Bomb\n- Clear Smog\n\nStaryu @ Eviolite\nAbility: Natural Cure\nLevel: 5\nEVs: 36 HP / 200 SpA / 240 Spe\nTimid Nature\n- Hydro Pump\n- Ice Beam\n- Thunderbolt\n- Rapid Spin\n\nGlimmet @ Eviolite\nAbility: Toxic Debris\nLevel: 5\nEVs: 236 SpA / 36 SpD / 236 Spe\nTimid Nature\n- Stealth Rock\n- Mortal Spin\n- Power Gem\n- Sludge Bomb\n\nVullaby @ Eviolite\nAbility: Overcoat\nLevel: 5\nEVs: 116 HP / 156 Def / 196 SpD\nCareful Nature\n- Knock Off\n- Roost\n- Defog\n- Brave Bird",
+		"source": "crob.at"
+	}
+]

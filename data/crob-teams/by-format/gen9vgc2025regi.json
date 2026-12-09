@@ -1,0 +1,50 @@
+[
+	{
+		"id": "eHmbfhSw",
+		"url": "https://crob.at/eHmbfhSw",
+		"name": "Aaron Brok's Portland Pokémon VGC Regional Championship 2025 Open Team Sheet",
+		"author": "spdr03",
+		"format": "gen9vgc2025regi",
+		"formatName": "Gen 9 VGC 2025 Reg I",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 340,
+		"createdAt": "2026-10-30T18:06:06.092Z",
+		"species": [
+			"Raging Bolt",
+			"Amoonguss",
+			"Calyrex-Shadow",
+			"Chien-Pao",
+			"Rillaboom",
+			"Zamazenta"
+		],
+		"setCount": 6,
+		"packed": "Raging Bolt||Magnet|Protosynthesis|DragonPulse,Protect,Thunderbolt,Thunderclap|Modest|192,,,176,80,40||20,20,20,20,20,20|||,,,,,Electric]Amoonguss||RockyHelmet|Regenerator|PollenPuff,Protect,RagePowder,Spore|Bold|236,,236,,36,||,,,,,28|||,,,,,Water]Calyrex-Shadow||FocusSash|AsOneSpectrier|AstralBarrage,Encore,Protect,Psychic|Timid|4,,,252,,252||,0,,,,|||,,,,,Normal]Chien-Pao||LifeOrb|SwordofRuin|IceSpinner,Protect,SuckerPunch,Taunt|Adamant|,252,4,,,252|||||,,,,,Stellar]Rillaboom||AssaultVest|GrassySurge|FakeOut,GrassyGlide,Uturn,WoodHammer|Adamant|252,116,,,140,|||||,,,,,Water]Zamazenta||RustedShield|DauntlessShield|BodyPress,IronHead,Protect,WideGuard|Impish|188,,196,,,124|||||,,,,,Water",
+		"export": "Raging Bolt @ Magnet\nAbility: Protosynthesis\nTera Type: Electric\nModest Nature\nEVs: 192 HP / 176 SpA / 80 SpD / 40 Spe\nIVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe\n- Dragon Pulse\n- Protect\n- Thunderbolt\n- Thunderclap\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nTera Type: Water\nBold Nature\nEVs: 236 HP / 236 Def / 36 SpD\nIVs: 28 Spe\n- Pollen Puff\n- Protect\n- Rage Powder\n- Spore\n\nCalyrex-Shadow @ Focus Sash\nAbility: As One (Spectrier)\nTera Type: Normal\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Astral Barrage\n- Encore\n- Protect\n- Psychic\n\nChien-Pao @ Life Orb\nAbility: Sword of Ruin\nTera Type: Stellar\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Ice Spinner\n- Protect\n- Sucker Punch\n- Taunt\n\nRillaboom @ Assault Vest\nAbility: Grassy Surge\nGender: M\nTera Type: Water\nAdamant Nature\nEVs: 252 HP / 116 Atk / 140 SpD\n- Fake Out\n- Grassy Glide\n- U-turn\n- Wood Hammer\n\nZamazenta @ Rusted Shield\nAbility: Dauntless Shield\nTera Type: Water\nImpish Nature\nEVs: 188 HP / 196 Def / 124 Spe\n- Body Press\n- Iron Head\n- Protect\n- Wide Guard",
+		"source": "crob.at"
+	},
+	{
+		"id": "0z0YT4Uo",
+		"url": "https://crob.at/0z0YT4Uo",
+		"name": "Portland Champion",
+		"author": "Gavin Michaels (@komvgc)",
+		"format": "gen9vgc2025regi",
+		"formatName": "Gen 9 VGC 2025 Reg I",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 304,
+		"createdAt": "2026-10-30T18:06:06.092Z",
+		"species": [
+			"Amoonguss",
+			"Basculegion",
+			"Calyrex-Ice",
+			"Flutter Mane",
+			"Grimmsnarl",
+			"Kyogre"
+		],
+		"setCount": 6,
+		"packed": "Amoonguss||RockyHelmet|Regenerator|PollenPuff,Protect,RagePowder,Spore|Calm|244,,188,,76,||,0,,,,16|||,,,,,Dark]Basculegion||LifeOrb|SwiftSwim|AquaJet,LastRespects,Protect,WaveCrash|Adamant|100,252,28,,20,108|||||,,,,,Ghost]Calyrex-Ice||Leftovers|AsOneGlastrier|GlacialLance,LeechSeed,Protect,TrickRoom|Relaxed|252,,100,,156,||,,,,,16|||,,,,,Fairy]Flutter Mane||FocusSash|Protosynthesis|IcyWind,Moonblast,ShadowBall,Taunt|Timid|4,,,252,,252||,0,,,,|||,,,,,Fairy]Grimmsnarl||LightClay|Prankster|LightScreen,Reflect,SpiritBreak,SuckerPunch|Careful|252,4,108,,116,28|||||,,,,,Ghost]Kyogre||MysticWater|Drizzle|HydroPump,OriginPulse,Protect,WaterSpout|Modest|52,,4,236,4,212||,0,,,,|||,,,,,Grass",
+		"export": "Amoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: F\nTera Type: Dark\nCalm Nature\nEVs: 244 HP / 188 Def / 76 SpD\nIVs: 0 Atk / 16 Spe\n- Pollen Puff\n- Protect\n- Rage Powder\n- Spore\n\nBasculegion @ Life Orb\nAbility: Swift Swim\nTera Type: Ghost\nAdamant Nature\nEVs: 100 HP / 252 Atk / 28 Def / 20 SpD / 108 Spe\n- Aqua Jet\n- Last Respects\n- Protect\n- Wave Crash\n\nCalyrex-Ice @ Leftovers\nAbility: As One (Glastrier)\nTera Type: Fairy\nRelaxed Nature\nEVs: 252 HP / 100 Def / 156 SpD\nIVs: 16 Spe\n- Glacial Lance\n- Leech Seed\n- Protect\n- Trick Room\n\nFlutter Mane @ Focus Sash\nAbility: Protosynthesis\nTera Type: Fairy\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Icy Wind\n- Moonblast\n- Shadow Ball\n- Taunt\n\nGrimmsnarl @ Light Clay\nAbility: Prankster\nTera Type: Ghost\nCareful Nature\nEVs: 252 HP / 4 Atk / 108 Def / 116 SpD / 28 Spe\n- Light Screen\n- Reflect\n- Spirit Break\n- Sucker Punch\n\nKyogre @ Mystic Water\nAbility: Drizzle\nTera Type: Grass\nModest Nature\nEVs: 52 HP / 4 Def / 236 SpA / 4 SpD / 212 Spe\nIVs: 0 Atk\n- Hydro Pump\n- Origin Pulse\n- Protect\n- Water Spout",
+		"source": "crob.at"
+	}
+]

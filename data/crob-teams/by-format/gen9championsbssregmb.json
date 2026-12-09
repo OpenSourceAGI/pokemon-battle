@@ -1,0 +1,26 @@
+[
+	{
+		"id": "-CB4fp",
+		"url": "https://crob.at/-CB4fp",
+		"name": "Roost Zard Y + Mega Metagross",
+		"author": "izzybobizzy",
+		"format": "gen9championsbssregmb",
+		"formatName": "[Gen 9 Champions] BSS Reg M-B",
+		"validationStatus": null,
+		"trustBand": "unknown",
+		"views": 512,
+		"createdAt": "2026-07-04 07:12:05",
+		"species": [
+			"Hippowdon",
+			"Primarina",
+			"Metagross-Mega",
+			"Hydreigon",
+			"Mimikyu",
+			"Charizard-Mega-Y"
+		],
+		"setCount": 6,
+		"packed": "Hippowdon||Leftovers|SandStream|StealthRock,Earthquake,Yawn,SlackOff|Impish|32,,19,,15,||||50|]Primarina||MysticWater|Torrent|Moonblast,SparklingAria,AquaJet,FlipTurn|Modest|26,,,32,,8||||50|]Metagross-Mega||Metagrossite|ToughClaws|MeteorMash,PsychicFangs,IcePunch,Earthquake|Jolly|,32,,,2,32||||50|]Hydreigon||ChoiceScarf|Levitate|DracoMeteor,DarkPulse,Uturn,Flamethrower|Modest|2,,,32,,32|||S|50|]Mimikyu||LifeOrb|Disguise|SwordsDance,PlayRough,ShadowSneak,ShadowClaw|Adamant|2,32,,,,32||||50|]Charizard-Mega-Y||CharizarditeY|Drought|Flamethrower,Overheat,SolarBeam,Roost|Timid|14,,,20,,32||||50|",
+		"export": "Hippowdon @ Leftovers\nAbility: Sand Stream\nLevel: 50\nEVs: 32 HP / 19 Def / 15 SpD\nImpish Nature\n- Stealth Rock\n- Earthquake\n- Yawn\n- Slack Off\n\nPrimarina @ Mystic Water\nAbility: Torrent\nLevel: 50\nEVs: 26 HP / 32 SpA / 8 Spe\nModest Nature\n- Moonblast\n- Sparkling Aria\n- Aqua Jet\n- Flip Turn\n\nMetagross-Mega @ Metagrossite\nAbility: Tough Claws\nLevel: 50\nEVs: 32 Atk / 2 SpD / 32 Spe\nJolly Nature\n- Meteor Mash\n- Psychic Fangs\n- Ice Punch\n- Earthquake\n\nHydreigon @ Choice Scarf\nAbility: Levitate\nLevel: 50\nShiny: Yes\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Draco Meteor\n- Dark Pulse\n- U-turn\n- Flamethrower\n\nMimikyu @ Life Orb\nAbility: Disguise\nLevel: 50\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Swords Dance\n- Play Rough\n- Shadow Sneak\n- Shadow Claw\n\nCharizard-Mega-Y @ Charizardite Y\nAbility: Drought\nLevel: 50\nEVs: 14 HP / 20 SpA / 32 Spe\nTimid Nature\n- Flamethrower\n- Overheat\n- Solar Beam\n- Roost",
+		"source": "crob.at"
+	}
+]

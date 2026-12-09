@@ -1,0 +1,122 @@
+[
+	{
+		"id": "ADDEnYEb",
+		"url": "https://crob.at/ADDEnYEb",
+		"name": "robjr blissey balance",
+		"author": "Smogon",
+		"format": "gen7uu",
+		"formatName": "Gen 7 UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 488,
+		"createdAt": "2026-07-12T04:28:27.284Z",
+		"species": [
+			"Nidoking",
+			"Blissey",
+			"Cobalion",
+			"Hydreigon",
+			"Rotom-Heat",
+			"Slowbro"
+		],
+		"setCount": 6,
+		"packed": "Nidoking||LifeOrb|SheerForce|EarthPower,IceBeam,SludgeWave,Substitute|Timid|,,,252,4,252||,0,,,,|||]Blissey||Leftovers|NaturalCure|SeismicToss,SoftBoiled,StealthRock,Toxic|Bold|248,,216,,44,|||||]Cobalion||FightiniumZ|Justified|CloseCombat,IronHead,SwordsDance,VoltSwitch|Serious|,252,4,,,252|||||]Hydreigon||ChoiceScarf|Levitate|DarkPulse,DracoMeteor,FireBlast,Uturn|Timid|8,,8,240,,252|||||]Rotom-Heat||WikiBerry|Levitate|Defog,Overheat,Toxic,VoltSwitch|Timid|236,,,24,40,208||,0,,,,|||]Slowbro||Slowbronite|Regenerator|CalmMind,IceBeam,Scald,SlackOff|Bold|252,,140,24,72,20||,0,,,,|||",
+		"export": "Nidoking @ Life Orb\nAbility: Sheer Force\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Earth Power\n- Ice Beam\n- Sludge Wave\n- Substitute\n\nBlissey @ Leftovers\nAbility: Natural Cure\nBold Nature\nEVs: 248 HP / 216 Def / 44 SpD\n- Seismic Toss\n- Soft-Boiled\n- Stealth Rock\n- Toxic\n\nCobalion @ Fightinium Z\nAbility: Justified\nSerious Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Close Combat\n- Iron Head\n- Swords Dance\n- Volt Switch\n\nHydreigon @ Choice Scarf\nAbility: Levitate\nGender: M\nTimid Nature\nEVs: 8 HP / 8 Def / 240 SpA / 252 Spe\n- Dark Pulse\n- Draco Meteor\n- Fire Blast\n- U-turn\n\nRotom-Heat @ Wiki Berry\nAbility: Levitate\nTimid Nature\nEVs: 236 HP / 24 SpA / 40 SpD / 208 Spe\nIVs: 0 Atk\n- Defog\n- Overheat\n- Toxic\n- Volt Switch\n\nSlowbro @ Slowbronite\nAbility: Regenerator\nGender: M\nBold Nature\nEVs: 252 HP / 140 Def / 24 SpA / 72 SpD / 20 Spe\nIVs: 0 Atk\n- Calm Mind\n- Ice Beam\n- Scald\n- Slack Off",
+		"source": "crob.at"
+	},
+	{
+		"id": "3Ooz9YNT",
+		"url": "https://crob.at/3Ooz9YNT",
+		"name": "Shark Jelli Spikes Revamped",
+		"author": "Back In Rust",
+		"format": "gen7uu",
+		"formatName": "Gen 7 UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 375,
+		"createdAt": "2026-07-12T04:28:27.284Z",
+		"species": [
+			"Sharpedo",
+			"Cobalion",
+			"Jellicent",
+			"Klefki",
+			"Latias",
+			"Mamoswine"
+		],
+		"setCount": 6,
+		"packed": "Sharpedo||Sharpedonite|SpeedBoost|Crunch,IceFang,Protect,PsychicFangs|Adamant|,252,4,,,252|||||]Cobalion||RockyHelmet|Justified|CloseCombat,StealthRock,Taunt,VoltSwitch|Jolly|108,148,,,,252|||||]Jellicent||ColburBerry|WaterAbsorb|Hex,Recover,Taunt,WillOWisp|Bold|252,,212,,,44||,0,,,,|||]Klefki||Leftovers|Prankster|FoulPlay,MagnetRise,Spikes,Toxic|Calm|252,,36,,220,||,0,,,,|||]Latias||ElectriumZ|Levitate|CalmMind,DracoMeteor,Psychic,Thunder|Timid|,,4,252,,252||,0,,,,|||]Mamoswine||AssaultVest|ThickFat|Earthquake,IceShard,IcicleCrash,StoneEdge|Adamant|160,252,,,,96|||||",
+		"export": "Sharpedo @ Sharpedonite\nAbility: Speed Boost\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Crunch\n- Ice Fang\n- Protect\n- Psychic Fangs\n\nCobalion @ Rocky Helmet\nAbility: Justified\nJolly Nature\nEVs: 108 HP / 148 Atk / 252 Spe\n- Close Combat\n- Stealth Rock\n- Taunt\n- Volt Switch\n\nJellicent @ Colbur Berry\nAbility: Water Absorb\nGender: M\nBold Nature\nEVs: 252 HP / 212 Def / 44 Spe\nIVs: 0 Atk\n- Hex\n- Recover\n- Taunt\n- Will-O-Wisp\n\nKlefki @ Leftovers\nAbility: Prankster\nGender: M\nCalm Nature\nEVs: 252 HP / 36 Def / 220 SpD\nIVs: 0 Atk\n- Foul Play\n- Magnet Rise\n- Spikes\n- Toxic\n\nLatias @ Electrium Z\nAbility: Levitate\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Draco Meteor\n- Psychic\n- Thunder\n\nMamoswine @ Assault Vest\nAbility: Thick Fat\nGender: M\nAdamant Nature\nEVs: 160 HP / 252 Atk / 96 Spe\n- Earthquake\n- Ice Shard\n- Icicle Crash\n- Stone Edge",
+		"source": "crob.at"
+	},
+	{
+		"id": "aATt20-a",
+		"url": "https://crob.at/aATt20-a",
+		"name": "adaam bulky offense",
+		"author": "Smogon",
+		"format": "gen7uu",
+		"formatName": "Gen 7 UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 334,
+		"createdAt": "2026-07-12T04:28:27.284Z",
+		"species": [
+			"Seismitoad",
+			"Empoleon",
+			"Houndoom",
+			"Latias",
+			"Scizor",
+			"Togekiss"
+		],
+		"setCount": 6,
+		"packed": "Seismitoad||Leftovers|WaterAbsorb|EarthPower,Scald,StealthRock,Toxic|Bold|252,,228,,,28||,0,,,,|||]Empoleon||Leftovers|Torrent|Defog,Roar,Scald,Toxic|Calm|252,,4,,252,||,0,,,,|||]Houndoom||Houndoominite|EarlyBird|DarkPulse,FireBlast,NastyPlot,SludgeBomb|Timid|,,,252,4,252||,0,,,,|||]Latias||ChoiceScarf|Levitate|DracoMeteor,HealingWish,Psychic,Trick|Timid|4,,,252,,252||,0,,,,|||]Scizor||MetalCoat|Technician|BulletPunch,Roost,SwordsDance,Uturn|Adamant|176,188,,,136,8|||||]Togekiss||FightiniumZ|SereneGrace|AirSlash,AuraSphere,NastyPlot,Roost|Timid|216,,,32,8,252||,0,,,,|||",
+		"export": "Seismitoad @ Leftovers\nAbility: Water Absorb\nGender: M\nBold Nature\nEVs: 252 HP / 228 Def / 28 Spe\nIVs: 0 Atk\n- Earth Power\n- Scald\n- Stealth Rock\n- Toxic\n\nEmpoleon @ Leftovers\nAbility: Torrent\nGender: M\nCalm Nature\nEVs: 252 HP / 4 Def / 252 SpD\nIVs: 0 Atk\n- Defog\n- Roar\n- Scald\n- Toxic\n\nHoundoom @ Houndoominite\nAbility: Early Bird\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Dark Pulse\n- Fire Blast\n- Nasty Plot\n- Sludge Bomb\n\nLatias @ Choice Scarf\nAbility: Levitate\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Healing Wish\n- Psychic\n- Trick\n\nScizor @ Metal Coat\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 176 HP / 188 Atk / 136 SpD / 8 Spe\n- Bullet Punch\n- Roost\n- Swords Dance\n- U-turn\n\nTogekiss @ Fightinium Z\nAbility: Serene Grace\nGender: M\nTimid Nature\nEVs: 216 HP / 32 SpA / 8 SpD / 252 Spe\nIVs: 0 Atk\n- Air Slash\n- Aura Sphere\n- Nasty Plot\n- Roost",
+		"source": "crob.at"
+	},
+	{
+		"id": "QWWjiUSO",
+		"url": "https://crob.at/QWWjiUSO",
+		"name": "christo ho (rip Kingler12345)",
+		"author": "Smogon",
+		"format": "gen7uu",
+		"formatName": "Gen 7 UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 320,
+		"createdAt": "2026-10-30T18:06:04.890Z",
+		"species": [
+			"Froslass",
+			"Latias",
+			"Mimikyu",
+			"Scizor",
+			"Sharpedo",
+			"Swampert"
+		],
+		"setCount": 6,
+		"packed": "Froslass||FocusSash|CursedBody|DestinyBond,IcyWind,Spikes,Taunt|Timid|,,4,252,,252||,0,,,,|||]Latias||DragoniumZ|Levitate|CalmMind,DracoMeteor,HiddenPowerFire,Psyshock|Timid|,,4,252,,252||,0,,,,|||,Fire,,,,]Mimikyu||LifeOrb|Disguise|PlayRough,ShadowClaw,ShadowSneak,SwordsDance|Jolly|,252,4,,,252|||||]Scizor||LifeOrb|Technician|BulletPunch,KnockOff,QuickAttack,SwordsDance|Adamant|,252,4,,,252|||||]Sharpedo||Sharpedonite|SpeedBoost|Crunch,Earthquake,IceFang,Protect|Adamant|,252,,,4,252|||||]Swampert||LifeOrb|Torrent|Earthquake,IcePunch,StealthRock,Waterfall|Adamant|128,252,,,,128|||||",
+		"export": "Froslass @ Focus Sash\nAbility: Cursed Body\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Destiny Bond\n- Icy Wind\n- Spikes\n- Taunt\n\nLatias @ Dragonium Z\nAbility: Levitate\nHidden Power: Fire\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Draco Meteor\n- Hidden Power Fire\n- Psyshock\n\nMimikyu @ Life Orb\nAbility: Disguise\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Play Rough\n- Shadow Claw\n- Shadow Sneak\n- Swords Dance\n\nScizor @ Life Orb\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Bullet Punch\n- Knock Off\n- Quick Attack\n- Swords Dance\n\nSharpedo @ Sharpedonite\nAbility: Speed Boost\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Crunch\n- Earthquake\n- Ice Fang\n- Protect\n\nSwampert @ Life Orb\nAbility: Torrent\nGender: M\nAdamant Nature\nEVs: 128 HP / 252 Atk / 128 Spe\n- Earthquake\n- Ice Punch\n- Stealth Rock\n- Waterfall",
+		"source": "crob.at"
+	},
+	{
+		"id": "knkaadst",
+		"url": "https://crob.at/knkaadst",
+		"name": "bullet punch weaks + double rocky helm",
+		"author": "vivalospride",
+		"format": "gen7uu",
+		"formatName": "Gen 7 UU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 311,
+		"createdAt": "2026-10-30T18:06:04.890Z",
+		"species": [
+			"Latias",
+			"Aerodactyl",
+			"Amoonguss",
+			"Cobalion",
+			"Empoleon",
+			"Mamoswine"
+		],
+		"setCount": 6,
+		"packed": "Latias||ElectriumZ|Levitate|CalmMind,DracoMeteor,Psyshock,Thunder|Timid|,,,252,4,252||,0,,,,|||]Aerodactyl||Aerodactylite|RockHead|AquaTail,Earthquake,Roost,StoneEdge|Jolly|,252,,,4,252|||||]Amoonguss||RockyHelmet|Regenerator|GigaDrain,HiddenPowerFire,SludgeBomb,Spore|Bold|240,,180,,80,8||,0,,,,|||,Fire,,,,]Cobalion||RockyHelmet|Justified|CloseCombat,IronHead,StealthRock,SwordsDance|Jolly|,252,,,4,252|||||]Empoleon||Leftovers|Torrent|Defog,KnockOff,Scald,Toxic|Calm|248,,76,,176,8|||||]Mamoswine||AssaultVest|ThickFat|Earthquake,IceShard,IcicleCrash,KnockOff|Adamant|32,252,,,40,184|||||",
+		"export": "Latias @ Electrium Z\nAbility: Levitate\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Draco Meteor\n- Psyshock\n- Thunder\n\nAerodactyl @ Aerodactylite\nAbility: Rock Head\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Aqua Tail\n- Earthquake\n- Roost\n- Stone Edge\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nGender: M\nHidden Power: Fire\nBold Nature\nEVs: 240 HP / 180 Def / 80 SpD / 8 Spe\nIVs: 0 Atk\n- Giga Drain\n- Hidden Power Fire\n- Sludge Bomb\n- Spore\n\nCobalion @ Rocky Helmet\nAbility: Justified\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Iron Head\n- Stealth Rock\n- Swords Dance\n\nEmpoleon @ Leftovers\nAbility: Torrent\nGender: M\nCalm Nature\nEVs: 248 HP / 76 Def / 176 SpD / 8 Spe\n- Defog\n- Knock Off\n- Scald\n- Toxic\n\nMamoswine @ Assault Vest\nAbility: Thick Fat\nGender: M\nAdamant Nature\nEVs: 32 HP / 252 Atk / 40 SpD / 184 Spe\n- Earthquake\n- Ice Shard\n- Icicle Crash\n- Knock Off",
+		"source": "crob.at"
+	}
+]

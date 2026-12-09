@@ -1,0 +1,122 @@
+[
+	{
+		"id": "gnAMn62U",
+		"url": "https://crob.at/gnAMn62U",
+		"name": "SpDef Goltres + Cari Veil HO",
+		"author": "Da Pizza Man",
+		"format": "gen8cap",
+		"formatName": "Gen 8 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 374,
+		"createdAt": "2026-07-12T04:28:27.420Z",
+		"species": [
+			"Ninetales-Alola",
+			"Blaziken",
+			"Caribolt",
+			"Cawmodore",
+			"Garchomp",
+			"Moltres-Galar"
+		],
+		"setCount": 6,
+		"packed": "Ninetales-Alola||LightClay|SnowWarning|AuroraVeil,Encore,FreezeDry,Hypnosis|Timid|248,,,8,,252||,0,,,,|||]Blaziken||AirBalloon|SpeedBoost|CloseCombat,FlareBlitz,KnockOff,SwordsDance|Jolly|,252,,,4,252|||||]Caribolt||Leftovers|Galvanize|DoubleEdge,HornLeech,RapidSpin,SwordsDance|Jolly|,252,,,4,252|||||]Cawmodore||SitrusBerry|VoltAbsorb|Acrobatics,BellyDrum,BulletPunch,DrainPunch|Jolly|4,,252,,24,228|||||]Garchomp||Leftovers|RoughSkin|Earthquake,ScaleShot,StealthRock,SwordsDance|Jolly|,252,,,4,252|||||]Moltres-Galar||SitrusBerry|Berserk|Agility,FieryWrath,Hurricane,NastyPlot|Modest|,,,236,88,184||,0,,,,|||",
+		"export": "Ninetales-Alola @ Light Clay\nAbility: Snow Warning\nGender: M\nTimid Nature\nEVs: 248 HP / 8 SpA / 252 Spe\nIVs: 0 Atk\n- Aurora Veil\n- Encore\n- Freeze-Dry\n- Hypnosis\n\nBlaziken @ Air Balloon\nAbility: Speed Boost\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Close Combat\n- Flare Blitz\n- Knock Off\n- Swords Dance\n\nCaribolt @ Leftovers\nAbility: Galvanize\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Double-Edge\n- Horn Leech\n- Rapid Spin\n- Swords Dance\n\nCawmodore @ Sitrus Berry\nAbility: Volt Absorb\nGender: M\nJolly Nature\nEVs: 4 HP / 252 Def / 24 SpD / 228 Spe\n- Acrobatics\n- Belly Drum\n- Bullet Punch\n- Drain Punch\n\nGarchomp @ Leftovers\nAbility: Rough Skin\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Scale Shot\n- Stealth Rock\n- Swords Dance\n\nMoltres-Galar @ Sitrus Berry\nAbility: Berserk\nModest Nature\nEVs: 236 SpA / 88 SpD / 184 Spe\nIVs: 0 Atk\n- Agility\n- Fiery Wrath\n- Hurricane\n- Nasty Plot",
+		"source": "crob.at"
+	},
+	{
+		"id": "F1uPhSPz",
+		"url": "https://crob.at/F1uPhSPz",
+		"name": "Gen 8 cap Sample Team",
+		"author": "chopped unc",
+		"format": "gen8cap",
+		"formatName": "Gen 8 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 357,
+		"createdAt": "2026-07-12T04:28:27.420Z",
+		"species": [
+			"Mew",
+			"Caribolt",
+			"Garchomp",
+			"Tapu Fini",
+			"Volcarona",
+			"Weavile"
+		],
+		"setCount": 6,
+		"packed": "Mew||RedCard|Synchronize|Spikes,StealthRock,Taunt,WillOWisp|Jolly|252,,,,4,252||,0,,,,|||]Caribolt||Leftovers|Galvanize|DoubleEdge,HornLeech,RapidSpin,SwordsDance|Jolly|,252,,,4,252|||||]Garchomp||LifeOrb|RoughSkin|AquaTail,Earthquake,ScaleShot,SwordsDance|Jolly|,252,,,4,252|||||]Tapu Fini||Leftovers|MistySurge|CalmMind,DrainingKiss,Scald,Taunt|Bold|252,,192,,,64||,0,,,,|||]Volcarona||HeavyDutyBoots|FlameBody|Flamethrower,Psychic,QuiverDance,Roost|Timid|248,,104,44,,112||,0,,,,|||]Weavile||LifeOrb|Pressure|IceShard,KnockOff,SwordsDance,TripleAxel|Jolly|,252,,,4,252|||||",
+		"export": "Mew @ Red Card\nAbility: Synchronize\nJolly Nature\nEVs: 252 HP / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Spikes\n- Stealth Rock\n- Taunt\n- Will-O-Wisp\n\nCaribolt @ Leftovers\nAbility: Galvanize\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Double-Edge\n- Horn Leech\n- Rapid Spin\n- Swords Dance\n\nGarchomp @ Life Orb\nAbility: Rough Skin\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Aqua Tail\n- Earthquake\n- Scale Shot\n- Swords Dance\n\nTapu Fini @ Leftovers\nAbility: Misty Surge\nBold Nature\nEVs: 252 HP / 192 Def / 64 Spe\nIVs: 0 Atk\n- Calm Mind\n- Draining Kiss\n- Scald\n- Taunt\n\nVolcarona @ Heavy-Duty Boots\nAbility: Flame Body\nGender: M\nTimid Nature\nEVs: 248 HP / 104 Def / 44 SpA / 112 Spe\nIVs: 0 Atk\n- Flamethrower\n- Psychic\n- Quiver Dance\n- Roost\n\nWeavile @ Life Orb\nAbility: Pressure\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Ice Shard\n- Knock Off\n- Swords Dance\n- Triple Axel",
+		"source": "crob.at"
+	},
+	{
+		"id": "myUNBQLG",
+		"url": "https://crob.at/myUNBQLG",
+		"name": "Gen 8 cap Sample Team",
+		"author": "dex",
+		"format": "gen8cap",
+		"formatName": "Gen 8 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 353,
+		"createdAt": "2026-07-12T04:28:27.420Z",
+		"species": [
+			"Krilowatt",
+			"Blaziken",
+			"Garchomp",
+			"Rillaboom",
+			"Scizor",
+			"Tornadus-Therian"
+		],
+		"setCount": 6,
+		"packed": "Krilowatt||LifeOrb|MagicGuard|IceBeam,Surf,Thunderbolt,VoltSwitch|Timid|,,,252,4,252||,0,,,,|||]Blaziken||Leftovers|SpeedBoost|CloseCombat,FlareBlitz,Protect,SwordsDance|Adamant|144,252,,,,112|||||]Garchomp||Leftovers|RoughSkin|Earthquake,Protect,StealthRock,Toxic|Careful|240,,,,252,16|||||]Rillaboom||Leftovers|GrassySurge|DrainPunch,GrassyGlide,KnockOff,SwordsDance|Adamant|240,252,,,,16|||||]Scizor||HeavyDutyBoots|Technician|BulletPunch,Roost,SandTomb,SwordsDance|Careful|248,12,100,,148,|||||]Tornadus-Therian||HeavyDutyBoots|Regenerator|Defog,HeatWave,KnockOff,Uturn|Timid|252,,24,,,232|||||",
+		"export": "Krilowatt @ Life Orb\nAbility: Magic Guard\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Ice Beam\n- Surf\n- Thunderbolt\n- Volt Switch\n\nBlaziken @ Leftovers\nAbility: Speed Boost\nGender: M\nAdamant Nature\nEVs: 144 HP / 252 Atk / 112 Spe\n- Close Combat\n- Flare Blitz\n- Protect\n- Swords Dance\n\nGarchomp @ Leftovers\nAbility: Rough Skin\nGender: M\nCareful Nature\nEVs: 240 HP / 252 SpD / 16 Spe\n- Earthquake\n- Protect\n- Stealth Rock\n- Toxic\n\nRillaboom @ Leftovers\nAbility: Grassy Surge\nGender: M\nAdamant Nature\nEVs: 240 HP / 252 Atk / 16 Spe\n- Drain Punch\n- Grassy Glide\n- Knock Off\n- Swords Dance\n\nScizor @ Heavy-Duty Boots\nAbility: Technician\nGender: M\nCareful Nature\nEVs: 248 HP / 12 Atk / 100 Def / 148 SpD\n- Bullet Punch\n- Roost\n- Sand Tomb\n- Swords Dance\n\nTornadus-Therian @ Heavy-Duty Boots\nAbility: Regenerator\nTimid Nature\nEVs: 252 HP / 24 Def / 232 Spe\n- Defog\n- Heat Wave\n- Knock Off\n- U-turn",
+		"source": "crob.at"
+	},
+	{
+		"id": "4Woi22aR",
+		"url": "https://crob.at/4Woi22aR",
+		"name": "CAPPL Ghost Spam Balance",
+		"author": "Da Pizza Man",
+		"format": "gen8cap",
+		"formatName": "Gen 8 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 316,
+		"createdAt": "2026-07-12T04:28:27.420Z",
+		"species": [
+			"Dragapult",
+			"Blacephalon",
+			"Buzzwole",
+			"Clefable",
+			"Equilibra",
+			"Toxapex"
+		],
+		"setCount": 6,
+		"packed": "Dragapult||ChoiceSpecs|Infiltrator|DracoMeteor,HydroPump,ShadowBall,Uturn|Timid|,,,252,4,252|||||]Blacephalon||ChoiceScarf|BeastBoost|FireBlast,Flamethrower,ShadowBall,Trick|Timid|,,,252,4,252||,0,,,,|||]Buzzwole||RockyHelmet|BeastBoost|CloseCombat,IcePunch,Roost,ThunderPunch|Adamant|152,168,,,,188|||||]Clefable||Leftovers|MagicGuard|KnockOff,Moonblast,SoftBoiled,StealthRock|Calm|252,,200,,56,|||||]Equilibra||Leftovers|Levitate|DoomDesire,EarthPower,FlashCannon,RapidSpin|Modest|252,,100,4,132,20|||||]Toxapex||BlackSludge|Regenerator|Haze,PoisonJab,Recover,Scald|Sassy|252,,124,,132,|||||",
+		"export": "Dragapult @ Choice Specs\nAbility: Infiltrator\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Draco Meteor\n- Hydro Pump\n- Shadow Ball\n- U-turn\n\nBlacephalon @ Choice Scarf\nAbility: Beast Boost\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Fire Blast\n- Flamethrower\n- Shadow Ball\n- Trick\n\nBuzzwole @ Rocky Helmet\nAbility: Beast Boost\nAdamant Nature\nEVs: 152 HP / 168 Atk / 188 Spe\n- Close Combat\n- Ice Punch\n- Roost\n- Thunder Punch\n\nClefable @ Leftovers\nAbility: Magic Guard\nGender: M\nCalm Nature\nEVs: 252 HP / 200 Def / 56 SpD\n- Knock Off\n- Moonblast\n- Soft-Boiled\n- Stealth Rock\n\nEquilibra @ Leftovers\nAbility: Levitate\nModest Nature\nEVs: 252 HP / 100 Def / 4 SpA / 132 SpD / 20 Spe\n- Doom Desire\n- Earth Power\n- Flash Cannon\n- Rapid Spin\n\nToxapex @ Black Sludge\nAbility: Regenerator\nGender: M\nSassy Nature\nEVs: 252 HP / 124 Def / 132 SpD\n- Haze\n- Poison Jab\n- Recover\n- Scald",
+		"source": "crob.at"
+	},
+	{
+		"id": "VzBdiTxp",
+		"url": "https://crob.at/VzBdiTxp",
+		"name": "protect spam",
+		"author": "Da Pizza Man",
+		"format": "gen8cap",
+		"formatName": "Gen 8 CAP",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 297,
+		"createdAt": "2026-07-12T04:28:27.420Z",
+		"species": [
+			"Equilibra",
+			"Garchomp",
+			"Tapu Lele",
+			"Toxapex",
+			"Weavile",
+			"Zapdos"
+		],
+		"setCount": 6,
+		"packed": "Equilibra||Leftovers|Levitate|DoomDesire,EarthPower,Protect,RapidSpin|Modest|252,,100,12,132,12|||||]Garchomp||Leftovers|RoughSkin|Earthquake,Protect,StealthRock,Toxic|Careful|240,,,,252,16|||||]Tapu Lele||ChoiceScarf|PsychicSurge|FocusBlast,FutureSight,Moonblast,Psyshock|Modest|,,,252,4,252||,0,,,,|||]Toxapex||EjectButton|Regenerator|Haze,KnockOff,Recover,Scald|Bold|248,,252,,8,|||||]Weavile||HeavyDutyBoots|Pressure|IceShard,KnockOff,SwordsDance,TripleAxel|Jolly|,252,,,4,252|||||]Zapdos||HeavyDutyBoots|Static|Discharge,HeatWave,Hurricane,Roost|Bold|252,,240,,,16||,0,,,,|||",
+		"export": "Equilibra @ Leftovers\nAbility: Levitate\nModest Nature\nEVs: 252 HP / 100 Def / 12 SpA / 132 SpD / 12 Spe\n- Doom Desire\n- Earth Power\n- Protect\n- Rapid Spin\n\nGarchomp @ Leftovers\nAbility: Rough Skin\nGender: M\nCareful Nature\nEVs: 240 HP / 252 SpD / 16 Spe\n- Earthquake\n- Protect\n- Stealth Rock\n- Toxic\n\nTapu Lele @ Choice Scarf\nAbility: Psychic Surge\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Focus Blast\n- Future Sight\n- Moonblast\n- Psyshock\n\nToxapex @ Eject Button\nAbility: Regenerator\nGender: M\nBold Nature\nEVs: 248 HP / 252 Def / 8 SpD\n- Haze\n- Knock Off\n- Recover\n- Scald\n\nWeavile @ Heavy-Duty Boots\nAbility: Pressure\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Ice Shard\n- Knock Off\n- Swords Dance\n- Triple Axel\n\nZapdos @ Heavy-Duty Boots\nAbility: Static\nBold Nature\nEVs: 252 HP / 240 Def / 16 Spe\nIVs: 0 Atk\n- Discharge\n- Heat Wave\n- Hurricane\n- Roost",
+		"source": "crob.at"
+	}
+]

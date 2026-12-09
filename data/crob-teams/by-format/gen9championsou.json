@@ -1,0 +1,74 @@
+[
+	{
+		"id": "hZ4B7Uhf",
+		"url": "https://crob.at/hZ4B7Uhf",
+		"name": "Mega Floette Bulky Offense",
+		"author": "SwordIsBored",
+		"format": "gen9championsou",
+		"formatName": "[Gen 9 Champions] OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 410,
+		"createdAt": "2026-10-30T18:06:05.297Z",
+		"species": [
+			"Garchomp",
+			"Blaziken",
+			"Corviknight",
+			"Dragapult",
+			"Floette-Eternal",
+			"Samurott-Hisui"
+		],
+		"setCount": 6,
+		"packed": "Garchomp||SitrusBerry|RoughSkin|DragonTail,Earthquake,PoisonJab,StealthRock|Impish|28,,28,,,|||||]Blaziken||LifeOrb|SpeedBoost|CloseCombat,Earthquake,FlareBlitz,SwordsDance|Adamant|,28,,,,28|||||]Corviknight||Leftovers|Pressure|BraveBird,Defog,Roost,Uturn|Relaxed|28,,28,,,|||||]Dragapult||ChoiceScarf|ClearBody|DracoMeteor,DragonDarts,ShadowBall,Uturn|Rash|,,,28,,28|||||]Floette-Eternal||Floettite|FlowerVeil|CalmMind,DrainingKiss,Moonblast,Synthesis|Bold|28,,28,4,,|||||]Samurott-Hisui||BlackGlasses|Sharpness|CeaselessEdge,Encore,SuckerPunch,SwordsDance|Adamant|20,28,,,,4|||||",
+		"export": "Garchomp @ Sitrus Berry\nAbility: Rough Skin\nGender: M\nImpish Nature\nEVs: 28 HP / 28 Def\n- Dragon Tail\n- Earthquake\n- Poison Jab\n- Stealth Rock\n\nBlaziken @ Life Orb\nAbility: Speed Boost\nGender: M\nAdamant Nature\nEVs: 28 Atk / 28 Spe\n- Close Combat\n- Earthquake\n- Flare Blitz\n- Swords Dance\n\nCorviknight @ Leftovers\nAbility: Pressure\nGender: M\nRelaxed Nature\nEVs: 28 HP / 28 Def\n- Brave Bird\n- Defog\n- Roost\n- U-turn\n\nDragapult @ Choice Scarf\nAbility: Clear Body\nGender: M\nRash Nature\nEVs: 28 SpA / 28 Spe\n- Draco Meteor\n- Dragon Darts\n- Shadow Ball\n- U-turn\n\nFloette-Eternal @ Floettite\nAbility: Flower Veil\nBold Nature\nEVs: 28 HP / 28 Def / 4 SpA\n- Calm Mind\n- Draining Kiss\n- Moonblast\n- Synthesis\n\nSamurott-Hisui @ Black Glasses\nAbility: Sharpness\nGender: M\nAdamant Nature\nEVs: 20 HP / 28 Atk / 4 Spe\n- Ceaseless Edge\n- Encore\n- Sucker Punch\n- Swords Dance",
+		"source": "crob.at"
+	},
+	{
+		"id": "QD-95pH_",
+		"url": "https://crob.at/QD-95pH_",
+		"name": "Mega Golisopod Rain",
+		"author": "Smogon",
+		"format": "gen9championsou",
+		"formatName": "[Gen 9 Champions] OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 343,
+		"createdAt": "2026-10-30T18:06:05.297Z",
+		"species": [
+			"Golisopod",
+			"Archaludon",
+			"Basculegion",
+			"Excadrill",
+			"Pelipper",
+			"Quaquaval"
+		],
+		"setCount": 6,
+		"packed": "Golisopod||Golisopite|EmergencyExit|AquaJet,IronHead,LeechLife,SwordsDance|Adamant|20,28,,,,4|||||]Archaludon||ShucaBerry|Stamina|AuraSphere,DragonPulse,ElectroShot,FlashCannon|Modest|20,,,28,,4|||||]Basculegion||LifeOrb|Adaptability|AquaJet,FlipTurn,PsychicFangs,WaveCrash|Adamant|,28,,,,28|||||]Excadrill||Leftovers|MoldBreaker|Earthquake,IronHead,RapidSpin,StealthRock|Careful|28,,,,28,4|||||]Pelipper||SitrusBerry|Drizzle|Hurricane,IceBeam,Uturn,WeatherBall|Timid|,,,28,,28|||||]Quaquaval||ChoiceScarf|Moxie|AquaStep,CloseCombat,FlipTurn,TripleAxel|Jolly|,20,4,,,28|||||",
+		"export": "Golisopod @ Golisopite\nAbility: Emergency Exit\nGender: M\nAdamant Nature\nEVs: 20 HP / 28 Atk / 4 Spe\n- Aqua Jet\n- Iron Head\n- Leech Life\n- Swords Dance\n\nArchaludon @ Shuca Berry\nAbility: Stamina\nGender: M\nModest Nature\nEVs: 20 HP / 28 SpA / 4 Spe\n- Aura Sphere\n- Dragon Pulse\n- Electro Shot\n- Flash Cannon\n\nBasculegion @ Life Orb\nAbility: Adaptability\nAdamant Nature\nEVs: 28 Atk / 28 Spe\n- Aqua Jet\n- Flip Turn\n- Psychic Fangs\n- Wave Crash\n\nExcadrill @ Leftovers\nAbility: Mold Breaker\nGender: M\nCareful Nature\nEVs: 28 HP / 28 SpD / 4 Spe\n- Earthquake\n- Iron Head\n- Rapid Spin\n- Stealth Rock\n\nPelipper @ Sitrus Berry\nAbility: Drizzle\nGender: M\nTimid Nature\nEVs: 28 SpA / 28 Spe\n- Hurricane\n- Ice Beam\n- U-turn\n- Weather Ball\n\nQuaquaval @ Choice Scarf\nAbility: Moxie\nGender: M\nJolly Nature\nEVs: 20 Atk / 4 Def / 28 Spe\n- Aqua Step\n- Close Combat\n- Flip Turn\n- Triple Axel",
+		"source": "crob.at"
+	},
+	{
+		"id": "iKFqHCAR",
+		"url": "https://crob.at/iKFqHCAR",
+		"name": "we WITCH over here MC HAMMER edit",
+		"author": "muh-muh-megamawile",
+		"format": "gen9championsou",
+		"formatName": "[Gen 9 Champions] OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 301,
+		"createdAt": "2026-10-30T18:06:05.297Z",
+		"species": [
+			"Delphox",
+			"Clefable",
+			"Decidueye-Hisui",
+			"Dragonite",
+			"Excadrill",
+			"Samurott-Hisui"
+		],
+		"setCount": 6,
+		"packed": "Delphox||Delphoxite|Blaze|DazzlingGleam,Flamethrower,NastyPlot,Psyshock|Timid|4,,,28,,28|||||]Clefable||LifeOrb|MagicGuard|Flamethrower,Moonblast,Moonlight,StealthRock|Bold|28,,20,,,12|||||]Decidueye-Hisui||RockyHelmet|Scrappy|Defog,Roost,TripleArrows,Uturn|Impish|28,,28,,,|||||]Dragonite||Leftovers|Multiscale|DragonDance,Earthquake,IceSpinner,Roost|Adamant|28,20,,,,12|||S||]Excadrill||ChoiceScarf|MoldBreaker|Earthquake,IronHead,RapidSpin,StealthRock|Jolly|,28,,,,28|||||]Samurott-Hisui||BlackGlasses|Sharpness|CeaselessEdge,Encore,SuckerPunch,SwordsDance|Adamant|20,28,,,,4|||||",
+		"export": "Delphox @ Delphoxite\nAbility: Blaze\nGender: M\nTimid Nature\nEVs: 4 HP / 28 SpA / 28 Spe\n- Dazzling Gleam\n- Flamethrower\n- Nasty Plot\n- Psyshock\n\nClefable @ Life Orb\nAbility: Magic Guard\nGender: M\nBold Nature\nEVs: 28 HP / 20 Def / 12 Spe\n- Flamethrower\n- Moonblast\n- Moonlight\n- Stealth Rock\n\nDecidueye-Hisui @ Rocky Helmet\nAbility: Scrappy\nGender: M\nImpish Nature\nEVs: 28 HP / 28 Def\n- Defog\n- Roost\n- Triple Arrows\n- U-turn\n\nDragonite @ Leftovers\nAbility: Multiscale\nShiny: Yes\nGender: M\nAdamant Nature\nEVs: 28 HP / 20 Atk / 12 Spe\n- Dragon Dance\n- Earthquake\n- Ice Spinner\n- Roost\n\nExcadrill @ Choice Scarf\nAbility: Mold Breaker\nGender: M\nJolly Nature\nEVs: 28 Atk / 28 Spe\n- Earthquake\n- Iron Head\n- Rapid Spin\n- Stealth Rock\n\nSamurott-Hisui @ Black Glasses\nAbility: Sharpness\nGender: M\nAdamant Nature\nEVs: 20 HP / 28 Atk / 4 Spe\n- Ceaseless Edge\n- Encore\n- Sucker Punch\n- Swords Dance",
+		"source": "crob.at"
+	}
+]

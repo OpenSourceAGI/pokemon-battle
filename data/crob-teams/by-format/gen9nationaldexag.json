@@ -1,0 +1,26 @@
+[
+	{
+		"id": "LubVWx",
+		"url": "https://crob.at/LubVWx",
+		"name": "Feraligatr/Naganadel Offense NatDex AG",
+		"author": "Anonymous",
+		"format": "gen9nationaldexag",
+		"formatName": "Gen 9 National Dex AG",
+		"validationStatus": "valid",
+		"trustBand": "valid",
+		"views": 377,
+		"createdAt": "2026-08-08 00:55:18",
+		"species": [
+			"Feraligatr",
+			"Delphox",
+			"Pangoro",
+			"Steelix",
+			"Pinsir-Mega",
+			"Naganadel"
+		],
+		"setCount": 6,
+		"packed": "Feraligatr||LifeOrb|SheerForce|AquaJet,Liquidation,IcePunch,DragonDance|Adamant|,252,,,4,252|||S||,,,,,Water]Delphox||HeavyDutyBoots|Blaze|Flamethrower,Psychic,DazzlingGleam,ScorchingSands|Timid|,,,252,4,252||,0,,,,|||,,,,,Flying]Pangoro||ChoiceBand|Scrappy|CloseCombat,Earthquake,DarkestLariat,DragonClaw|Adamant|252,252,,,4,|||S||,,,,,Steel]Steelix||AssaultVest|Sturdy|Explosion,BodyPress,Earthquake,IronHead|Careful|252,4,,,252,|||||,,,,,Fighting]Pinsir-Mega||Pinsirite|Aerilate|Return,CloseCombat,Earthquake,XScissor|Jolly|,252,,,4,252|||S||,,,,,Bug]Naganadel||WhiteHerb|BeastBoost|DracoMeteor,Flamethrower,SludgeWave,DragonPulse|Timid|,,,252,4,252||,0,,,,|S||,,,,,Flying",
+		"export": "Feraligatr @ Life Orb\nAbility: Sheer Force\nShiny: Yes\nTera Type: Water\nEVs: 252 Atk / 4 SpD / 252 Spe\nAdamant Nature\n- Aqua Jet\n- Liquidation\n- Ice Punch\n- Dragon Dance\n\nDelphox @ Heavy-Duty Boots\nAbility: Blaze\nTera Type: Flying\nEVs: 252 SpA / 4 SpD / 252 Spe\nTimid Nature\nIVs: 0 Atk\n- Flamethrower\n- Psychic\n- Dazzling Gleam\n- Scorching Sands\n\nPangoro @ Choice Band\nAbility: Scrappy\nShiny: Yes\nTera Type: Steel\nEVs: 252 HP / 252 Atk / 4 SpD\nAdamant Nature\n- Close Combat\n- Earthquake\n- Darkest Lariat\n- Dragon Claw\n\nSteelix @ Assault Vest\nAbility: Sturdy\nTera Type: Fighting\nEVs: 252 HP / 4 Atk / 252 SpD\nCareful Nature\n- Explosion\n- Body Press\n- Earthquake\n- Iron Head\n\nPinsir-Mega @ Pinsirite\nAbility: Aerilate\nShiny: Yes\nTera Type: Bug\nEVs: 252 Atk / 4 SpD / 252 Spe\nJolly Nature\n- Return\n- Close Combat\n- Earthquake\n- X-Scissor\n\nNaganadel @ White Herb\nAbility: Beast Boost\nShiny: Yes\nTera Type: Flying\nEVs: 252 SpA / 4 SpD / 252 Spe\nTimid Nature\nIVs: 0 Atk\n- Draco Meteor\n- Flamethrower\n- Sludge Wave\n- Dragon Pulse",
+		"source": "crob.at"
+	}
+]

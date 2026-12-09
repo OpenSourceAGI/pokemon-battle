@@ -1,0 +1,26 @@
+[
+	{
+		"id": "fxwXvE",
+		"url": "https://crob.at/fxwXvE",
+		"name": "Incineroar, Zapdos, Tapu Fini +3 Pokémon Team",
+		"author": "Anonymous",
+		"format": "gen7doublesou",
+		"formatName": "Gen 7 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid",
+		"views": 379,
+		"createdAt": "2026-05-17 13:08:02",
+		"species": [
+			"Incineroar",
+			"Zapdos",
+			"Tapu Fini",
+			"Landorus-Therian",
+			"Amoonguss",
+			"Mega Metagross"
+		],
+		"setCount": 6,
+		"packed": "Incineroar||FigyBerry|Intimidate|FakeOut,FlareBlitz,KnockOff,Uturn|Careful|252,,100,,156,|||||]Zapdos||WikiBerry|Static|Tailwind,Thunderbolt,HeatWave,Roost|Bold|248,,180,,,80|||||]Tapu Fini||Leftovers|MistySurge|MuddyWater,Moonblast,CalmMind,Protect|Bold|252,,196,,,60|||||]Landorus-Therian||ChoiceScarf|Intimidate|Earthquake,RockSlide,Uturn,Superpower|Jolly|,252,4,,,252|||||]Amoonguss||RockyHelmet|Regenerator|Spore,RagePowder,GigaDrain,Protect|Sassy|252,,172,,84,||,,,,,0|||]Metagross-Mega||Metagrossite|ToughClaws|IronHead,IcePunch,StompingTantrum,Protect|Jolly|,252,4,,,252|||||",
+		"export": "Incineroar @ Figy Berry\nAbility: Intimidate\nEVs: 252 HP / 100 Def / 156 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Knock Off\n- U-turn\n\nZapdos @ Wiki Berry\nAbility: Static\nEVs: 248 HP / 180 Def / 80 Spe\nBold Nature\n- Tailwind\n- Thunderbolt\n- Heat Wave\n- Roost\n\nTapu Fini @ Leftovers\nAbility: Misty Surge\nEVs: 252 HP / 196 Def / 60 Spe\nBold Nature\n- Muddy Water\n- Moonblast\n- Calm Mind\n- Protect\n\nLandorus-Therian @ Choice Scarf\nAbility: Intimidate\nEVs: 252 Atk / 4 Def / 252 Spe\nJolly Nature\n- Earthquake\n- Rock Slide\n- U-turn\n- Superpower\n\nAmoonguss @ Rocky Helmet\nAbility: Regenerator\nEVs: 252 HP / 172 Def / 84 SpD\nSassy Nature\nIVs: 0 Spe\n- Spore\n- Rage Powder\n- Giga Drain\n- Protect\n\nMega Metagross @ Metagrossite\nAbility: Tough Claws\nEVs: 252 Atk / 4 Def / 252 Spe\nJolly Nature\n- Iron Head\n- Ice Punch\n- Stomping Tantrum\n- Protect",
+		"source": "crob.at"
+	}
+]

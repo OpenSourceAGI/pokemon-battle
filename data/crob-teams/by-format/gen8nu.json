@@ -1,0 +1,50 @@
+[
+	{
+		"id": "Ez4o9KGv",
+		"url": "https://crob.at/Ez4o9KGv",
+		"name": "Starmie Spikes vs ACR1 NUSD",
+		"author": "togkey",
+		"format": "gen8nu",
+		"formatName": "Gen 8 NU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 333,
+		"createdAt": "2026-07-12T04:28:27.747Z",
+		"species": [
+			"Starmie",
+			"Ferroseed",
+			"Rhydon",
+			"Rotom-Mow",
+			"Sableye",
+			"Sylveon"
+		],
+		"setCount": 6,
+		"packed": "Starmie||LifeOrb|Analytic|HydroPump,IceBeam,Recover,Thunderbolt|Timid|,,,252,4,252|||||]Ferroseed||Eviolite|IronBarbs|BulletSeed,KnockOff,LeechSeed,Spikes|Careful|252,,4,,252,|||||]Rhydon||Eviolite|Reckless|Earthquake,HeatCrash,StealthRock,StoneEdge|Adamant|,252,4,,,252|||||]Rotom-Mow||ChoiceScarf|Levitate|Defog,LeafStorm,Trick,VoltSwitch|Timid|8,,,248,,252|||||]Sableye||RockyHelmet|Prankster|Encore,KnockOff,Recover,WillOWisp|Impish|248,8,252,,,|||||]Sylveon||ChoiceSpecs|Pixilate|HealBell,HyperVoice,MysticalFire,Psyshock|Modest|,,,252,4,252|||||",
+		"export": "Starmie @ Life Orb\nAbility: Analytic\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Hydro Pump\n- Ice Beam\n- Recover\n- Thunderbolt\n\nFerroseed @ Eviolite\nAbility: Iron Barbs\nGender: M\nCareful Nature\nEVs: 252 HP / 4 Def / 252 SpD\n- Bullet Seed\n- Knock Off\n- Leech Seed\n- Spikes\n\nRhydon @ Eviolite\nAbility: Reckless\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Earthquake\n- Heat Crash\n- Stealth Rock\n- Stone Edge\n\nRotom-Mow @ Choice Scarf\nAbility: Levitate\nTimid Nature\nEVs: 8 HP / 248 SpA / 252 Spe\n- Defog\n- Leaf Storm\n- Trick\n- Volt Switch\n\nSableye @ Rocky Helmet\nAbility: Prankster\nGender: M\nImpish Nature\nEVs: 248 HP / 8 Atk / 252 Def\n- Encore\n- Knock Off\n- Recover\n- Will-O-Wisp\n\nSylveon @ Choice Specs\nAbility: Pixilate\nGender: M\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Heal Bell\n- Hyper Voice\n- Mystical Fire\n- Psyshock",
+		"source": "crob.at"
+	},
+	{
+		"id": "sYG1F8qQ",
+		"url": "https://crob.at/sYG1F8qQ",
+		"name": "BU Braviary",
+		"author": "togkey",
+		"format": "gen8nu",
+		"formatName": "Gen 8 NU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 308,
+		"createdAt": "2026-07-12T04:28:27.747Z",
+		"species": [
+			"Braviary",
+			"Gastrodon",
+			"Rotom-Mow",
+			"Salazzle",
+			"Stakataka",
+			"Sylveon"
+		],
+		"setCount": 6,
+		"packed": "Braviary||HeavyDutyBoots|Defiant|BraveBird,BulkUp,CloseCombat,Roost|Adamant|64,252,,,4,188|||||]Gastrodon||Leftovers|StormDrain|EarthPower,IceBeam,Recover,Toxic|Bold|252,,252,,,4||,0,,,,|||]Rotom-Mow||ChoiceScarf|Levitate|Defog,LeafStorm,Trick,VoltSwitch|Timid|8,,,248,,252|||||]Salazzle||HeavyDutyBoots|Corrosion|Encore,NastyPlot,Overheat,SludgeBomb|Timid|,,,252,4,252||,0,,,,|||]Stakataka||Leftovers|BeastBoost|BodyPress,HeavySlam,StealthRock,Toxic|Careful|252,,,,244,12|||||]Sylveon||Leftovers|Pixilate|HealBell,HyperVoice,Protect,Wish|Calm|252,,188,,68,|||||",
+		"export": "Braviary @ Heavy-Duty Boots\nAbility: Defiant\nAdamant Nature\nEVs: 64 HP / 252 Atk / 4 SpD / 188 Spe\n- Brave Bird\n- Bulk Up\n- Close Combat\n- Roost\n\nGastrodon @ Leftovers\nAbility: Storm Drain\nGender: M\nBold Nature\nEVs: 252 HP / 252 Def / 4 Spe\nIVs: 0 Atk\n- Earth Power\n- Ice Beam\n- Recover\n- Toxic\n\nRotom-Mow @ Choice Scarf\nAbility: Levitate\nTimid Nature\nEVs: 8 HP / 248 SpA / 252 Spe\n- Defog\n- Leaf Storm\n- Trick\n- Volt Switch\n\nSalazzle @ Heavy-Duty Boots\nAbility: Corrosion\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Encore\n- Nasty Plot\n- Overheat\n- Sludge Bomb\n\nStakataka @ Leftovers\nAbility: Beast Boost\nCareful Nature\nEVs: 252 HP / 244 SpD / 12 Spe\n- Body Press\n- Heavy Slam\n- Stealth Rock\n- Toxic\n\nSylveon @ Leftovers\nAbility: Pixilate\nGender: M\nCalm Nature\nEVs: 252 HP / 188 Def / 68 SpD\n- Heal Bell\n- Hyper Voice\n- Protect\n- Wish",
+		"source": "crob.at"
+	}
+]

@@ -1,0 +1,46 @@
+[
+	{
+		"id": "wyctvzda",
+		"url": "https://crob.at/wyctvzda",
+		"name": "Gen 9 2v2 Doubles Sample Team",
+		"author": "crow crumbs",
+		"format": "gen92v2doubles",
+		"formatName": "Gen 9 2v2 Doubles",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 546,
+		"createdAt": "2026-07-12T04:28:28.396Z",
+		"species": [
+			"Archaludon",
+			"Iron Hands",
+			"Landorus",
+			"Tornadus"
+		],
+		"setCount": 4,
+		"packed": "Archaludon||AssaultVest|Stamina|BodyPress,DracoMeteor,ElectroShot,HeavySlam|Modest|,,,252,236,20|||||]Iron Hands||BoosterEnergy|QuarkDrive|CloseCombat,FakeOut,IcePunch,WildCharge|Adamant|40,88,,,252,128|||||]Landorus||LifeOrb|SheerForce|EarthPower,Protect,SandsearStorm,SludgeBomb|Timid|,,,252,4,252||,0,,,,|||]Tornadus||CovertCloak|Prankster|BleakwindStorm,IcyWind,RainDance,Tailwind|Timid|252,,,4,,252||,0,,,,|||",
+		"export": "Archaludon @ Assault Vest\nAbility: Stamina\nGender: M\nModest Nature\nEVs: 252 SpA / 236 SpD / 20 Spe\n- Body Press\n- Draco Meteor\n- Electro Shot\n- Heavy Slam\n\nIron Hands @ Booster Energy\nAbility: Quark Drive\nAdamant Nature\nEVs: 40 HP / 88 Atk / 252 SpD / 128 Spe\n- Close Combat\n- Fake Out\n- Ice Punch\n- Wild Charge\n\nLandorus @ Life Orb\nAbility: Sheer Force\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Earth Power\n- Protect\n- Sandsear Storm\n- Sludge Bomb\n\nTornadus @ Covert Cloak\nAbility: Prankster\nTimid Nature\nEVs: 252 HP / 4 SpA / 252 Spe\nIVs: 0 Atk\n- Bleakwind Storm\n- Icy Wind\n- Rain Dance\n- Tailwind",
+		"source": "crob.at"
+	},
+	{
+		"id": "2kPeKpn_",
+		"url": "https://crob.at/2kPeKpn_",
+		"name": "Gen 9 2v2 Doubles Sample Team",
+		"author": "crow crumbs",
+		"format": "gen92v2doubles",
+		"formatName": "Gen 9 2v2 Doubles",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 326,
+		"createdAt": "2026-10-30T18:06:05.189Z",
+		"species": [
+			"Gouging Fire",
+			"Flutter Mane",
+			"Hoopa-Unbound",
+			"Indeedee-F"
+		],
+		"setCount": 4,
+		"packed": "Gouging Fire||BoosterEnergy|Protosynthesis|BreakingSwipe,BurningBulwark,DragonDance,FlareBlitz|Jolly|88,168,,,,252||20,20,20,20,20,20|||,Fighting,,,,]Flutter Mane||BoosterEnergy|Protosynthesis|IcyWind,Moonblast,PowerGem,Protect|Timid|248,,152,40,,68||,0,,,,|||]Hoopa-Unbound||LifeOrb|Magician|ExpandingForce,FocusBlast,HyperspaceFury,Protect|Hasty|,4,,252,,252|||||]Indeedee-F||ColburBerry|PsychicSurge|FollowMe,HelpingHand,Protect,Psychic|Relaxed|248,,252,,8,||,0,,,,0|||",
+		"export": "Gouging Fire @ Booster Energy\nAbility: Protosynthesis\nHidden Power: Fighting\nJolly Nature\nEVs: 88 HP / 168 Atk / 252 Spe\nIVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe\n- Breaking Swipe\n- Burning Bulwark\n- Dragon Dance\n- Flare Blitz\n\nFlutter Mane @ Booster Energy\nAbility: Protosynthesis\nTimid Nature\nEVs: 248 HP / 152 Def / 40 SpA / 68 Spe\nIVs: 0 Atk\n- Icy Wind\n- Moonblast\n- Power Gem\n- Protect\n\nHoopa-Unbound @ Life Orb\nAbility: Magician\nHasty Nature\nEVs: 4 Atk / 252 SpA / 252 Spe\n- Expanding Force\n- Focus Blast\n- Hyperspace Fury\n- Protect\n\nIndeedee-F @ Colbur Berry\nAbility: Psychic Surge\nRelaxed Nature\nEVs: 248 HP / 252 Def / 8 SpD\nIVs: 0 Atk / 0 Spe\n- Follow Me\n- Helping Hand\n- Protect\n- Psychic",
+		"source": "crob.at"
+	}
+]

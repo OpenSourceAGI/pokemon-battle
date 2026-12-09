@@ -1,0 +1,122 @@
+[
+	{
+		"id": "oiGHqKyY",
+		"url": "https://crob.at/oiGHqKyY",
+		"name": "Mence Ttar Semiroom",
+		"author": "fespy",
+		"format": "gen4doublesou",
+		"formatName": "Gen 4 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 382,
+		"createdAt": "2026-07-12T04:28:25.797Z",
+		"species": [
+			"Salamence",
+			"Bronzong",
+			"Metagross",
+			"Rotom-Mow",
+			"Swampert",
+			"Tyranitar"
+		],
+		"setCount": 6,
+		"packed": "Salamence||LifeOrb|Intimidate|DracoMeteor,FireBlast,HydroPump,Protect|Modest|,,,252,4,252||,0,,,,|||]Bronzong||ChestoBerry|Levitate|GyroBall,Rest,Toxic,TrickRoom|Relaxed|252,,176,,80,||,,,,,0|||]Metagross||OccaBerry|ClearBody|Earthquake,MeteorMash,StealthRock,ThunderPunch|Adamant|252,252,,,4,|||||]Rotom-Mow||SitrusBerry|Levitate|Protect,ShadowBall,Thunderbolt,WillOWisp|Modest|252,,40,124,92,||,0,,,,|||]Swampert||Leftovers|Torrent|EarthPower,IceBeam,Protect,Substitute|Modest|252,,,252,4,||,0,,,,|||]Tyranitar||ChoiceScarf|SandStream|Crunch,Earthquake,LowKick,RockSlide|Jolly|,252,,,4,252|||||",
+		"export": "Salamence @ Life Orb\nAbility: Intimidate\nGender: M\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Fire Blast\n- Hydro Pump\n- Protect\n\nBronzong @ Chesto Berry\nAbility: Levitate\nRelaxed Nature\nEVs: 252 HP / 176 Def / 80 SpD\nIVs: 0 Spe\n- Gyro Ball\n- Rest\n- Toxic\n- Trick Room\n\nMetagross @ Occa Berry\nAbility: Clear Body\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 SpD\n- Earthquake\n- Meteor Mash\n- Stealth Rock\n- Thunder Punch\n\nRotom-Mow @ Sitrus Berry\nAbility: Levitate\nModest Nature\nEVs: 252 HP / 40 Def / 124 SpA / 92 SpD\nIVs: 0 Atk\n- Protect\n- Shadow Ball\n- Thunderbolt\n- Will-O-Wisp\n\nSwampert @ Leftovers\nAbility: Torrent\nGender: M\nModest Nature\nEVs: 252 HP / 252 SpA / 4 SpD\nIVs: 0 Atk\n- Earth Power\n- Ice Beam\n- Protect\n- Substitute\n\nTyranitar @ Choice Scarf\nAbility: Sand Stream\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Crunch\n- Earthquake\n- Low Kick\n- Rock Slide",
+		"source": "crob.at"
+	},
+	{
+		"id": "TYYt8cbp",
+		"url": "https://crob.at/TYYt8cbp",
+		"name": "Rain",
+		"author": "Everyone",
+		"format": "gen4doublesou",
+		"formatName": "Gen 4 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 358,
+		"createdAt": "2026-07-12T04:28:25.797Z",
+		"species": [
+			"Metagross",
+			"Gengar",
+			"Kingdra",
+			"Ludicolo",
+			"Raikou",
+			"Scizor"
+		],
+		"setCount": 6,
+		"packed": "Metagross||Leftovers|ClearBody|Earthquake,MeteorMash,Protect,Substitute|Adamant|252,136,,,24,96|||||]Gengar||FocusSash|Levitate|RainDance,ShadowBall,Taunt,Toxic|Timid|,,,252,4,252||,0,,,,|||]Kingdra||ChoiceSpecs|SwiftSwim|DracoMeteor,DragonPulse,HydroPump,MuddyWater|Modest|,,,252,4,252||,0,,,,|||]Ludicolo||ExpertBelt|SwiftSwim|EnergyBall,FakeOut,HydroPump,IceBeam|Modest|,,,252,4,252|||S||]Raikou||DampRock|Pressure|Protect,RainDance,ShadowBall,Thunder|Timid|,,,252,4,252||,0,,,,|||]Scizor||MetalCoat|Technician|BugBite,BulletPunch,Protect,SwordsDance|Adamant|200,252,,,,56|||||",
+		"export": "Metagross @ Leftovers\nAbility: Clear Body\nAdamant Nature\nEVs: 252 HP / 136 Atk / 24 SpD / 96 Spe\n- Earthquake\n- Meteor Mash\n- Protect\n- Substitute\n\nGengar @ Focus Sash\nAbility: Levitate\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Rain Dance\n- Shadow Ball\n- Taunt\n- Toxic\n\nKingdra @ Choice Specs\nAbility: Swift Swim\nGender: F\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Dragon Pulse\n- Hydro Pump\n- Muddy Water\n\nLudicolo @ Expert Belt\nAbility: Swift Swim\nShiny: Yes\nGender: M\nModest Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Energy Ball\n- Fake Out\n- Hydro Pump\n- Ice Beam\n\nRaikou @ Damp Rock\nAbility: Pressure\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Protect\n- Rain Dance\n- Shadow Ball\n- Thunder\n\nScizor @ Metal Coat\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 200 HP / 252 Atk / 56 Spe\n- Bug Bite\n- Bullet Punch\n- Protect\n- Swords Dance",
+		"source": "crob.at"
+	},
+	{
+		"id": "EESB7BwL",
+		"url": "https://crob.at/EESB7BwL",
+		"name": "Screens + Suicune Setup",
+		"author": "zee",
+		"format": "gen4doublesou",
+		"formatName": "Gen 4 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 352,
+		"createdAt": "2026-07-12T04:28:25.797Z",
+		"species": [
+			"Raikou",
+			"Hitmontop",
+			"Latias",
+			"Mew",
+			"Scizor",
+			"Suicune"
+		],
+		"setCount": 6,
+		"packed": "Raikou||LightClay|Pressure|LightScreen,Reflect,ShadowBall,Thunderbolt|Timid|,,,252,4,252||,0,,,,|S||]Hitmontop||SitrusBerry|Intimidate|CloseCombat,FakeOut,SuckerPunch,Toxic|Adamant|252,252,,,,4|||S||]Latias||Leftovers|Levitate|CalmMind,DragonPulse,Protect,Substitute|Timid|4,,,252,,252||,0,,,,|||]Mew||SitrusBerry|Synchronize|Earthquake,SuckerPunch,SwordsDance,ZenHeadbutt|Jolly|4,252,,,,252|||S||]Scizor||Leftovers|Technician|BugBite,BulletPunch,Protect,SwordsDance|Adamant|252,252,,,4,|||||]Suicune||Leftovers|Pressure|CalmMind,HydroPump,IcyWind,Protect|Modest|252,,,96,36,124||,0,,,,|S||",
+		"export": "Raikou @ Light Clay\nAbility: Pressure\nShiny: Yes\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Light Screen\n- Reflect\n- Shadow Ball\n- Thunderbolt\n\nHitmontop @ Sitrus Berry\nAbility: Intimidate\nShiny: Yes\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 Spe\n- Close Combat\n- Fake Out\n- Sucker Punch\n- Toxic\n\nLatias @ Leftovers\nAbility: Levitate\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Dragon Pulse\n- Protect\n- Substitute\n\nMew @ Sitrus Berry\nAbility: Synchronize\nShiny: Yes\nJolly Nature\nEVs: 4 HP / 252 Atk / 252 Spe\n- Earthquake\n- Sucker Punch\n- Swords Dance\n- Zen Headbutt\n\nScizor @ Leftovers\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 SpD\n- Bug Bite\n- Bullet Punch\n- Protect\n- Swords Dance\n\nSuicune @ Leftovers\nAbility: Pressure\nShiny: Yes\nModest Nature\nEVs: 252 HP / 96 SpA / 36 SpD / 124 Spe\nIVs: 0 Atk\n- Calm Mind\n- Hydro Pump\n- Icy Wind\n- Protect",
+		"source": "crob.at"
+	},
+	{
+		"id": "5h0Ttkqx",
+		"url": "https://crob.at/5h0Ttkqx",
+		"name": "Screens + Gyara Setup",
+		"author": "bagel",
+		"format": "gen4doublesou",
+		"formatName": "Gen 4 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 329,
+		"createdAt": "2026-07-12T04:28:25.797Z",
+		"species": [
+			"Raikou",
+			"Gyarados",
+			"Heatran",
+			"Hitmontop",
+			"Latias",
+			"Metagross"
+		],
+		"setCount": 6,
+		"packed": "Raikou||LightClay|Pressure|LightScreen,Reflect,ShadowBall,Thunderbolt|Timid|,,,252,4,252||,0,,,,|||]Gyarados||Leftovers|Intimidate|DragonDance,IceFang,Protect,Waterfall|Adamant|,252,4,,,252|||||]Heatran||ShucaBerry|FlashFire|EarthPower,HeatWave,HiddenPowerGrass,Protect|Modest|4,,,252,,252||,2,,30,,|||]Hitmontop||SitrusBerry|Intimidate|CloseCombat,FakeOut,SuckerPunch,Toxic|Adamant|252,220,,,,36|||||]Latias||Leftovers|Levitate|CalmMind,DragonPulse,Protect,Substitute|Timid|,,4,252,,252||,0,,,,|||]Metagross||MetalCoat|ClearBody|Earthquake,IcePunch,MeteorMash,Protect|Adamant|148,252,,,,108|||||",
+		"export": "Raikou @ Light Clay\nAbility: Pressure\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Light Screen\n- Reflect\n- Shadow Ball\n- Thunderbolt\n\nGyarados @ Leftovers\nAbility: Intimidate\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Dragon Dance\n- Ice Fang\n- Protect\n- Waterfall\n\nHeatran @ Shuca Berry\nAbility: Flash Fire\nGender: F\nModest Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 2 Atk / 30 SpA\n- Earth Power\n- Heat Wave\n- Hidden Power Grass\n- Protect\n\nHitmontop @ Sitrus Berry\nAbility: Intimidate\nAdamant Nature\nEVs: 252 HP / 220 Atk / 36 Spe\n- Close Combat\n- Fake Out\n- Sucker Punch\n- Toxic\n\nLatias @ Leftovers\nAbility: Levitate\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Dragon Pulse\n- Protect\n- Substitute\n\nMetagross @ Metal Coat\nAbility: Clear Body\nAdamant Nature\nEVs: 148 HP / 252 Atk / 108 Spe\n- Earthquake\n- Ice Punch\n- Meteor Mash\n- Protect",
+		"source": "crob.at"
+	},
+	{
+		"id": "M6S1WTnN",
+		"url": "https://crob.at/M6S1WTnN",
+		"name": "Double Fake Out Balance",
+		"author": "bagel",
+		"format": "gen4doublesou",
+		"formatName": "Gen 4 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 303,
+		"createdAt": "2026-07-12T04:28:25.797Z",
+		"species": [
+			"Infernape",
+			"Hitmontop",
+			"Latias",
+			"Metagross",
+			"Swampert",
+			"Zapdos"
+		],
+		"setCount": 6,
+		"packed": "Infernape||FocusSash|Blaze|CloseCombat,FakeOut,Overheat,Taunt|Hasty|,240,,76,,192|||||]Hitmontop||SitrusBerry|Intimidate|CloseCombat,FakeOut,SuckerPunch,Toxic|Adamant|252,252,,,,4|||||]Latias||Leftovers|Levitate|CalmMind,DragonPulse,Protect,Substitute|Timid|,,4,252,,252||,0,,,,|||]Metagross||ChoiceScarf|ClearBody|Earthquake,MeteorMash,ThunderPunch,Trick|Jolly|,252,,,4,252|||||]Swampert||RindoBerry|Torrent|EarthPower,HydroPump,MuddyWater,Protect|Modest|212,,,208,,88||,0,,,,|||]Zapdos||SitrusBerry|Pressure|HeatWave,HiddenPowerGrass,Roost,Thunderbolt|Timid|252,,156,,84,16||,2,,30,,|||",
+		"export": "Infernape @ Focus Sash\nAbility: Blaze\nGender: M\nHasty Nature\nEVs: 240 Atk / 76 SpA / 192 Spe\n- Close Combat\n- Fake Out\n- Overheat\n- Taunt\n\nHitmontop @ Sitrus Berry\nAbility: Intimidate\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 Spe\n- Close Combat\n- Fake Out\n- Sucker Punch\n- Toxic\n\nLatias @ Leftovers\nAbility: Levitate\nTimid Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Dragon Pulse\n- Protect\n- Substitute\n\nMetagross @ Choice Scarf\nAbility: Clear Body\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Meteor Mash\n- Thunder Punch\n- Trick\n\nSwampert @ Rindo Berry\nAbility: Torrent\nGender: M\nModest Nature\nEVs: 212 HP / 208 SpA / 88 Spe\nIVs: 0 Atk\n- Earth Power\n- Hydro Pump\n- Muddy Water\n- Protect\n\nZapdos @ Sitrus Berry\nAbility: Pressure\nTimid Nature\nEVs: 252 HP / 156 Def / 84 SpD / 16 Spe\nIVs: 2 Atk / 30 SpA\n- Heat Wave\n- Hidden Power Grass\n- Roost\n- Thunderbolt",
+		"source": "crob.at"
+	}
+]

@@ -1,0 +1,26 @@
+[
+	{
+		"id": "oQqD1uc8",
+		"url": "https://crob.at/oQqD1uc8",
+		"name": "Ho-Oh + Dozo Balance",
+		"author": "pannu",
+		"format": "gen9godlygift",
+		"formatName": "Gen 9 Godly Gift",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 295,
+		"createdAt": "2026-10-30T18:06:05.435Z",
+		"species": [
+			"Skarmory",
+			"Clefable",
+			"Dondozo",
+			"Ho-Oh",
+			"Hydrapple",
+			"Weavile"
+		],
+		"setCount": 6,
+		"packed": "Skarmory||RockyHelmet|Sturdy|BodyPress,IronDefense,Roost,Spikes|Impish|252,,248,,,8||,0,,,,|||,,,,,Fairy]Clefable||RockyHelmet|MagicGuard|KnockOff,Moonblast,Moonlight,StealthRock|Bold|252,,252,,4,|||||,,,,,Water]Dondozo||Leftovers|Unaware|Avalanche,Rest,SleepTalk,Waterfall|Impish|220,,252,,36,|||||,,,,,Dark]Ho-Oh||HeavyDutyBoots|Regenerator|BraveBird,Recover,SacredFire,Whirlwind|Impish|248,,240,,,20|||||,,,,,Fairy]Hydrapple||HeavyDutyBoots|Regenerator|EarthPower,FickleBeam,GigaDrain,NastyPlot|Modest|192,,,216,,100||,0,,,,|||,,,,,Steel]Weavile||HeavyDutyBoots|Pressure|IceShard,IcicleCrash,KnockOff,SwordsDance|Jolly|,252,,,4,252|||||,,,,,Ghost",
+		"export": "Skarmory @ Rocky Helmet\nAbility: Sturdy\nGender: M\nTera Type: Fairy\nImpish Nature\nEVs: 252 HP / 248 Def / 8 Spe\nIVs: 0 Atk\n- Body Press\n- Iron Defense\n- Roost\n- Spikes\n\nClefable @ Rocky Helmet\nAbility: Magic Guard\nGender: M\nTera Type: Water\nBold Nature\nEVs: 252 HP / 252 Def / 4 SpD\n- Knock Off\n- Moonblast\n- Moonlight\n- Stealth Rock\n\nDondozo @ Leftovers\nAbility: Unaware\nGender: M\nTera Type: Dark\nImpish Nature\nEVs: 220 HP / 252 Def / 36 SpD\n- Avalanche\n- Rest\n- Sleep Talk\n- Waterfall\n\nHo-Oh @ Heavy-Duty Boots\nAbility: Regenerator\nTera Type: Fairy\nImpish Nature\nEVs: 248 HP / 240 Def / 20 Spe\n- Brave Bird\n- Recover\n- Sacred Fire\n- Whirlwind\n\nHydrapple @ Heavy-Duty Boots\nAbility: Regenerator\nGender: M\nTera Type: Steel\nModest Nature\nEVs: 192 HP / 216 SpA / 100 Spe\nIVs: 0 Atk\n- Earth Power\n- Fickle Beam\n- Giga Drain\n- Nasty Plot\n\nWeavile @ Heavy-Duty Boots\nAbility: Pressure\nGender: M\nTera Type: Ghost\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Ice Shard\n- Icicle Crash\n- Knock Off\n- Swords Dance",
+		"source": "crob.at"
+	}
+]

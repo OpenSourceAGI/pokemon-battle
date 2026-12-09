@@ -1,0 +1,98 @@
+[
+	{
+		"id": "xQsFfSvp",
+		"url": "https://crob.at/xQsFfSvp",
+		"name": "Z Marshadow Hazard Stack",
+		"author": "PurpleGatorade",
+		"format": "gen7ubers",
+		"formatName": "Gen 7 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 317,
+		"createdAt": "2026-10-30T18:06:04.879Z",
+		"species": [
+			"Groudon",
+			"Arceus-Ground",
+			"Ferrothorn",
+			"Marshadow",
+			"Yveltal",
+			"Zygarde"
+		],
+		"setCount": 6,
+		"packed": "Groudon||RedOrb|Drought|Overheat,PrecipiceBlades,StealthRock,Toxic|Relaxed|252,,4,,252,|||||]Arceus-Ground||EarthPlate|Multitype|CalmMind,IceBeam,Judgment,Recover|Timid|248,,64,,,192||,0,,,,|||]Ferrothorn||Leftovers|IronBarbs|GyroBall,LeechSeed,Spikes,Toxic|Sassy|252,,4,,252,||,,,,,0|||]Marshadow||MarshadiumZ|Technician|BulkUp,CloseCombat,ShadowSneak,SpectralThief|Jolly|,252,4,,,252|||||]Yveltal||ChartiBerry|DarkAura|FoulPlay,Roost,Taunt,Toxic|Timid|248,,72,,,184||,0,,,,|||]Zygarde||Leftovers|PowerConstruct|Coil,DragonTail,Rest,ThousandArrows|Impish|252,,252,,4,|||||",
+		"export": "Groudon @ Red Orb\nAbility: Drought\nRelaxed Nature\nEVs: 252 HP / 4 Def / 252 SpD\n- Overheat\n- Precipice Blades\n- Stealth Rock\n- Toxic\n\nArceus-Ground @ Earth Plate\nAbility: Multitype\nTimid Nature\nEVs: 248 HP / 64 Def / 192 Spe\nIVs: 0 Atk\n- Calm Mind\n- Ice Beam\n- Judgment\n- Recover\n\nFerrothorn @ Leftovers\nAbility: Iron Barbs\nGender: M\nSassy Nature\nEVs: 252 HP / 4 Def / 252 SpD\nIVs: 0 Spe\n- Gyro Ball\n- Leech Seed\n- Spikes\n- Toxic\n\nMarshadow @ Marshadium Z\nAbility: Technician\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Bulk Up\n- Close Combat\n- Shadow Sneak\n- Spectral Thief\n\nYveltal @ Charti Berry\nAbility: Dark Aura\nTimid Nature\nEVs: 248 HP / 72 Def / 184 Spe\nIVs: 0 Atk\n- Foul Play\n- Roost\n- Taunt\n- Toxic\n\nZygarde @ Leftovers\nAbility: Power Construct\nImpish Nature\nEVs: 252 HP / 252 Def / 4 SpD\n- Coil\n- Dragon Tail\n- Rest\n- Thousand Arrows",
+		"source": "crob.at"
+	},
+	{
+		"id": "vy2Rdi1Z",
+		"url": "https://crob.at/vy2Rdi1Z",
+		"name": "Darkceus+CB Ho-oh Balanced",
+		"author": "Garay oak",
+		"format": "gen7ubers",
+		"formatName": "Gen 7 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 313,
+		"createdAt": "2026-10-30T18:06:04.879Z",
+		"species": [
+			"Arceus-Dark",
+			"Groudon",
+			"Ho-Oh",
+			"Necrozma-Dusk-Mane",
+			"Xerneas",
+			"Zygarde"
+		],
+		"setCount": 6,
+		"packed": "Arceus-Dark||DreadPlate|Multitype|Defog,IceBeam,Judgment,Recover|Timid|252,,132,,28,96||,0,,,,|||]Groudon||RedOrb|Drought|Overheat,PrecipiceBlades,StealthRock,Toxic|Relaxed|248,,112,,148,|||||]Ho-Oh||ChoiceBand|Regenerator|BraveBird,Defog,SacredFire,Toxic|Jolly|,252,,,4,252|||||]Necrozma-Dusk-Mane||SolganiumZ|PrismArmor|Earthquake,MorningSun,SunsteelStrike,SwordsDance|Careful|252,80,,,152,24|||||]Xerneas||ChoiceScarf|FairyAura|Aromatherapy,Defog,Moonblast,Toxic|Modest|24,,96,212,,176||,0,,,,|||]Zygarde||Leftovers|PowerConstruct|Coil,Glare,Rest,ThousandArrows|Impish|252,,252,,4,|||||",
+		"export": "Arceus-Dark @ Dread Plate\nAbility: Multitype\nTimid Nature\nEVs: 252 HP / 132 Def / 28 SpD / 96 Spe\nIVs: 0 Atk\n- Defog\n- Ice Beam\n- Judgment\n- Recover\n\nGroudon @ Red Orb\nAbility: Drought\nRelaxed Nature\nEVs: 248 HP / 112 Def / 148 SpD\n- Overheat\n- Precipice Blades\n- Stealth Rock\n- Toxic\n\nHo-Oh @ Choice Band\nAbility: Regenerator\nJolly Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Brave Bird\n- Defog\n- Sacred Fire\n- Toxic\n\nNecrozma-Dusk-Mane @ Solganium Z\nAbility: Prism Armor\nCareful Nature\nEVs: 252 HP / 80 Atk / 152 SpD / 24 Spe\n- Earthquake\n- Morning Sun\n- Sunsteel Strike\n- Swords Dance\n\nXerneas @ Choice Scarf\nAbility: Fairy Aura\nModest Nature\nEVs: 24 HP / 96 Def / 212 SpA / 176 Spe\nIVs: 0 Atk\n- Aromatherapy\n- Defog\n- Moonblast\n- Toxic\n\nZygarde @ Leftovers\nAbility: Power Construct\nImpish Nature\nEVs: 252 HP / 252 Def / 4 SpD\n- Coil\n- Glare\n- Rest\n- Thousand Arrows",
+		"source": "crob.at"
+	},
+	{
+		"id": "CLiCG5ok",
+		"url": "https://crob.at/CLiCG5ok",
+		"name": "Double Ghost Balance",
+		"author": "The Strap",
+		"format": "gen7ubers",
+		"formatName": "Gen 7 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 308,
+		"createdAt": "2026-10-30T18:06:04.879Z",
+		"species": [
+			"Groudon",
+			"Arceus-Ground",
+			"Gengar",
+			"Magearna",
+			"Marshadow",
+			"Yveltal"
+		],
+		"setCount": 6,
+		"packed": "Groudon||RedOrb|Drought|Overheat,PrecipiceBlades,StealthRock,Toxic|Relaxed|252,,56,,200,|||||]Arceus-Ground||EarthPlate|Multitype|Defog,IceBeam,Judgment,Recover|Timid|252,,168,,,88|||||]Gengar||Gengarite|CursedBody|IcyWind,ShadowBall,SludgeWave,Thunder|Timid|,,,252,4,252|||||]Magearna||Leftovers|SoulHeart|FleurCannon,HealBell,HeartSwap,VoltSwitch|Calm|252,,4,,252,|||||]Marshadow||MarshadiumZ|Technician|BulkUp,CloseCombat,ShadowSneak,SpectralThief|Jolly|,252,4,,,252||,30,30,,,|||]Yveltal||Leftovers|DarkAura|FoulPlay,Roost,Taunt,Toxic|Timid|248,,,,76,184|||||",
+		"export": "Groudon @ Red Orb\nAbility: Drought\nRelaxed Nature\nEVs: 252 HP / 56 Def / 200 SpD\n- Overheat\n- Precipice Blades\n- Stealth Rock\n- Toxic\n\nArceus-Ground @ Earth Plate\nAbility: Multitype\nTimid Nature\nEVs: 252 HP / 168 Def / 88 Spe\n- Defog\n- Ice Beam\n- Judgment\n- Recover\n\nGengar @ Gengarite\nAbility: Cursed Body\nGender: M\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\n- Icy Wind\n- Shadow Ball\n- Sludge Wave\n- Thunder\n\nMagearna @ Leftovers\nAbility: Soul-Heart\nCalm Nature\nEVs: 252 HP / 4 Def / 252 SpD\n- Fleur Cannon\n- Heal Bell\n- Heart Swap\n- Volt Switch\n\nMarshadow @ Marshadium Z\nAbility: Technician\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\nIVs: 30 Atk / 30 Def\n- Bulk Up\n- Close Combat\n- Shadow Sneak\n- Spectral Thief\n\nYveltal @ Leftovers\nAbility: Dark Aura\nTimid Nature\nEVs: 248 HP / 76 SpD / 184 Spe\n- Foul Play\n- Roost\n- Taunt\n- Toxic",
+		"source": "crob.at"
+	},
+	{
+		"id": "UIR5CTJ_",
+		"url": "https://crob.at/UIR5CTJ_",
+		"name": "Ekiller + Double primal",
+		"author": "Zesty + MM",
+		"format": "gen7ubers",
+		"formatName": "Gen 7 Ubers",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 286,
+		"createdAt": "2026-10-30T18:06:04.879Z",
+		"species": [
+			"Arceus",
+			"Groudon",
+			"Kyogre",
+			"Necrozma-Dusk-Mane",
+			"Salamence",
+			"Xerneas"
+		],
+		"setCount": 6,
+		"packed": "Arceus||ChopleBerry|Multitype|ExtremeSpeed,Recover,ShadowClaw,SwordsDance|Adamant|240,252,,,,16|||||]Groudon||RedOrb|Drought|PrecipiceBlades,RockPolish,StoneEdge,SwordsDance|Adamant|,252,,,100,156|||||]Kyogre||BlueOrb|Drizzle|CalmMind,IceBeam,OriginPulse,WaterSpout|Modest|,,4,252,,252||,0,,,,|||]Necrozma-Dusk-Mane||UltranecroziumZ|PrismArmor|HeatWave,PhotonGeyser,PowerGem,StealthRock|Timid|,,32,224,,252||,0,,,,|||]Salamence||Salamencite|Intimidate|Defog,DoubleEdge,Facade,Roost|Jolly|,252,4,,,252|||||]Xerneas||PowerHerb|FairyAura|FocusBlast,Geomancy,Moonblast,Thunder|Modest|,,168,252,,88|||||",
+		"export": "Arceus @ Chople Berry\nAbility: Multitype\nAdamant Nature\nEVs: 240 HP / 252 Atk / 16 Spe\n- Extreme Speed\n- Recover\n- Shadow Claw\n- Swords Dance\n\nGroudon @ Red Orb\nAbility: Drought\nAdamant Nature\nEVs: 252 Atk / 100 SpD / 156 Spe\n- Precipice Blades\n- Rock Polish\n- Stone Edge\n- Swords Dance\n\nKyogre @ Blue Orb\nAbility: Drizzle\nModest Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Calm Mind\n- Ice Beam\n- Origin Pulse\n- Water Spout\n\nNecrozma-Dusk-Mane @ Ultranecrozium Z\nAbility: Prism Armor\nTimid Nature\nEVs: 32 Def / 224 SpA / 252 Spe\nIVs: 0 Atk\n- Heat Wave\n- Photon Geyser\n- Power Gem\n- Stealth Rock\n\nSalamence @ Salamencite\nAbility: Intimidate\nGender: M\nJolly Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Defog\n- Double-Edge\n- Facade\n- Roost\n\nXerneas @ Power Herb\nAbility: Fairy Aura\nModest Nature\nEVs: 168 Def / 252 SpA / 88 Spe\n- Focus Blast\n- Geomancy\n- Moonblast\n- Thunder",
+		"source": "crob.at"
+	}
+]

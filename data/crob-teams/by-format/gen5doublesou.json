@@ -1,0 +1,122 @@
+[
+	{
+		"id": "17YlSnPn",
+		"url": "https://crob.at/17YlSnPn",
+		"name": "Gen 5 Doubles OU Sample Team",
+		"author": "Smogon",
+		"format": "gen5doublesou",
+		"formatName": "Gen 5 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 436,
+		"createdAt": "2026-07-12T04:28:26.243Z",
+		"species": [
+			"Tyranitar",
+			"Cobalion",
+			"Cresselia",
+			"Excadrill",
+			"Shaymin-Sky",
+			"Thundurus"
+		],
+		"setCount": 6,
+		"packed": "Tyranitar||FocusSash|SandStream|Crunch,RockSlide,Taunt,ThunderWave|Adamant|4,252,,,,252|||||]Cobalion||LumBerry|Justified|CloseCombat,IronHead,Protect,ThunderWave|Jolly|164,92,,,,252|||||]Cresselia||ExpertBelt|Levitate|HiddenPowerGround,IceBeam,Psyshock,ThunderWave|Modest|248,,,252,,8||,3,,30,30,|||]Excadrill||LifeOrb|SandRush|Earthquake,IronHead,Protect,RockSlide|Adamant|,252,,,4,252|||||]Shaymin-Sky||Leftovers|SereneGrace|AirSlash,Protect,SeedFlare,Substitute|Timid|,,,252,4,252||,0,,,,|||]Thundurus||Leftovers|Prankster|Substitute,Taunt,Thunderbolt,ThunderWave|Timid|104,,116,,152,136||,0,,,,|||",
+		"export": "Tyranitar @ Focus Sash\nAbility: Sand Stream\nGender: M\nAdamant Nature\nEVs: 4 HP / 252 Atk / 252 Spe\n- Crunch\n- Rock Slide\n- Taunt\n- Thunder Wave\n\nCobalion @ Lum Berry\nAbility: Justified\nJolly Nature\nEVs: 164 HP / 92 Atk / 252 Spe\n- Close Combat\n- Iron Head\n- Protect\n- Thunder Wave\n\nCresselia @ Expert Belt\nAbility: Levitate\nModest Nature\nEVs: 248 HP / 252 SpA / 8 Spe\nIVs: 3 Atk / 30 SpA / 30 SpD\n- Hidden Power Ground\n- Ice Beam\n- Psyshock\n- Thunder Wave\n\nExcadrill @ Life Orb\nAbility: Sand Rush\nGender: M\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Earthquake\n- Iron Head\n- Protect\n- Rock Slide\n\nShaymin-Sky @ Leftovers\nAbility: Serene Grace\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Air Slash\n- Protect\n- Seed Flare\n- Substitute\n\nThundurus @ Leftovers\nAbility: Prankster\nTimid Nature\nEVs: 104 HP / 116 Def / 152 SpD / 136 Spe\nIVs: 0 Atk\n- Substitute\n- Taunt\n- Thunderbolt\n- Thunder Wave",
+		"source": "crob.at"
+	},
+	{
+		"id": "q9u9c0fa",
+		"url": "https://crob.at/q9u9c0fa",
+		"name": "KB-centered Offense",
+		"author": "Memoric",
+		"format": "gen5doublesou",
+		"formatName": "Gen 5 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 379,
+		"createdAt": "2026-07-12T04:28:26.243Z",
+		"species": [
+			"Landorus-Therian",
+			"Jellicent",
+			"Kyurem-Black",
+			"Latios",
+			"Metagross",
+			"Thundurus"
+		],
+		"setCount": 6,
+		"packed": "Landorus-Therian||FocusSash|Intimidate|Earthquake,StealthRock,StoneEdge,Uturn|Adamant|4,252,,,,252|||S||]Jellicent||SitrusBerry|WaterAbsorb|Recover,Scald,TrickRoom,WillOWisp|Calm|252,,100,,156,||,0,,,,4|||]Kyurem-Black||ChoiceBand|Teravolt|DragonClaw,FusionBolt,IceBeam,Outrage|Adamant|,252,,,4,252|||||]Latios||DragonGem|Levitate|DracoMeteor,HiddenPowerGround,Protect,Psychic|Timid|4,,,252,,252||,2,,30,30,|S||]Metagross||Leftovers|ClearBody|Earthquake,MeteorMash,Protect,Substitute|Adamant|252,196,,,44,16|||S||]Thundurus||SitrusBerry|Prankster|SkyDrop,Taunt,Thunderbolt,ThunderWave|Calm|236,,,,176,96|||S||",
+		"export": "Landorus-Therian @ Focus Sash\nAbility: Intimidate\nShiny: Yes\nAdamant Nature\nEVs: 4 HP / 252 Atk / 252 Spe\n- Earthquake\n- Stealth Rock\n- Stone Edge\n- U-turn\n\nJellicent @ Sitrus Berry\nAbility: Water Absorb\nGender: M\nCalm Nature\nEVs: 252 HP / 100 Def / 156 SpD\nIVs: 0 Atk / 4 Spe\n- Recover\n- Scald\n- Trick Room\n- Will-O-Wisp\n\nKyurem-Black @ Choice Band\nAbility: Teravolt\nAdamant Nature\nEVs: 252 Atk / 4 SpD / 252 Spe\n- Dragon Claw\n- Fusion Bolt\n- Ice Beam\n- Outrage\n\nLatios @ Dragon Gem\nAbility: Levitate\nShiny: Yes\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 2 Atk / 30 SpA / 30 SpD\n- Draco Meteor\n- Hidden Power Ground\n- Protect\n- Psychic\n\nMetagross @ Leftovers\nAbility: Clear Body\nShiny: Yes\nAdamant Nature\nEVs: 252 HP / 196 Atk / 44 SpD / 16 Spe\n- Earthquake\n- Meteor Mash\n- Protect\n- Substitute\n\nThundurus @ Sitrus Berry\nAbility: Prankster\nShiny: Yes\nCalm Nature\nEVs: 236 HP / 176 SpD / 96 Spe\n- Sky Drop\n- Taunt\n- Thunderbolt\n- Thunder Wave",
+		"source": "crob.at"
+	},
+	{
+		"id": "rL9xVsQY",
+		"url": "https://crob.at/rL9xVsQY",
+		"name": "Band Gene Scrafty Gastrodon",
+		"author": "Smogon",
+		"format": "gen5doublesou",
+		"formatName": "Gen 5 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 329,
+		"createdAt": "2026-07-12T04:28:26.243Z",
+		"species": [
+			"Scrafty",
+			"Gastrodon-East",
+			"Genesect",
+			"Landorus-Therian",
+			"Latios",
+			"Thundurus"
+		],
+		"setCount": 6,
+		"packed": "Scrafty||SitrusBerry|Intimidate|Crunch,FakeOut,LowKick,SuperFang|Careful|252,176,,,80,|||||]Gastrodon-East||SitrusBerry|StormDrain|EarthPower,IceBeam,Recover,Toxic|Calm|232,,88,108,80,||,0,,,,|||]Genesect||ChoiceBand|Download|ExtremeSpeed,Flamethrower,IronHead,Uturn|Hasty|,252,,,28,228|||S||]Landorus-Therian||FocusSash|Intimidate|Earthquake,StealthRock,StoneEdge,Uturn|Adamant|4,252,,,,252|||||]Latios||DragonGem|Levitate|DracoMeteor,Protect,Psychic,Surf|Timid|4,,,252,,252||,0,,,,|||]Thundurus||SitrusBerry|Prankster|HiddenPowerIce,Taunt,Thunderbolt,ThunderWave|Calm|236,,,,176,96||,2,30,,,|||",
+		"export": "Scrafty @ Sitrus Berry\nAbility: Intimidate\nGender: M\nCareful Nature\nEVs: 252 HP / 176 Atk / 80 SpD\n- Crunch\n- Fake Out\n- Low Kick\n- Super Fang\n\nGastrodon-East @ Sitrus Berry\nAbility: Storm Drain\nGender: M\nCalm Nature\nEVs: 232 HP / 88 Def / 108 SpA / 80 SpD\nIVs: 0 Atk\n- Earth Power\n- Ice Beam\n- Recover\n- Toxic\n\nGenesect @ Choice Band\nAbility: Download\nShiny: Yes\nHasty Nature\nEVs: 252 Atk / 28 SpD / 228 Spe\n- Extreme Speed\n- Flamethrower\n- Iron Head\n- U-turn\n\nLandorus-Therian @ Focus Sash\nAbility: Intimidate\nAdamant Nature\nEVs: 4 HP / 252 Atk / 252 Spe\n- Earthquake\n- Stealth Rock\n- Stone Edge\n- U-turn\n\nLatios @ Dragon Gem\nAbility: Levitate\nTimid Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Protect\n- Psychic\n- Surf\n\nThundurus @ Sitrus Berry\nAbility: Prankster\nCalm Nature\nEVs: 236 HP / 176 SpD / 96 Spe\nIVs: 2 Atk / 30 Def\n- Hidden Power Ice\n- Taunt\n- Thunderbolt\n- Thunder Wave",
+		"source": "crob.at"
+	},
+	{
+		"id": "lDXmnvBP",
+		"url": "https://crob.at/lDXmnvBP",
+		"name": "DaWoblefet Latios Metagross balance",
+		"author": "Smogon",
+		"format": "gen5doublesou",
+		"formatName": "Gen 5 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 314,
+		"createdAt": "2026-07-12T04:28:26.243Z",
+		"species": [
+			"Landorus-Therian",
+			"Jellicent",
+			"Latios",
+			"Metagross",
+			"Thundurus",
+			"Tyranitar"
+		],
+		"setCount": 6,
+		"packed": "Landorus-Therian||ChoiceScarf|Intimidate|Earthquake,StoneEdge,Superpower,Uturn|Adamant|28,252,,,48,180|||||]Jellicent||SitrusBerry|WaterAbsorb|Recover,Scald,TrickRoom,WillOWisp|Calm|252,,100,,156,||,0,,,,4|||]Latios||DragonGem|Levitate|DracoMeteor,HiddenPowerGround,Protect,Psychic|Modest|4,,,252,,252||,2,,30,30,|||]Metagross||Leftovers|ClearBody|MeteorMash,Protect,Substitute,ZenHeadbutt|Adamant|252,188,,,60,8|||||]Thundurus||SitrusBerry|Prankster|Protect,Taunt,Thunderbolt,ThunderWave|Calm|252,,24,16,168,48||,0,,,,|||]Tyranitar||ChopleBerry|SandStream|Crunch,LowKick,RockSlide,StealthRock|Adamant|252,252,,,4,|||||",
+		"export": "Landorus-Therian @ Choice Scarf\nAbility: Intimidate\nAdamant Nature\nEVs: 28 HP / 252 Atk / 48 SpD / 180 Spe\n- Earthquake\n- Stone Edge\n- Superpower\n- U-turn\n\nJellicent @ Sitrus Berry\nAbility: Water Absorb\nGender: M\nCalm Nature\nEVs: 252 HP / 100 Def / 156 SpD\nIVs: 0 Atk / 4 Spe\n- Recover\n- Scald\n- Trick Room\n- Will-O-Wisp\n\nLatios @ Dragon Gem\nAbility: Levitate\nModest Nature\nEVs: 4 HP / 252 SpA / 252 Spe\nIVs: 2 Atk / 30 SpA / 30 SpD\n- Draco Meteor\n- Hidden Power Ground\n- Protect\n- Psychic\n\nMetagross @ Leftovers\nAbility: Clear Body\nAdamant Nature\nEVs: 252 HP / 188 Atk / 60 SpD / 8 Spe\n- Meteor Mash\n- Protect\n- Substitute\n- Zen Headbutt\n\nThundurus @ Sitrus Berry\nAbility: Prankster\nCalm Nature\nEVs: 252 HP / 24 Def / 16 SpA / 168 SpD / 48 Spe\nIVs: 0 Atk\n- Protect\n- Taunt\n- Thunderbolt\n- Thunder Wave\n\nTyranitar @ Chople Berry\nAbility: Sand Stream\nGender: M\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 SpD\n- Crunch\n- Low Kick\n- Rock Slide\n- Stealth Rock",
+		"source": "crob.at"
+	},
+	{
+		"id": "4pQz2y37",
+		"url": "https://crob.at/4pQz2y37",
+		"name": "Rain",
+		"author": "Memoric",
+		"format": "gen5doublesou",
+		"formatName": "Gen 5 Doubles OU",
+		"validationStatus": "valid",
+		"trustBand": "valid_sourced",
+		"views": 307,
+		"createdAt": "2026-07-12T04:28:26.243Z",
+		"species": [
+			"Politoed",
+			"Kingdra",
+			"Landorus-Therian",
+			"Scizor",
+			"Shaymin-Sky",
+			"Thundurus"
+		],
+		"setCount": 6,
+		"packed": "Politoed||EjectButton|Drizzle|Encore,HelpingHand,Hypnosis,Scald|Relaxed|252,,200,,56,||,0,,,,0|||]Kingdra||LifeOrb|SwiftSwim|DracoMeteor,HydroPump,MuddyWater,Protect|Modest|,,4,252,,252||,0,,,,|||]Landorus-Therian||FocusSash|Intimidate|Earthquake,StealthRock,StoneEdge,Uturn|Adamant|,252,4,,,252|||||]Scizor||SteelGem|Technician|BugBite,BulletPunch,Protect,SwordsDance|Adamant|252,252,4,,,|||||]Shaymin-Sky||Leftovers|SereneGrace|AirSlash,Protect,SeedFlare,Substitute|Timid|,,,252,4,252||,0,,,,|||]Thundurus||ElectricGem|Prankster|HiddenPowerFlying,Protect,Thunder,ThunderWave|Timid|,,,252,4,252||30,2,30,30,30,|||",
+		"export": "Politoed @ Eject Button\nAbility: Drizzle\nGender: M\nRelaxed Nature\nEVs: 252 HP / 200 Def / 56 SpD\nIVs: 0 Atk / 0 Spe\n- Encore\n- Helping Hand\n- Hypnosis\n- Scald\n\nKingdra @ Life Orb\nAbility: Swift Swim\nGender: M\nModest Nature\nEVs: 4 Def / 252 SpA / 252 Spe\nIVs: 0 Atk\n- Draco Meteor\n- Hydro Pump\n- Muddy Water\n- Protect\n\nLandorus-Therian @ Focus Sash\nAbility: Intimidate\nAdamant Nature\nEVs: 252 Atk / 4 Def / 252 Spe\n- Earthquake\n- Stealth Rock\n- Stone Edge\n- U-turn\n\nScizor @ Steel Gem\nAbility: Technician\nGender: M\nAdamant Nature\nEVs: 252 HP / 252 Atk / 4 Def\n- Bug Bite\n- Bullet Punch\n- Protect\n- Swords Dance\n\nShaymin-Sky @ Leftovers\nAbility: Serene Grace\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 0 Atk\n- Air Slash\n- Protect\n- Seed Flare\n- Substitute\n\nThundurus @ Electric Gem\nAbility: Prankster\nTimid Nature\nEVs: 252 SpA / 4 SpD / 252 Spe\nIVs: 30 HP / 2 Atk / 30 Def / 30 SpA / 30 SpD\n- Hidden Power Flying\n- Protect\n- Thunder\n- Thunder Wave",
+		"source": "crob.at"
+	}
+]
