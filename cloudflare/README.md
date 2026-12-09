@@ -1,6 +1,9 @@
 Pokémon Showdown on Cloudflare Workers + D1
 ========================================================================
 
+Looking for the **vinext / Next.js** UI (Better Auth + Drizzle D1 harness)?
+See [`../cloudflare-vinext`](../cloudflare-vinext) and the project doc `docs/vinext-cf-setup.md`.
+
 This directory runs the Pokémon Showdown **battle simulator** (`sim/`, `data/`, `config/formats.ts`) on Cloudflare's edge:
 
 - **Workers**: a web client at `/`, plus an HTTP/JSON API for formats, teams, accounts, battles and the ladder

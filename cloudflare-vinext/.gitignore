@@ -1,0 +1,15 @@
+node_modules
+.env
+.env.local
+.env.*.local
+.dev.vars
+!.env.example
+.next
+next-env.d.ts
+/dist/
+.vinext/
+.cloudflare/
+.wrangler/
+*.local
+local.db
+

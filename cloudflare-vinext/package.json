@@ -1,0 +1,47 @@
+{
+  "name": "pokemon-showdown-vinext",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pokémon Showdown UI on vinext (Next.js on Cloudflare Workers) with Better Auth + Drizzle D1",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/ensure-worker-entry.mjs",
+    "dev": "vite dev --port 3000",
+    "prebuild": "node scripts/ensure-worker-entry.mjs",
+    "build": "vite build",
+    "start": "vite preview",
+    "deploy": "vinext-cloudflare deploy",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "node scripts/migrate-local.mjs",
+    "db:migrate:remote": "wrangler d1 migrations apply pokemon-showdown-vinext --remote --config wrangler.jsonc",
+    "cf-typegen": "cf workers types",
+    "tsc": "tsc -p . --noEmit"
+  },
+  "dependencies": {
+    "@vinext/cloudflare": "^1.5.0",
+    "better-auth": "^1.4.7",
+    "drizzle-orm": "^0.45.1",
+    "next": "^16.0.10",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-server-dom-webpack": "^19.2.7",
+    "vinext": "^1.4.7",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.9",
+    "@cloudflare/workers-types": "^5.20261023.1",
+    "@tailwindcss/postcss": "^4.1.9",
+    "@types/node": "^25.0.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "cf": "^1.0.0-rc.7",
+    "drizzle-kit": "^0.31.8",
+    "tailwindcss": "^4.1.9",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.0",
+    "wrangler": "^4.98.0"
+  }
+}

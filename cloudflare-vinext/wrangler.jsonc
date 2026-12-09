@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pokemon-showdown-vinext",
+  // Kept for harness-style D1 migrations (`npm run db:migrate:*`).
+  // Runtime deploy uses cloudflare.config.ts + vinext-cloudflare.
+  "keep_vars": true,
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-07",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pokemon-showdown-vinext",
+      "database_id": "185d3f3b-e30f-4e14-8fa5-e51c64e9eb7e",
+      "migrations_dir": "migrations"
+      // database_id provisioned for account a5b587533d090f419224d2bc3f04ecc7.
+      // To share the existing `pokemon-showdown` D1 from ../cloudflare, replace
+      // database_id (and database_name) with that database.
+    }
+  ]
+}
